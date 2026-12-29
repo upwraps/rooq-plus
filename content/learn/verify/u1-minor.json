@@ -1,0 +1,395 @@
+{
+ "lesson": "u1-minor",
+ "title": "Knights, bishops and pawns",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "8NsrL",
+   "t": "pick",
+   "fen": "rn1qk2r/1pp1n1p1/3p3p/p1bPp3/2P1P3/3B1pPb/PP3P1P/RNBQ1RNK w kq - 2 11",
+   "verdict": "ok",
+   "notes": [
+    "lichess 8NsrL, rated 780, mate mateIn1 middlegame oneMove"
+   ],
+   "claim": [
+    "h3g2"
+   ],
+   "accepted": [
+    [
+     "h3g2"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "rn1qk2r/1pp1n1p1/3p3p/p1bPp3/2P1P3/3B1pPb/PP3P1P/RNBQR1NK b kq - 3 11",
+     "lines": [
+      {
+       "move": "Bg2#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 19
+      },
+      {
+       "move": "Bg4",
+       "score": {
+        "cp": 3
+       },
+       "ep": 0.503,
+       "depth": 19
+      },
+      {
+       "move": "Qd7",
+       "score": {
+        "cp": -67
+       },
+       "ep": 0.439,
+       "depth": 19
+      },
+      {
+       "move": "Qc8",
+       "score": {
+        "cp": -55
+       },
+       "ep": 0.45,
+       "depth": 18
+      },
+      {
+       "move": "Bd7",
+       "score": {
+        "cp": -88
+       },
+       "ep": 0.42,
+       "depth": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thYKI",
+   "t": "pick",
+   "fen": "8/pR1P4/7p/1kP3p1/3K4/8/P7/4r3 b - - 4 45",
+   "verdict": "ok",
+   "notes": [
+    "lichess thYKI, rated 950, advancedPawn cornerMate endgame mate mateIn1 oneMove promotion underPromotion"
+   ],
+   "claim": [
+    "d7d8n"
+   ],
+   "accepted": [
+    [
+     "d7d8n"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "8/pR1P4/2k4p/2P3p1/3K4/8/P7/4r3 w - - 5 46",
+     "lines": [
+      {
+       "move": "d8=N#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 21
+      },
+      {
+       "move": "Rxa7",
+       "score": {
+        "cp": 6
+       },
+       "ep": 0.506,
+       "depth": 21
+      },
+      {
+       "move": "d8=Q",
+       "score": {
+        "cp": 4
+       },
+       "ep": 0.504,
+       "depth": 21
+      },
+      {
+       "move": "d8=R",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 21
+      },
+      {
+       "move": "Kc3",
+       "score": {
+        "cp": -2
+       },
+       "ep": 0.498,
+       "depth": 21
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "61r0P",
+   "t": "pick",
+   "fen": "1q1r2r1/1pk2bpp/p1p1Pp2/b4N2/4P3/6QP/PPP3PK/5R2 b - - 0 24",
+   "verdict": "ok",
+   "notes": [
+    "lichess 61r0P, rated 988, master mate mateIn1 middlegame oneMove"
+   ],
+   "claim": [
+    "f5e7"
+   ],
+   "accepted": [
+    [
+     "f5e7"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "1qkr2r1/1p3bpp/p1p1Pp2/b4N2/4P3/6QP/PPP3PK/5R2 w - - 1 25",
+     "lines": [
+      {
+       "move": "Ne7#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 17
+      },
+      {
+       "move": "exf7",
+       "score": {
+        "cp": -482
+       },
+       "ep": 0.145,
+       "depth": 16
+      },
+      {
+       "move": "Qxb8+",
+       "score": {
+        "cp": -529
+       },
+       "ep": 0.125,
+       "depth": 16
+      },
+      {
+       "move": "e5",
+       "score": {
+        "cp": -597
+       },
+       "ep": 0.1,
+       "depth": 16
+      },
+      {
+       "move": "Kg1",
+       "score": {
+        "cp": -626
+       },
+       "ep": 0.091,
+       "depth": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jWaqd",
+   "t": "pick",
+   "fen": "2r2rk1/4pp1p/p2p2p1/Pq1N4/1P1QP3/8/1RP2PPP/6K1 b - - 2 25",
+   "verdict": "ok",
+   "notes": [
+    "lichess jWaqd, rated 954, endgame mate mateIn1 oneMove"
+   ],
+   "claim": [
+    "d5e7"
+   ],
+   "accepted": [
+    [
+     "d5e7"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "2r2rk1/5p1p/p2pp1p1/Pq1N4/1P1QP3/8/1RP2PPP/6K1 w - - 0 26",
+     "lines": [
+      {
+       "move": "Ne7#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 19
+      },
+      {
+       "move": "Nf6+",
+       "score": {
+        "cp": -50
+       },
+       "ep": 0.454,
+       "depth": 18
+      },
+      {
+       "move": "Ne3",
+       "score": {
+        "cp": -75
+       },
+       "ep": 0.431,
+       "depth": 18
+      },
+      {
+       "move": "Nb6",
+       "score": {
+        "cp": -91
+       },
+       "ep": 0.417,
+       "depth": 18
+      },
+      {
+       "move": "Nc3",
+       "score": {
+        "cp": -251
+       },
+       "ep": 0.284,
+       "depth": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oOVJl",
+   "t": "pick",
+   "fen": "r1b1k2r/ppp1Bppp/2p5/8/4n3/2NP4/PPP2bPP/R2QKB1R w KQkq - 0 9",
+   "verdict": "ok",
+   "notes": [
+    "lichess oOVJl, rated 977, mate mateIn1 oneMove opening"
+   ],
+   "claim": [
+    "c8g4"
+   ],
+   "accepted": [
+    [
+     "c8g4"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r1b1k2r/ppp1Bppp/2p5/8/4n3/2NP4/PPP1KbPP/R2Q1B1R b kq - 1 9",
+     "lines": [
+      {
+       "move": "Bg4#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 17
+      },
+      {
+       "move": "Nxc3+",
+       "score": {
+        "cp": -408
+       },
+       "ep": 0.182,
+       "depth": 17
+      },
+      {
+       "move": "Bb6",
+       "score": {
+        "cp": -463
+       },
+       "ep": 0.154,
+       "depth": 17
+      },
+      {
+       "move": "Kxe7",
+       "score": {
+        "cp": -482
+       },
+       "ep": 0.145,
+       "depth": 17
+      },
+      {
+       "move": "Bd4",
+       "score": {
+        "cp": -513
+       },
+       "ep": 0.131,
+       "depth": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "32hOt",
+   "t": "pick",
+   "fen": "8/7p/2R3p1/3Bp1k1/4P3/5P1K/Pr2n1PP/8 w - - 13 40",
+   "verdict": "ok",
+   "notes": [
+    "lichess 32hOt, rated 961, endgame master mate mateIn1 oneMove"
+   ],
+   "claim": [
+    "e2g1"
+   ],
+   "accepted": [
+    [
+     "e2g1"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "8/7p/2R3p1/3Bp1k1/4P3/5PPK/Pr2n2P/8 b - - 0 40",
+     "lines": [
+      {
+       "move": "Ng1#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 16
+      },
+      {
+       "move": "Kh5",
+       "score": {
+        "cp": 174
+       },
+       "ep": 0.655,
+       "depth": 16
+      },
+      {
+       "move": "h6",
+       "score": {
+        "cp": 104
+       },
+       "ep": 0.595,
+       "depth": 16
+      },
+      {
+       "move": "Rd2",
+       "score": {
+        "cp": 62
+       },
+       "ep": 0.557,
+       "depth": 16
+      },
+      {
+       "move": "h5",
+       "score": {
+        "cp": 51
+       },
+       "ep": 0.547,
+       "depth": 16
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

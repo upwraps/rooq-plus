@@ -1,0 +1,142 @@
+{{Short description|1907 chess game}}
+{{Use mdy dates|date=January 2012}}
+[[File:Rotlewi vs Rubinstein, 1907.gif|thumb|upright=1.2|Animation of the game]]
+'''Rotlewi versus Rubinstein''' is a game of [[chess]] played between [[Gersz Rotlewi]] and [[Akiba Rubinstein]] in [[Łódź]], [[Congress Poland|Poland]] on December 26, 1907.<ref name="chessgames">{{cite web |title=George Rotlewi vs. Akiba Rubinstein (1907) "Rubinstein's Immortal" |website=[[Chessgames.com]] |url=http://www.chessgames.com/perl/chessgame?gid=1119679 |access-date=January 1, 2012}}</ref> It features a brilliant queen and rook [[sacrifice (Chess)|sacrifice]] by Rubinstein to {{chessgloss|forced mate|force mate}}.<ref name="exeterchessclub">{{cite web |author=Lane, Peter |title=Lessons from Rubinstein |publisher=Exeter Chess Club |url=http://exeterchessclub.org.uk/content/lessons-rubinstein |date=June 10, 1997 |access-date=January 1, 2012}}</ref>{{sfn|Schiller|2006|p=160}}
+
+The game was dubbed '''Rubinstein's Immortal Game''' by [[Hans Kmoch]].<ref>[[Edward Winter (chess historian)|Edward Winter]], [http://www.chesshistory.com/winter/winter161.html#10657._Immortal_games C.N. 10657 – Immortal games], December 2, 2017</ref> [[Garry Kasparov]] described the game as "Rubinstein's truly 'immortal' game" and "his most famous creation".{{sfn|Kasparov|2003|p=188}}{{sfn|Kasparov|2003|p=187}}
+{{AN chess|pos=toc}}
+
+==The game==
+White: Gersz Rotlewi {{pad|2}} Black: Akiba Rubinstein {{pad|2}} [[Chess opening|Opening]]: [[Tarrasch Defense]], Symmetrical Variation (''[[Encyclopedia of chess openings|ECO]]'' D32)<br />
+Łódź, Poland, December 1907
+
+[Notes are based on ''The Big Book of Chess'' by [[Eric Schiller]], and other referenced works.]
+
+'''1. d4 d5 2. Nf3 e6 3. e3 c5 4. c4 Nc6 5. Nc3 Nf6 6. dxc5 Bxc5 7. a3 a6 8. b4 Bd6 9. Bb2 0-0 10. Qd2{{chesspunc|?}}'''
+: [[Savielly Tartakower|Tartakower]] criticizes this as a loss of {{chessgloss|time}}: "The queen will soon have to seek a better square. The most useful move is 10.Qc2."{{sfn|Tartakower|du Mont|1975|p=504}}
+
+'''10... Qe7{{chesspunc|!}}'''
+:This move sacrifices a pawn, but 11.cxd5 exd5 12.Nxd5? accepting the sacrifice allows 12...Nxd5 13.Qxd5 Rd8! with a strong attack.
+
+'''11. Bd3 dxc4 12. Bxc4 b5 13. Bd3 Rd8 14. Qe2 Bb7 15. 0-0 Ne5 16. Nxe5 Bxe5'''
+:Threatening to win a pawn by 17...Bxh2+! since 18.Kxh2 allows the [[Fork (chess)|fork]] 18...Qd6+ followed by 19...Qxd3.
+
+'''17. f4 Bc7 18. e4 Rac8 19. e5 Bb6+ 20. Kh1 Ng4'''
+:Black is trying to attack White's {{chessgloss|kingside}}. Both bishops, the knight, and soon the queen are attacking squares near White's king.
+
+{{Chess diagram small
+ |floatright
+ |
+ |  |  |rd|rd|  |  |kd|
+ |  |bd|  |  |  |pd|pd|pd
+ |pd|bd|  |  |pd|  |  |
+ |  |pd|  |  |pl|  |  |
+ |  |pl|  |  |bl|pl|nd|qd
+ |pl|  |nl|  |  |  |pl|
+ |  |bl|  |  |ql|  |  |pl
+ |rl|  |  |  |  |rl|  |kl
+ |Position after 22.g3. Black is about to unleash 22...Rxc3!!
+}}
+'''21. Be4 Qh4 22. g3''' (see diagram) '''Rxc3{{chesspunc|!!}}'''
+:White's bishop on e4 is defended by both his queen and knight, but his queen must also defend h2 against ...Qxh2{{chessAN|#}}. Black sacrifices to remove the knight, causing White's queen to be overloaded defending both e4 and h2. Chernev wrote "It's only the beginning. You ain't seen nothin' yet. Kmoch gives this move three exclamation marks. We can hardly do less."<ref>''[[Chess Review]]'' 1954, vol. 22, p. 288</ref>
+
+'''23. gxh4'''
+:White has little choice but to accept the sacrifice of Black's queen, since 23.Bxc3 and most other moves lose to 23...Bxe4+ 24.Qxe4 Qxh2#, and 23.Bxb7 loses to 23...Rxg3.{{sfn|Schiller|2006|p=160}}
+
+'''23... Rd2!!''' (diagram)
+{{Chess diagram small
+ |floatright
+ |
+ |  |  |  |  |  |  |kd|
+ |  |bd|  |  |  |pd|pd|pd
+ |pd|bd|  |  |pd|  |  |
+ |  |pd|  |  |pl|  |  |
+ |  |pl|  |  |bl|pl|nd|pl
+ |pl|  |rd|  |  |  |  |
+ |  |bl|  |rd|ql|  |  |pl
+ |rl|  |  |  |  |rl|  |kl
+ |Position after 23...Rd2!!
+}}
+:Black [[Deflection (chess)|deflects]] White's queen from defending the bishop on e4 by sacrificing a rook in addition to the queen. White has to take the rook because White's queen is [[Pin (chess)|pinned]] against the h2-square, for example:
+:* 24.Qe1 Rxh2#
+:* 24.Qxg4 Bxe4+ 25.Rf3 Rxf3 (threatening 26...Rf1#)
+:** 26.Qxf3 Bxf3#
+:** 26.Qg2 Rf1+! 27.Rxf1 Bxg2#
+:* 24.Rfe1 or 24.Rae1 lose to 24...Bxe4+ 25.Qxe4 Rxh2#
+:* 24.Bxb7 Rxe2 25. Bg2 (forced) Rh3 and ...Rxh2#
+
+'''24. Qxd2 Bxe4+ 25. Qg2 Rh3! {{chessAN|0–1}}'''
+:Black ignores the fact he can take White's queen and instead forces mate soon by ...Rxh2#, despite being down in {{chessgloss|material}} by a queen and rook for two {{chessgloss|minor pieces}}.{{sfn|Schiller|2006|p=161}}{{sfn|Schiller|2006|p=162}} White [[Rules of chess#Resigning|resigns]].
+
+{{Chess diagram
+ |floatleft
+ |
+ |  |  |  |  |  |  |kd|
+ |  |  |  |  |  |pd|pd|pd
+ |pd|bd|  |  |pd|  |  |
+ |  |pd|  |  |pl|  |  |
+ |  |pl|  |  |bd|pl|nd|pl
+ |pl|  |  |  |  |  |  |rd
+ |  |bl|  |  |  |  |ql|pl
+ |rl|  |  |  |  |rl|  |kl
+ |Final position after 25...Rh3!
+}}
+{{clear left}}
+
+==See also==
+* [[List of chess games]]
+
+== References ==
+{{Reflist|30em}}
+
+'''Bibliography'''
+*{{Citation| title = The Mammoth Book of the World's Greatest Chess Games | edition = 2nd
+ | last1 = Burgess | first1 = Graham
+ | last2 = Nunn | first2 = John
+ | last3 = Emms | first3 = John
+ | author1-link = Graham Burgess
+ | author2-link = John Nunn
+ | author3-link = John Emms (chess player)
+ | year = 2004
+ | publisher = Carroll & Graf
+ | url = https://archive.org/details/mammothbookofwor0000burg | url-access = registration | via = [[Internet Archive]]
+ | isbn = 978-0-7867-1411-7
+}}
+*{{Citation| title = [[My Great Predecessors]], part I
+ | last = Kasparov | first = Garry | year = 2003
+ | author-link = Garry Kasparov
+ | publisher = [[Everyman Chess]]
+ | isbn = 1-85744-330-6
+}}
+*{{Citation| title = Rubinstein's Chess Masterpieces: 100 Selected Games
+ | last = Kmoch | first = Hans | year = 1960
+ | author-link = Hans Kmoch
+ | orig-year = First published 1941
+ | publisher = Dover Publications
+ | ISBN = 0-486-20617-3
+}}
+*{{Citation| title = The Big Book of Chess
+ | last = Schiller | first = Eric | year = 2006
+ | author-link = Eric Schiller
+ | publisher = Cardoza publishing
+ | isbn = 1-58042-133-4
+}}
+*{{Citation| title = 500 Master Games of Chess
+ | last1 = Tartakower | first1 = Savielly
+ | last2 = du Mont | first2 = Julius
+ | author1-link = Savielly Tartakower
+ | author2-link = Julius du Mont
+ | year = 1975 | orig-year = First published 1952
+ | publisher = Dover Publications
+ | url = https://archive.org/details/500mastergamesof00tart | url-access = registration | via = [[Internet Archive]]
+ | ISBN = 0-486-23208-5
+}}
+
+== External links ==
+* [http://www.chessgames.com/perl/chessgame?gid=1119679 Game score] at [[Chessgames.com]]
+
+[[Category:1907 in chess]]
+[[Category:1907 in Poland]]
+[[Category:December 1907 sports events in Europe]]
+[[Category:Chess games]]
+[[Category:20th century in Łódź]]

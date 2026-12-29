@@ -1,0 +1,21 @@
+{
+ "lesson": "e-kr",
+ "title": "King and rook against king",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "e-5ztz3j",
+   "t": "play",
+   "fen": "8/8/8/3k4/8/8/8/K6R w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "tablebase: win, dtz 29, dtm 29",
+    "best play reaches the goal in 15 moves; limit 25"
+   ]
+  }
+ ]
+}

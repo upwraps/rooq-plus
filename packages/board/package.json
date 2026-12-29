@@ -1,0 +1,12 @@
+{
+  "name": "@rooq/board",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./board.css": "./src/board.css"
+  },
+  "dependencies": {},
+  "license": "GPL-3.0-or-later"
+}

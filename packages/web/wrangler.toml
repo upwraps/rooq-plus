@@ -1,0 +1,21 @@
+# Cloudflare Pages project rooq (deploy from this folder so functions/ goes too: npx wrangler pages deploy --branch main)
+name = "rooq"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+# shared engine result cache (functions/api/evals.ts, schema.sql)
+[[d1_databases]]
+binding = "EVALS"
+database_name = "rooq-evals"
+database_id = "cd6effeb-73d3-4b96-935f-93c8f753cc26"
+
+# bug reports and automatic error reports from the app (functions/api/log.ts, schema-logs.sql), kept 14 days
+[[d1_databases]]
+binding = "LOGS"
+database_name = "rooq-logs"
+database_id = "26aa283c-0efc-41b1-895e-c070d6f4b33f"
+
+# online games: the rooq-online Worker (packages/online), reached from functions/api/online
+[[services]]
+binding = "ONLINE"
+service = "rooq-online"

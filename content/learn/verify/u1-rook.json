@@ -1,0 +1,395 @@
+{
+ "lesson": "u1-rook",
+ "title": "Mate with the rook",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "5XnPN",
+   "t": "pick",
+   "fen": "1k6/7p/6p1/1N1r2K1/5P1P/6P1/Rb6/8 w - - 1 49",
+   "verdict": "ok",
+   "notes": [
+    "lichess 5XnPN, rated 911, endgame master mate mateIn1 oneMove pillsburysMate"
+   ],
+   "claim": [
+    "d5h5"
+   ],
+   "accepted": [
+    [
+     "d5h5"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "1k6/7p/6pK/1N1r4/5P1P/6P1/Rb6/8 b - - 2 49",
+     "lines": [
+      {
+       "move": "Rh5#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 18
+      },
+      {
+       "move": "Rxb5",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 18
+      },
+      {
+       "move": "Bf6",
+       "score": {
+        "cp": -95
+       },
+       "ep": 0.413,
+       "depth": 18
+      },
+      {
+       "move": "Bc1",
+       "score": {
+        "cp": -357
+       },
+       "ep": 0.212,
+       "depth": 18
+      },
+      {
+       "move": "Rd2",
+       "score": {
+        "cp": -446
+       },
+       "ep": 0.162,
+       "depth": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T2Eha",
+   "t": "pick",
+   "fen": "8/8/2p5/k7/P1K1pr2/8/2P5/4R3 b - - 1 33",
+   "verdict": "ok",
+   "notes": [
+    "lichess T2Eha, rated 887, endgame master mate mateIn1 oneMove rookEndgame"
+   ],
+   "claim": [
+    "e1a1"
+   ],
+   "accepted": [
+    [
+     "e1a1"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "8/8/2p5/8/k1K1pr2/8/2P5/4R3 w - - 0 34",
+     "lines": [
+      {
+       "move": "Ra1#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 25
+      },
+      {
+       "move": "Re3",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 24
+      },
+      {
+       "move": "Kc5",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 24
+      },
+      {
+       "move": "Rb1",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 24
+      },
+      {
+       "move": "Kd4",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dFWGq",
+   "t": "pick",
+   "fen": "4B3/1K5p/1P1k1pp1/r1n5/4R3/6P1/5P1P/8 w - - 2 48",
+   "verdict": "ok",
+   "notes": [
+    "lichess dFWGq, rated 976, endgame mate mateIn1 oneMove"
+   ],
+   "claim": [
+    "a5a8"
+   ],
+   "accepted": [
+    [
+     "a5a8"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "2K1B3/7p/1P1k1pp1/r1n5/4R3/6P1/5P1P/8 b - - 3 48",
+     "lines": [
+      {
+       "move": "Ra8#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 17
+      },
+      {
+       "move": "Nxe4",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 17
+      },
+      {
+       "move": "Ra2",
+       "score": {
+        "cp": -125
+       },
+       "ep": 0.387,
+       "depth": 16
+      },
+      {
+       "move": "Ra6",
+       "score": {
+        "cp": -166
+       },
+       "ep": 0.352,
+       "depth": 16
+      },
+      {
+       "move": "g5",
+       "score": {
+        "cp": -205
+       },
+       "ep": 0.32,
+       "depth": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Uuvm0",
+   "t": "pick",
+   "fen": "1r6/8/P4k1K/4p3/R6P/8/8/8 w - - 1 47",
+   "verdict": "ok",
+   "notes": [
+    "lichess Uuvm0, rated 928, endgame mate mateIn1 oneMove rookEndgame"
+   ],
+   "claim": [
+    "b8h8"
+   ],
+   "accepted": [
+    [
+     "b8h8"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "1r6/P7/5k1K/4p3/R6P/8/8/8 b - - 0 47",
+     "lines": [
+      {
+       "move": "Rh8#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 18
+      },
+      {
+       "move": "Ra8",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 18
+      },
+      {
+       "move": "Re8",
+       "score": {
+        "cp": -609
+       },
+       "ep": 0.096,
+       "depth": 17
+      },
+      {
+       "move": "Rf8",
+       "score": {
+        "cp": -609
+       },
+       "ep": 0.096,
+       "depth": 17
+      },
+      {
+       "move": "Rb6",
+       "score": {
+        "cp": -710
+       },
+       "ep": 0.068,
+       "depth": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JYErG",
+   "t": "pick",
+   "fen": "1k1r1b1r/p2qppp1/1Q3n2/1N6/3P3p/4P1P1/1P3PBP/R1B2RK1 b - - 0 20",
+   "verdict": "ok",
+   "notes": [
+    "lichess JYErG, rated 980, mate mateIn1 middlegame oneMove operaMate"
+   ],
+   "claim": [
+    "a1a8"
+   ],
+   "accepted": [
+    [
+     "a1a8"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "1k1r1b1r/3qppp1/1p3n2/1N6/3P3p/4P1P1/1P3PBP/R1B2RK1 w - - 0 21",
+     "lines": [
+      {
+       "move": "Ra8#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 18
+      },
+      {
+       "move": "Nc3",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 18
+      },
+      {
+       "move": "Nd6",
+       "score": {
+        "cp": -69
+       },
+       "ep": 0.437,
+       "depth": 17
+      },
+      {
+       "move": "Na3",
+       "score": {
+        "cp": -99
+       },
+       "ep": 0.41,
+       "depth": 17
+      },
+      {
+       "move": "Bd2",
+       "score": {
+        "cp": -125
+       },
+       "ep": 0.387,
+       "depth": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Cal8F",
+   "t": "pick",
+   "fen": "8/5p2/4p1pk/8/5P2/5KP1/2rp4/3R4 b - - 1 40",
+   "verdict": "ok",
+   "notes": [
+    "lichess Cal8F, rated 749, endgame mate mateIn1 oneMove rookEndgame"
+   ],
+   "claim": [
+    "d1h1"
+   ],
+   "accepted": [
+    [
+     "d1h1"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "8/5p2/4p1p1/7k/5P2/5KP1/2rp4/3R4 w - - 2 41",
+     "lines": [
+      {
+       "move": "Rh1#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 15
+      },
+      {
+       "move": "g4+",
+       "score": {
+        "cp": -288
+       },
+       "ep": 0.257,
+       "depth": 14
+      },
+      {
+       "move": "Ke3",
+       "score": {
+        "cp": -443
+       },
+       "ep": 0.164,
+       "depth": 14
+      },
+      {
+       "move": "Kf2",
+       "score": {
+        "cp": -462
+       },
+       "ep": 0.154,
+       "depth": 14
+      },
+      {
+       "move": "Kg2",
+       "score": {
+        "cp": -464
+       },
+       "ep": 0.153,
+       "depth": 14
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

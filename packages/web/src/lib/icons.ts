@@ -1,0 +1,87 @@
+// One icon language: 24 grid, 1.75 stroke, round joins, as few shapes as possible.
+const s = (d: string) =>
+  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+
+export const icons = {
+  // sections
+  home: s('<path d="M4.5 10.5 12 4.5l7.5 6V19.5h-15z"/><path d="M10 19.5v-5h4v5"/>'),
+  play: s('<path d="M8 5.5v13l10-6.5z"/>'),
+  // a bot head: antenna, face, two eyes (ears inside the same 16 px as the other icons)
+  bots: s('<rect x="6" y="9" width="12" height="10" rx="3"/><path d="M12 9V6"/><circle cx="12" cy="5" r="1"/><path d="M9.75 13.75h.01M14.25 13.75h.01" stroke-width="2.6"/><path d="M4 12.75v2.5M20 12.75v2.5"/>'),
+  engine: s('<path d="M4.5 16.5a7.5 7.5 0 1 1 15 0"/><path d="M12 15l3.5-4.5"/>'),
+  // go over a game with the coach: a speech bubble with a star
+  review: s('<path d="M5 6.5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-6l-4 3.5v-3.5H7a2 2 0 0 1-2-2z"/><path d="M12 7.6l1.05 2.1 2.3.35-1.65 1.6.4 2.3L12 12.9l-2.1 1.05.4-2.3-1.65-1.6 2.3-.35z"/>'),
+  // look into a position: the evaluation bar and its line
+  analysis: s('<rect x="4.5" y="4.5" width="15" height="15" rx="2"/><path d="M12 4.5v15M4.5 12h15"/><path d="M6.5 4.5H12V12H4.5V6.5a2 2 0 0 1 2-2z" fill="currentColor"/><path d="M12 12h7.5v5.5a2 2 0 0 1-2 2H12z" fill="currentColor"/>'),
+  settings: s('<path d="M4.5 8h9M17.5 8h2M4.5 16h2M10.5 16h9"/><circle cx="15.5" cy="8" r="2"/><circle cx="8.5" cy="16" r="2"/>'),
+  puzzle: s('<path d="M4.6 8.75H8.1a2.5 2.5 0 1 1 3.5 0h3.5v3.5a2.5 2.5 0 1 1 0 3.5v3.5H4.6z"/>'),
+  // the Sandbox: a die
+  dice: s('<rect x="4.5" y="4.5" width="15" height="15" rx="3"/><path d="M8.75 8.75h.01M15.25 8.75h.01M12 12h.01M8.75 15.25h.01M15.25 15.25h.01" stroke-width="2.4"/>'),
+  learn: s('<path d="M12 7c-2-1.5-4.8-2-7.5-1.5v12.5c2.7-.5 5.5 0 7.5 1.5 2-1.5 4.8-2 7.5-1.5V5.5C16.8 5 14 5.5 12 7z"/><path d="M12 7v12.5"/>'),
+  // the Library: two books standing and one leaning
+  library: s('<rect x="4.5" y="4.5" width="4.5" height="15" rx="1"/><rect x="9" y="4.5" width="4.5" height="15" rx="1"/><path d="M14.6 6.6l3.6-1 3.4 13-3.6 1z"/>'),
+  // Library sections: the opening tree, a king, the mate sign, a fork, Aa, a checklist, a trophy
+  secOpenings: s('<circle cx="12" cy="18.5" r="1.75"/><path d="M12 16.75V12.5"/><path d="M12 12.5 6.6 8M12 12.5 17.4 8"/><circle cx="5.5" cy="6.75" r="1.75"/><circle cx="18.5" cy="6.75" r="1.75"/>'),
+  secEndgames: s('<path d="M12 3v3.5M10.25 4.75h3.5"/><path d="M9 11.5c0-1.9 1.3-3.5 3-3.5s3 1.6 3 3.5"/><path d="M8.25 11.5h7.5"/><path d="M9.25 11.5 8.25 17.5h7.5l-1-6"/><path d="M6.75 20.25h10.5"/>'),
+  /** a king on its side: the game is over */
+  secMates: s('<g transform="rotate(90 12 12)"><path d="M12 3.5v3.6M10.2 5.3h3.6"/><path d="M8.7 14.6a3.7 3.7 0 1 1 6.6 0L14.4 18.5H9.6z"/><path d="M7.6 20.5h8.8"/></g>'),
+  secTactics: s('<path d="M12 20v-6.5"/><path d="M12 13.5 6.5 7M12 13.5 17.5 7"/><path d="M6 11V6.5h4.5M18 11V6.5h-4.5"/>'),
+  secGlossary: s('<path d="M3.5 18.5 8 6l4.5 12.5M5.2 14h5.6"/><circle cx="17" cy="15.5" r="3"/><path d="M20 12.5v6"/>'),
+  secRules: s('<path d="M4.5 7.5l1.5 1.5 2.5-3M4.5 14.5l1.5 1.5 2.5-3"/><path d="M11.5 7.5h8M11.5 14.5h8M11.5 19.5h5"/>'),
+  secGames: s('<path d="M7.5 4.5h9v4a4.5 4.5 0 0 1-9 0z"/><path d="M12 13v3.5M8.5 19.5h7"/><path d="M7.5 6H5a2.5 2.5 0 0 0 2.8 3.2M16.5 6H19a2.5 2.5 0 0 1-2.8 3.2"/>'),
+  star: s('<path d="M12 4.5l2.3 4.7 5.2.8-3.8 3.6.9 5.1L12 16.3l-4.6 2.4.9-5.1-3.8-3.6 5.2-.8z"/>'),
+  credits: s('<circle cx="12" cy="12" r="7.5"/><path d="M12 11v5"/><path d="M12 8h.01"/>'),
+  // actions
+  search: s('<circle cx="11" cy="11" r="6"/><path d="M15.5 15.5 19.5 19.5"/>'),
+  import: s('<path d="M12 4.5v10.5"/><path d="M7.5 11l4.5 4.5 4.5-4.5"/><path d="M5 19.5h14"/>'),
+  clock: s('<circle cx="12" cy="12" r="7.5"/><path d="M12 8v4l2.5 2"/>'),
+  user: s('<circle cx="12" cy="8.5" r="3.5"/><path d="M5.5 19.5c1-3.5 3.5-5 6.5-5s5.5 1.5 6.5 5"/>'),
+  chev: s('<path d="M9.5 6.5 15 12l-5.5 5.5"/>'),
+  back: s('<path d="M14.5 6.5 9 12l5.5 5.5"/>'),
+  first: s('<path d="M6.5 6v12"/><path d="M17.5 6.5 12 12l5.5 5.5"/>'),
+  prev: s('<path d="M14.5 6.5 9 12l5.5 5.5"/>'),
+  next: s('<path d="M9.5 6.5 15 12l-5.5 5.5"/>'),
+  last: s('<path d="M17.5 6v12"/><path d="M6.5 6.5 12 12l-5.5 5.5"/>'),
+  flip: s('<path d="M8 4.5v15"/><path d="M5 7.5l3-3 3 3"/><path d="M16 19.5v-15"/><path d="M13 16.5l3 3 3-3"/>'),
+  more: s('<path d="M6 12h.01M12 12h.01M18 12h.01" stroke-width="2.6"/>'),
+  info: s('<circle cx="12" cy="12" r="7.5"/><path d="M12 11v5"/><path d="M12 8h.01"/>'),
+  close: s('<path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/>'),
+  paste: s('<rect x="6" y="5" width="12" height="15" rx="2"/><path d="M9.5 5V4h5v1"/>'),
+  look: s('<path d="M12 4.5a7.5 7.5 0 1 0 0 15c1.2 0 1.8-.8 1.8-1.7 0-1.2-1-1.6-1-2.6 0-.9.7-1.4 1.7-1.4h1.6c1.8 0 3.4-1.4 3.4-3.6 0-3.3-3.4-5.7-7.5-5.7z"/><circle cx="8.3" cy="11" r=".9" fill="currentColor" stroke="none"/><circle cx="11" cy="8" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="8.6" r=".9" fill="currentColor" stroke="none"/>'),
+  edit: s('<path d="M4.5 19.5h4l9.8-9.8a2.1 2.1 0 0 0-3-3L5.5 16.5z"/><path d="M13.5 8.5l2 2"/>'),
+  image: s('<rect x="4.5" y="5" width="15" height="14" rx="2"/><circle cx="9.5" cy="10" r="1.5"/><path d="M19.5 16l-4.5-4.5-8 7.5"/>'),
+  sound: s('<path d="M5 9.5h3l4-3.5v12l-4-3.5H5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/>'),
+  keyboard: s('<rect x="3.5" y="6.5" width="17" height="11" rx="2"/><path d="M7 10h.01M10 10h.01M13 10h.01M16 10h.01M8 14h8"/>'),
+  clear: s('<path d="M6 7.5h12M9.5 7.5V5.5h5v2M7.5 7.5l.8 11h7.4l.8-11"/>'),
+  flag: s('<path d="M6 20V4.5"/><path d="M6 5h11l-2.5 4 2.5 4H6"/>'),
+  undo: s('<path d="M9 13.5 4.5 9 9 4.5"/><path d="M4.5 9H14a5.5 5.5 0 0 1 0 11h-3"/>'),
+  add: s('<path d="M12 5.5v13M5.5 12h13"/>'),
+  retry: s('<path d="M5 12a7 7 0 1 0 2-4.9"/><path d="M5 4.5V8h3.5"/>'),
+  eye: s('<path d="M3.5 12s3-6 8.5-6 8.5 6 8.5 6-3 6-8.5 6-8.5-6-8.5-6z"/><circle cx="12" cy="12" r="2.5"/>'),
+  arrow: s('<path d="M5 12h14"/><path d="M13.5 6.5 19 12l-5.5 5.5"/>'),
+  collapse: s('<rect x="4.5" y="5" width="15" height="14" rx="2"/><path d="M9.5 5v14"/><path d="M15 10l-2 2 2 2"/>'),
+  expand: s('<rect x="4.5" y="5" width="15" height="14" rx="2"/><path d="M9.5 5v14"/><path d="M13 10l2 2-2 2"/>'),
+  focus: s('<path d="M4.5 9V6.5a2 2 0 0 1 2-2H9M15 4.5h2.5a2 2 0 0 1 2 2V9M19.5 15v2.5a2 2 0 0 1-2 2H15M9 19.5H6.5a2 2 0 0 1-2-2V15"/>'),
+  fullscreen: s('<path d="M4.5 9.5v-5h5M14.5 4.5h5v5M19.5 14.5v5h-5M9.5 19.5h-5v-5"/>'),
+  hint: s('<path d="M9.5 17.5h5M10.5 20h3"/><path d="M12 4.5a5.5 5.5 0 0 0-3.2 10c.5.4.7.9.7 1.5v1.5h5V16c0-.6.2-1.1.7-1.5A5.5 5.5 0 0 0 12 4.5z"/>'),
+  copy: s('<rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 8.5v-2a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/>'),
+  doc: s('<path d="M7 4.5h7l4 4v11H7z"/><path d="M14 4.5v4h4"/><path d="M9.5 13h6M9.5 16h4"/>'),
+  aggressive: s('<circle cx="12" cy="12" r="6"/><path d="M12 3.5v4M12 16.5v4M3.5 12h4M16.5 12h4"/>'),
+  solid: s('<path d="M12 4.5l6.5 2.5v5c0 3.8-2.7 6.4-6.5 7.5-3.8-1.1-6.5-3.7-6.5-7.5V7z"/>'),
+  trappy: s('<path d="M15 5.5v7a4.5 4.5 0 0 1-9 0V11"/><path d="M4 13l2-2 2 2"/>'),
+  steady: s('<path d="M4.5 12h3l2-4 4 8 2-4h4"/>'),
+  // puzzle modes (M3)
+  check: s('<path d="M5.5 12.5l4 4 9-9"/>'),
+  cross: s('<path d="M7 7l10 10M17 7 7 17"/>'),
+  storm: s('<path d="M13.5 3.5 6 13.5h5.5l-1 7 7.5-10h-5.5z"/>'),
+  survival: s('<path d="M12 19.5s-7-4.3-7-9.5a3.8 3.8 0 0 1 7-2 3.8 3.8 0 0 1 7 2c0 5.2-7 9.5-7 9.5z"/>'),
+  streak: s('<path d="M12 20.5a6 6 0 0 0 6-6c0-4-3-6-4-9.5-1.5 2-2 3.5-2 5-1-1-1.5-2-1.5-3C8 9 6 11.5 6 14.5a6 6 0 0 0 6 6z"/>'),
+  themes: s('<rect x="4.5" y="4.5" width="6" height="6" rx="1.5"/><rect x="13.5" y="4.5" width="6" height="6" rx="1.5"/><rect x="4.5" y="13.5" width="6" height="6" rx="1.5"/><rect x="13.5" y="13.5" width="6" height="6" rx="1.5"/>'),
+  sets: s('<path d="M5 7h14M5 12h14M5 17h9"/>'),
+  cycle: s('<path d="M18.5 9A7 7 0 0 0 6 7.5"/><path d="M5.5 15a7 7 0 0 0 12.5 1.5"/><path d="M6 4v3.5h3.5M18 20v-3.5h-3.5"/>'),
+  blind: s('<path d="M4 4l16 16"/><path d="M9.8 6.3A8.6 8.6 0 0 1 12 6c5.5 0 8.5 6 8.5 6a14 14 0 0 1-2.6 3.4M14.5 17.6A8 8 0 0 1 12 18c-5.5 0-8.5-6-8.5-6a14 14 0 0 1 3.3-4"/>'),
+  progress: s('<path d="M5 19.5v-6M10 19.5v-10M15 19.5v-14M20 19.5v-8"/>'),
+  deck: s('<rect x="5" y="7.5" width="11" height="13" rx="2"/><path d="M8.5 4.5h8.5a2 2 0 0 1 2 2v10.5"/>'),
+  calendar: s('<rect x="4.5" y="5.5" width="15" height="14" rx="2"/><path d="M4.5 10h15M8.5 3.5v4M15.5 3.5v4"/>'),
+  link: s('<path d="M10 14l4-4"/><path d="M8.5 11.5 6.5 13.5a3 3 0 0 0 4 4l2-2"/><path d="M15.5 12.5l2-2a3 3 0 0 0-4-4l-2 2"/>'),
+};

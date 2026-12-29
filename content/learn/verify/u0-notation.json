@@ -1,0 +1,159 @@
+{
+ "lesson": "u0-notation",
+ "title": "Writing moves down",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u0-10risj",
+   "t": "rule",
+   "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal san:e4: e4",
+    "e4 0.532 (best e4 0.524)"
+   ],
+   "lines": [
+    {
+     "move": "e4",
+     "score": {
+      "cp": 26
+     },
+     "ep": 0.524,
+     "depth": 35
+    }
+   ],
+   "claim": [
+    "e2e4"
+   ],
+   "accepted": [
+    [
+     "e2e4"
+    ]
+   ]
+  },
+  {
+   "id": "u0-19h4aw",
+   "t": "rule",
+   "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+   "verdict": "ok",
+   "notes": [
+    "goal san:Nf3: Nf3",
+    "Nf3 0.532 (best Nf3 0.526)"
+   ],
+   "lines": [
+    {
+     "move": "Nf3",
+     "score": {
+      "cp": 28
+     },
+     "ep": 0.526,
+     "depth": 33
+    }
+   ],
+   "claim": [
+    "g1f3"
+   ],
+   "accepted": [
+    [
+     "g1f3"
+    ]
+   ]
+  },
+  {
+   "id": "u0-ocx2on",
+   "t": "rule",
+   "fen": "r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 4",
+   "verdict": "ok",
+   "notes": [
+    "goal san:Bxc6: Bxc6",
+    "Bxc6 0.501 (best Ba4 0.528)"
+   ],
+   "lines": [
+    {
+     "move": "Ba4",
+     "score": {
+      "cp": 30
+     },
+     "ep": 0.528,
+     "depth": 32
+    }
+   ],
+   "claim": [
+    "b5c6"
+   ],
+   "accepted": [
+    [
+     "b5c6"
+    ]
+   ]
+  },
+  {
+   "id": "u0-suhpf",
+   "t": "rule",
+   "fen": "4k3/8/8/8/8/8/8/3QK3 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal san:Qh5+: Qh5+",
+    "Qh5+: tablebase win before, loss for the other side after"
+   ],
+   "claim": [
+    "d1h5"
+   ],
+   "accepted": [
+    [
+     "d1h5"
+    ]
+   ]
+  },
+  {
+   "id": "u0-147ukj",
+   "t": "rule",
+   "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/4P3/5N2/PPPPBPPP/RNBQK2R w KQkq - 4 4",
+   "verdict": "ok",
+   "notes": [
+    "goal castle: O-O",
+    "O-O 0.461 (best Nc3 0.484)"
+   ],
+   "lines": [
+    {
+     "move": "Nc3",
+     "score": {
+      "cp": -17
+     },
+     "ep": 0.484,
+     "depth": 33
+    }
+   ],
+   "claim": [
+    "e1g1"
+   ],
+   "accepted": [
+    [
+     "e1g1"
+    ]
+   ]
+  },
+  {
+   "id": "u0-tq82qf",
+   "t": "rule",
+   "fen": "8/1P6/8/8/8/5k2/8/4K3 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal san:b8=Q: b8=Q",
+    "b8=Q: tablebase win before, loss for the other side after"
+   ],
+   "claim": [
+    "b7b8q"
+   ],
+   "accepted": [
+    [
+     "b7b8q"
+    ]
+   ]
+  }
+ ]
+}

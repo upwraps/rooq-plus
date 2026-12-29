@@ -1,0 +1,138 @@
+{{Short description|German-British chess player (1842–1888)}}
+{{Use British English|date=August 2014}}
+{{Use dmy dates|date=April 2026}}
+{{Infobox chess player
+|name=Johannes Zukertort
+|image= Zukertort, Johannes Hermann "-1" - DPLA - 178f6bd2074f2347becb2e4ebeabd45b (cropped).jpg
+|caption=Zukertort, early 1880s
+|birth_name=Johannes Hermann Zukertort
+|country= [[German Empire]] {{small|(before 1878)}}<br />[[United Kingdom]] {{small|(after 1878)}}
+|birth_date={{Birth date|df=yes|1842|9|7}}
+|birth_place=[[Lublin]], [[Congress Poland]], [[Russian Empire]]
+|death_date={{Death date and age|df=yes|1888|6|20|1842|9|7}}
+|death_place= [[London]], England
+}}
+
+'''Johannes Hermann Zukertort''' ({{langx|pl|Jan Hermann Cukiertort}};<ref>"[[Magazyn Szachista]]" nr 7/2010, page 3</ref> 7 September 1842 – 20 June 1888) was a Polish-born British-German [[chess master]]. He was one of the leading world players for most of the 1870s and 1880s, but lost to [[Wilhelm Steinitz]] in the [[World Chess Championship 1886]], which is generally regarded as the first [[World Chess Championship]] match. He was also defeated by Steinitz in 1872 in an unofficial championship.
+
+Zukertort filled his relatively short life with a wide range of other achievements as a soldier, musician, linguist, journalist and political activist.
+
+==Early life and non-chess achievements==
+Zukertort was born on 7&nbsp;September 1842 in [[Lublin]], [[Congress Poland]], [[Russian Empire]] as Jan Hermann Cukiertort. He said that his mother was the Baroness Krzyżanowska (Krzyzanovska).<ref>{{cite web |title=[no title cited] |website=geocities.com |url=http://www.geocities.com/SiliconValley/Lab/7378/relative.htm |url-status=dead |archive-url=https://web.archive.org/web/20091026154914/http://www.geocities.com/siliconvalley/lab/7378/relative.htm |archive-date=2009-10-26 |via=webcitation.org}}{{Unreliable source? |failed=y |date=December 2013}} – link presumed dead, because original ref was a bare link to an archive.</ref> His parents were Polish Jews who converted to [[Christian mission|Protestant Christianity]] and missionized for the London Society for Promoting Christianity Amongst the Jews.<ref>{{cite web |title=Jews in Poland |website=ceeol.com |url=http://www.ceeol.com/aspx/getdocument.aspx?logid=5&id=F80C59BA-AD9E-411E-92E1-3D904FD43598}} {{full citation needed|date=April 2021}}</ref><ref>{{Cite book |last=Domański |first=Cezary W. |url=https://books.google.com/books?id=Jy1wAAAAMAAJ |title=Arcymistrz z Lublina: prawda i legenda o Janie Hermanie Zukertorcie, wybitnym szachiście XIX wieku, uczestniku meczu o mistrzostwo świata |last2=Lissowski |first2=Tomasz |last3=Macieja |first3=Bartłomiej |date=2002 |publisher=Wydawnictwo Szachowe "Penelopa" |language=pl}}</ref> Because the Christian Protestant mission among the Jewish population in Russian-occupied Poland was considered illegal and heretical{{citation needed|date=November 2022}}, the Zukertort family emigrated to [[Prussia]]. He was educated at the gymnasium of [[Breslau]] (now Wrocław), and in 1866 at the [[University of Breslau]], from which he graduated in medicine in 1866. As a member of the medical corps of the Prussian army he saw service in 1866 during the [[Austro-Prussian War]],  and again during the [[Franco-Prussian War]] of 1870–1871.
+
+Zukertort is widely suspected of having embellished his biography.{{citation needed|date=August 2019}} In an account of his life for the ''[[Eastern Daily Press]]'' in 1872 many claims were made on his behalf: aristocratic descent, fluency in nine languages (fourteen, according to other sources), and proficiency in swordsmanship, [[dominoes]], and [[whist]]; it was also stated that he had played 6,000&nbsp;games of chess with [[Adolf Anderssen]], fought in numerous battles, and was awarded the [[Order of the Red Eagle]], the Iron Cross of the [[German Army]], and seven other medals. He also found time to get an [[M.D.]] at [[Breslau]] in 1865, and work on the staff of the ''[[Allgemeine Zeitung]]'' – [[Otto von Bismarck]]'s private organ – in addition to writing two chess books and working as the editor of a chess magazine for several years. ''[[The Oxford Companion to Chess]]'' comments, "There is some truth in the last sentence: He was co-author of the books [and] co-editor of the chess magazine."<ref>{{cite book |title=The Oxford Companion to Chess |pages=387–388 |title-link=The Oxford Companion to Chess |year=1984 |publisher=Oxford University Press |isbn=0-19-217540-8}} {{full citation needed|date=April 2021}}</ref>
+
+==Chess career==
+
+===Style of play===
+In an age where the majority of players played exclusively [[King's Pawn Game|1.e4]], Zukertort was an occasional early experimenter with openings such as [[Zukertort Opening|1.Nf3]] and [[English Opening|1.c4]].
+
+In his prime Zukertort also excelled at [[blindfold chess]]. In 1876, he played sixteen games simultaneously while blindfolded, winning eleven, drawing four, and losing only one.
+
+===Learning chess===
+Zukertort learned to play chess in [[Breslau]] when he was about age 19. Entering a tournament in that city, and receiving the [[Odds (chess)|odds]] of the queen, he lost every game, whereupon he took up the study of Bilguer's ''[[Handbuch des Schachspiels|Handbuch]]'',{{citation needed|date=April 2021}} with the result that in 1862 he won games from the leading German chess player [[Adolf Anderssen]] at the odds of a knight. Zukertort studied with Anderssen, and within only a few years he became one of the strongest players in Germany.
+
+Among many other notable matches that Zukertort played with Anderssen, he defeated him in 1866, lost in 1868 by a score of eight wins, three losses, one [[draw (chess)|draw]], and finally defeated him convincingly (5–2; no draws) in a match in 1871.<ref name="endgameNLChessMatches">{{cite web | title=Chess Matches: from Lopez to Kramnik | url=http://www.endgame.nl/match.htm | url-status=dead | archive-url=https://archive.today/20121209031335/http://www.endgame.nl/match.htm | archive-date=9 December 2012 | df=dmy-all}}</ref> In 1867 he moved to [[Berlin]] and in 1872 to London. In that year, he played [[Wilhelm Steinitz]] in London, losing&nbsp;9–3 (7&nbsp;losses, 1&nbsp;win, 4&nbsp;draws).<ref name="endgameNLChessMatches"/>
+
+===Late 1870s–early 1880s===
+Although Zukertort lost both his matches against Steinitz, he proved that he was superior to other opponents throughout the late 1870s and early 1880s.<ref name="chessmetricsPlayerProfileZukertort">{{cite web | url=http://chessmetrics.com/cm/CM2/PlayerProfile.asp?Params=199510SSSSS3S147051000000111000000000036010100 | title=Chessmetrics Player Profile: Johannes Zukertort }}</ref> During this period top-class tournaments were rare<ref name="Fine1952WorldsGreatChessGames"/> and Zukertort's best performances were mostly in matches, notably against Anderssen in 1871 and [[Joseph Henry Blackburne]] in 1881 (6&nbsp;wins, 2&nbsp;losses, 5&nbsp;draws).<ref name="chessmetricsPlayerProfileZukertort" /><ref name="chessarchBlackburneZukertortMatch1881">{{cite web |title=The Blackburne–Zukertort Match, London 1881 |url=http://www.chessarch.com/excavations/0010_bla_zuk/1881blzu.shtml}}</ref> Nonetheless Zukertort was one of the most successful tournament players of his time: third place behind Steinitz and Blackburne at London, 1872; first place at [[Cologne]], and second at [[Leipzig]] in 1877; tied for first with [[Simon Winawer]] at the [[Paris 1878 chess tournament]] and beat Winawer in the playoff; second at [[Berlin]] in 1881, behind Blackburne; tied for fourth at [[Vienna]] in 1882; first at London in 1883, 3&nbsp;points ahead of Steinitz. The 1878 win in Paris led to some suggestion that Zukertort was the world's leading player, although Steinitz did not compete.{{refn|"''We may mention that since Mr.&nbsp;Morphy gave up playing public chess, and since Herr&nbsp;Steinitz refused to engage in tournaments, Herr&nbsp;Zukertort is entitled to the rank of chess champion of the world, having taken first prize at the Paris tourney last year."'' — [[Irish Times]] (6&nbsp;March 1879) cited by [[Edward Winter (chess historian)|Winter]] on ''ChessHistory.com''&nbsp;.<ref name="WinterWorldChessChampion"/>}}
+
+Zukertort's win in the [[London 1883 chess tournament]] was his most significant success: He won his games against most of the world's leading players, scoring 22/26, and he finished 3&nbsp;points ahead of Steinitz, who was second with 19/26.<ref name="WeeksLondon1883">Mark Weeks' Chess Pages: {{cite web |title=1883 London Tournament |url=http://www.mark-weeks.com/chess/y3lon-ix.htm}}</ref> This tournament established that Steinitz and Zukertort were clearly the best two players in the world, and led to the [[World Chess Championship]] match between these two.<ref>"The Centenary Match, Kasparov–Karpov III", [[Raymond Keene]] and David Goodman, Batsford 1986, p.9</ref>
+
+The [[World Chess Championship 1886|1886 World Chess Championship match]] lasted from 11&nbsp;January to 29&nbsp;March 1886. After building up a 4–1&nbsp;lead Zukertort wilted, lost four of the last five games, and lost the match by 12½–7½.<ref name="WeeksSteinitzZukertort1886Table">{{cite web | title=World Chess Championship: 1886 Steinitz–Zukertort Title Match | url=http://www.mark-weeks.com/chess/y6sz$wix.htm}}</ref>
+
+===Decline and death===
+After his 1886 defeat, Zukertort's health suffered and he was a greatly weakened player for the remaining two years of his life. Diagnoses of his ailments include [[rheumatism]], [[coronary heart disease]], [[kidney]] problems, and [[arteriosclerosis]]. His results after the 1886 match declined steeply: Seventh at London, and third at [[Nottingham]] in 1886; fifteenth at Frankfurt, and fourth at London in 1887; lost a match in 1887 against Blackburne (1&nbsp;win, 5&nbsp;losses, and 8&nbsp;draws); and seventh at London in 1888.<ref name="WeeksSteinitzZukertort1886Table" /><ref name="chesscornerWorldchampsSteinitz">{{cite web | title=World Chess Champions: Wilhelm Steinitz | url=http://www.chesscorner.com/worldchamps/steinitz/steinitz.htm}}</ref>
+
+Poor health and lack of physical stamina appeared to be one of Zukertort's two long-term weaknesses: Some commentators attributed to illness the severity of his defeat in the 1872 match against Steinitz;<ref name="WinterWorldChessChampion">{{cite web |author-link=Edward Winter (chess historian) |first=Edward |last=Winter |title=Early Uses of 'World Chess Champion' |website=ChessHistory |url=http://www.chesshistory.com/winter/extra/champion.html}}</ref> aside from the tournaments mentioned above, in the 1883 London tournament he won 22&nbsp;of his first 23&nbsp;games – enough to give him an uncatchable lead – but lost his last 3&nbsp;games.
+
+His other weakness was that, while no one had greater attacking flair, Zukertort never approached Steinitz' understanding of positional play, and Steinitz often outmaneuvered him fairly simply.<ref name="Fine1952WorldsGreatChessGames">{{cite book | author=Fine, R. | title=The World's Great Chess Games | year=1952 | publisher=Andre Deutsch (now as paperback from Dover) }}</ref>
+
+[[File:Brompton Cemetery – 20180204 133944 (39455874844).jpg|thumb|Rededicated grave of Zukertort, in Brompton Cemetery]]
+Zukertort died on 20&nbsp;June 1888, in London, from a [[Intracerebral hemorrhage|cerebral haemorrhage]] after playing a game in a tournament at [[Simpson's-in-the-Strand|Simpson's Divan]], which he was leading at the time. He is buried in [[Brompton Cemetery]], London.<ref>[https://en.chessbase.com/post/zukertort-s-grave-discovered Chessbase: Zukertort's grave discovered]</ref>
+
+==Notable games==
+{{chess diagram
+|floatright
+|
+|  |  |rd|  |  |  |  |kd
+|pd|bd|  |  |qd|  |  |pl
+|  |pd|  |  |  |  |  |
+|  |  |  |pl|pd|  |  |
+|  |  |  |  |pd|  |  |
+|  |pl|  |  |rl|  |  |
+|pl|bl|rd|ql|  |  |pl|pl
+|  |  |  |  |  |rl|kl|
+|{{hidden |multiline=y |ta1=left |fw1=normal |Zukertort-Blackburne, 1883. Zukertort (white) here played 28 Qb4!! and the queen cannot be taken, due to: 28...Qxb4 29 Bxe5+ Kxh7 30 Rh3+ and mate soon follows.}}
+}}
+* [http://www.chessgames.com/perl/chessgame?gid=1152032 Zukertort vs. NN, Leipzig, 1877, Vienna Game: Vienna Gambit (C26), 1–0] White sacrifices the queen and hunts the black king to death. In the final position, 17.Bf4 mate is unavoidable.
+* [http://www.chessgames.com/perl/chessgame?gid=1001802 Mikhail Chigorin vs. Zukertort, Tnmt, London 1883, Spanish Game: Berlin Defense. Rio de Janeiro Variation (C67), 0–1] Two strong central pawns against the white king.
+* [http://www.chessgames.com/perl/chessgame?gid=1001854 Zukertort vs. Joseph Henry Blackburne, London, 1883] Zukertort sacrifices his [[Queen (chess)|queen]] but Blackburne cannot accept, Zukertort sacrifices a [[Rook (chess)|rook]] which Blackburne declines, soon Zukertort forces Blackburne to take the rook and resign three moves later. [[Wilhelm Steinitz|Steinitz]] described this as "one of the most brilliant games on record".<ref>[http://www.chessarch.com/excavations/item.php?a=1&source=New_York_Turf,_Field_and_Farm&date=1883.05.25 Turf, Field and Farm (New York)], 25 May 1883</ref>
+
+==See also==
+* [[Tennison Gambit]], also known as the Zukertort Gambit.
+* [[List of Jewish chess players]]
+
+==References==
+{{reflist|25em}}
+* {{Jewish Encyclopedia |title=Zukertort, Johannes Hermann |url=http://www.jewishencyclopedia.com/articles/15294-zukertort-johannes-hermann}}
+
+==Further reading==
+*{{Jewish Encyclopedia |noicon=1 |no-prescript=1 |url=http://www.jewishencyclopedia.com/articles/15294-zukertort-johannes-hermann |title=Zukertort, Johannes Hermann}}
+*{{Cite book
+|last=Rudel|first=David
+|year=2009
+|title=Bxh7+
+|publisher=[[Thinkers Press]]
+|isbn = 978-1-888710-37-3
+}}
+*{{Cite book
+|last=Rudel|first=David
+|year=2009
+|title=Zuke 'Em: The Colle–Zukertort Revolutionized
+|publisher=[[Thinkers Press]]
+|isbn = 978-1-888710-39-7
+}}
+*{{Cite book
+|last=Olson|first=A.
+|year=1912
+|title=J.H. Zukertort
+|place=Stockholm
+}}
+*{{Cite book
+|last=Adams|first=J.
+|year=1989
+|title=Johannes Zukertort Artist of the Chessboard
+|place=Yorklyn
+}}
+*{{Cite book
+|last1=Domański|first1=C.W.
+|last2=Lissowski|first2=T.
+|year=2002
+|title=Arcymistrz z Lublina
+|place=Warsaw
+}}
+
+==External links==
+* {{chessgames player|id=10427}}
+* [http://www.chesshistory.com/winter/extra/zukertort.html "J.H. Zukertort's Alleged Accomplishments"] by Edward Winter
+* [https://britishchessnews.com/2020/06/20/remembering-johannes-zukertort-07-ix-1842-20-vi-1888/ "Remembering Johannes Zukertort (07-ix-1842 20-vi-1888)"] from British Chess News
+
+{{Authority control}}
+
+{{DEFAULTSORT:Zukertort, Johannes}}
+[[Category:1842 births]]
+[[Category:1888 deaths]]
+[[Category:19th-century Polish chess players]]
+[[Category:19th-century British people]]
+[[Category:Jewish chess players]]
+[[Category:Polish people of Jewish descent]]
+[[Category:German people of Polish-Jewish descent]]
+[[Category:British people of Polish-Jewish descent]]
+[[Category:People from Lublin Governorate]]
+[[Category:Chess players from Lublin]]
+[[Category:Allgemeine Zeitung people]]
+[[Category:Burials at Brompton Cemetery]]
+[[Category:19th-century German chess players]]
+[[Category:19th-century British chess players]]
+[[Category:Jews and Judaism in Lublin]]

@@ -1,0 +1,92 @@
+{
+ "lesson": "u0-mate",
+ "title": "Checkmate and draws",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u0-xth9s7",
+   "t": "choose",
+   "fen": "7k/5Q2/6K1/8/8/8/8/8 b - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "Checkmate: rule mate is false",
+    "Stalemate: rule stalemate is true",
+    "Neither: rule none is false"
+   ]
+  },
+  {
+   "id": "u0-3pn5nz",
+   "t": "choose",
+   "fen": "7k/6Q1/6K1/8/8/8/8/8 b - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "Checkmate: rule mate is true",
+    "Stalemate: rule stalemate is false",
+    "Neither: rule none is false"
+   ]
+  },
+  {
+   "id": "u0-b6g1nb",
+   "t": "choose",
+   "fen": "7k/8/5K2/8/8/8/8/6Q1 b - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "Checkmate: rule mate is false",
+    "Stalemate: rule stalemate is false",
+    "Neither: rule none is true"
+   ]
+  },
+  {
+   "id": "u0-unf7w",
+   "t": "rule",
+   "fen": "7k/8/6K1/8/8/8/8/5Q2 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal mate: Qf8#",
+    "Qf8#: tablebase win before, loss for the other side after"
+   ],
+   "claim": [
+    "f1f8"
+   ],
+   "accepted": [
+    [
+     "f1f8"
+    ]
+   ]
+  },
+  {
+   "id": "u0-1st5vx",
+   "t": "rule",
+   "fen": "6k1/8/6K1/8/8/8/8/R7 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal mate: Ra8#",
+    "Ra8#: tablebase win before, loss for the other side after"
+   ],
+   "claim": [
+    "a1a8"
+   ],
+   "accepted": [
+    [
+     "a1a8"
+    ]
+   ]
+  },
+  {
+   "id": "u0-1c423i",
+   "t": "choose",
+   "fen": "8/8/8/4k3/8/8/2B5/4K3 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "tablebase: draw (dtz 0, dtm 0)",
+    "Yes: rule tb:win is false",
+    "tablebase: draw (dtz 0, dtm 0)",
+    "No: rule tb:draw is true"
+   ]
+  }
+ ]
+}

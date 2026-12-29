@@ -1,0 +1,17 @@
+node_modules
+dist
+packages/*/dist
+test-results
+playwright-report
+.wrangler
+*.log
+packages/web/dist-test
+scripts/bots/.out
+packages/web/public/models/*.onnx
+packages/web/public/models/*.bin
+# puzzle packs: built from the lichess CC0 dump by scripts/puzzles/build.py (75 MB)
+packages/web/public/puzzles/
+# Learn: engine caches of the content build and QA
+content/learn/sf-cache.json
+content/learn/qa-cache.json
+content/learn/qa-tb-cache.json

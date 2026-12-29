@@ -1,0 +1,107 @@
+{
+ "lesson": "u4-traps",
+ "title": "Early attacks on f7",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u4-1bsvbu",
+   "t": "line",
+   "fen": "r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+   "verdict": "ok",
+   "notes": [
+    "needs stopmate: g6 Qe7 Qf6"
+   ],
+   "claim": [
+    "g7g6"
+   ],
+   "lines": [
+    {
+     "move": "g6",
+     "score": {
+      "cp": 39
+     },
+     "ep": 0.536,
+     "depth": 23
+    },
+    {
+     "move": "Qe7",
+     "score": {
+      "cp": 19
+     },
+     "ep": 0.517,
+     "depth": 23
+    },
+    {
+     "move": "Qf6",
+     "score": {
+      "cp": -4
+     },
+     "ep": 0.496,
+     "depth": 23
+    },
+    {
+     "move": "Nh6",
+     "score": {
+      "cp": -31
+     },
+     "ep": 0.471,
+     "depth": 23
+    },
+    {
+     "move": "d5",
+     "score": {
+      "cp": -174
+     },
+     "ep": 0.345,
+     "depth": 23
+    },
+    {
+     "move": "Ke7",
+     "score": {
+      "cp": -400
+     },
+     "ep": 0.187,
+     "depth": 23
+    },
+    {
+     "move": "Qh4",
+     "score": {
+      "mate": -2
+     },
+     "ep": 0,
+     "depth": 22
+    },
+    {
+     "move": "Qg5",
+     "score": {
+      "mate": -2
+     },
+     "ep": 0,
+     "depth": 22
+    }
+   ],
+   "accepted": [
+    [
+     "g7g6",
+     "d8e7",
+     "d8f6"
+    ]
+   ]
+  },
+  {
+   "id": "u4-1t2boi",
+   "t": "choose",
+   "fen": "rnbqk1nr/pppp1ppp/8/2b1p3/2B1P3/5Q2/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+   "verdict": "ok",
+   "notes": [
+    "Nf6: 0.509 EP, 10 cp",
+    "Nc6: 0.000 EP, -10000 cp",
+    "d6: 0.000 EP, -10000 cp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+/* Piece artwork. The board host sets --pc-wP ... --pc-bK from the chosen set (settings.pieceVars). */
+.rq-piece.white.pawn { background-image: var(--pc-wP); }
+.rq-piece.white.knight { background-image: var(--pc-wN); }
+.rq-piece.white.bishop { background-image: var(--pc-wB); }
+.rq-piece.white.rook { background-image: var(--pc-wR); }
+.rq-piece.white.queen { background-image: var(--pc-wQ); }
+.rq-piece.white.king { background-image: var(--pc-wK); }
+.rq-piece.black.pawn { background-image: var(--pc-bP); }
+.rq-piece.black.knight { background-image: var(--pc-bN); }
+.rq-piece.black.bishop { background-image: var(--pc-bB); }
+.rq-piece.black.rook { background-image: var(--pc-bR); }
+.rq-piece.black.queen { background-image: var(--pc-bQ); }
+.rq-piece.black.king { background-image: var(--pc-bK); }

@@ -1,0 +1,459 @@
+{
+ "lesson": "u2-free",
+ "title": "Free pieces",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "k0ioH",
+   "t": "pick",
+   "fen": "1r2k3/5pb1/4p3/3pP3/Pq6/p1Q2B2/P5R1/K5R1 w - - 10 47",
+   "verdict": "ok",
+   "notes": [
+    "lichess k0ioH, rated 788, endgame hangingPiece master mate mateIn1 oneMove"
+   ],
+   "claim": [
+    "b4c3"
+   ],
+   "accepted": [
+    [
+     "b4c3"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "1r2k3/5pR1/4p3/3pP3/Pq6/p1Q2B2/P7/K5R1 b - - 0 47",
+     "lines": [
+      {
+       "move": "Qxc3#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 17
+      },
+      {
+       "move": "Qb2+",
+       "score": {
+        "cp": -575
+       },
+       "ep": 0.107,
+       "depth": 16
+      },
+      {
+       "move": "Qb6",
+       "score": {
+        "cp": -683
+       },
+       "ep": 0.075,
+       "depth": 16
+      },
+      {
+       "move": "Qb7",
+       "score": {
+        "cp": -695
+       },
+       "ep": 0.072,
+       "depth": 16
+      },
+      {
+       "move": "Qb1+",
+       "score": {
+        "cp": -910
+       },
+       "ep": 0.034,
+       "depth": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3FCbh",
+   "t": "pick",
+   "fen": "1k1r2r1/pp1n1p1p/2pqpp2/Q7/2PP4/P4B1P/1P3PP1/1K1R3R b - - 0 17",
+   "verdict": "ok",
+   "notes": [
+    "lichess 3FCbh, rated 989, hangingPiece master mate mateIn1 middlegame oneMove queensideAttack"
+   ],
+   "claim": [
+    "a5d8"
+   ],
+   "accepted": [
+    [
+     "a5d8"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "1k1r4/pp1n1p1p/2pqpp2/Q5r1/2PP4/P4B1P/1P3PP1/1K1R3R w - - 1 18",
+     "lines": [
+      {
+       "move": "Qxd8#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 18
+      },
+      {
+       "move": "Qe1",
+       "score": {
+        "cp": 81
+       },
+       "ep": 0.574,
+       "depth": 18
+      },
+      {
+       "move": "Qc3",
+       "score": {
+        "cp": 76
+       },
+       "ep": 0.57,
+       "depth": 18
+      },
+      {
+       "move": "Qa4",
+       "score": {
+        "cp": 68
+       },
+       "ep": 0.562,
+       "depth": 18
+      },
+      {
+       "move": "c5",
+       "score": {
+        "cp": 38
+       },
+       "ep": 0.535,
+       "depth": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vTGZj",
+   "t": "pick",
+   "fen": "3r1k1r/1b2qp2/p6p/6p1/B3p3/P1Qp2P1/1PP3PP/2KRR3 b - - 0 26",
+   "verdict": "ok",
+   "notes": [
+    "lichess vTGZj, rated 972, hangingPiece mate mateIn1 middlegame oneMove"
+   ],
+   "claim": [
+    "c3h8"
+   ],
+   "accepted": [
+    [
+     "c3h8"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "2r2k1r/1b2qp2/p6p/6p1/B3p3/P1Qp2P1/1PP3PP/2KRR3 w - - 1 27",
+     "lines": [
+      {
+       "move": "Qxh8#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 17
+      },
+      {
+       "move": "Qd4",
+       "score": {
+        "cp": 179
+       },
+       "ep": 0.659,
+       "depth": 17
+      },
+      {
+       "move": "Qd2",
+       "score": {
+        "cp": -2
+       },
+       "ep": 0.498,
+       "depth": 17
+      },
+      {
+       "move": "Qa5",
+       "score": {
+        "cp": -68
+       },
+       "ep": 0.438,
+       "depth": 17
+      },
+      {
+       "move": "Qb4",
+       "score": {
+        "cp": -138
+       },
+       "ep": 0.376,
+       "depth": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8ay9t",
+   "t": "pick",
+   "fen": "r1bq1k2/1p1nnrb1/p2p2N1/2pPp1QB/2P1P3/2N5/PP3PP1/R3K2R b KQ - 2 17",
+   "verdict": "ok",
+   "notes": [
+    "lichess 8ay9t, rated 999, hangingPiece mate mateIn1 middlegame oneMove"
+   ],
+   "claim": [
+    "g5d8"
+   ],
+   "accepted": [
+    [
+     "g5d8"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r1bq1k2/1p1n1rb1/p2p2n1/2pPp1QB/2P1P3/2N5/PP3PP1/R3K2R w KQ - 0 18",
+     "lines": [
+      {
+       "move": "Qxd8#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 17
+      },
+      {
+       "move": "Qxg6",
+       "score": {
+        "cp": -100
+       },
+       "ep": 0.409,
+       "depth": 16
+      },
+      {
+       "move": "Qd2",
+       "score": {
+        "cp": -214
+       },
+       "ep": 0.313,
+       "depth": 16
+      },
+      {
+       "move": "Qg4",
+       "score": {
+        "cp": -258
+       },
+       "ep": 0.279,
+       "depth": 16
+      },
+      {
+       "move": "f4",
+       "score": {
+        "cp": -263
+       },
+       "ep": 0.275,
+       "depth": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "J6gqE",
+   "t": "pick",
+   "fen": "6nk/p4p2/7P/4pr2/4q3/6R1/PP1Q1P1P/6K1 b - - 0 40",
+   "verdict": "ok",
+   "notes": [
+    "lichess J6gqE, rated 971, endgame hangingPiece mate mateIn1 oneMove"
+   ],
+   "claim": [
+    "d2h6"
+   ],
+   "accepted": [
+    [
+     "d2h6"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "7k/p4p2/7n/4pr2/4q3/6R1/PP1Q1P1P/6K1 w - - 0 41",
+     "lines": [
+      {
+       "move": "Qxh6#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 18
+      },
+      {
+       "move": "Qe3",
+       "score": {
+        "cp": -354
+       },
+       "ep": 0.214,
+       "depth": 17
+      },
+      {
+       "move": "Rh3",
+       "score": {
+        "cp": -360
+       },
+       "ep": 0.21,
+       "depth": 17
+      },
+      {
+       "move": "h3",
+       "score": {
+        "cp": -378
+       },
+       "ep": 0.199,
+       "depth": 17
+      },
+      {
+       "move": "a3",
+       "score": {
+        "cp": -380
+       },
+       "ep": 0.198,
+       "depth": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xd2YM",
+   "t": "pick",
+   "fen": "r1q2rk1/ppp1bp2/5n1Q/3NpB2/8/4P3/PPP2PPP/2KR3R b - - 0 15",
+   "verdict": "ok",
+   "notes": [
+    "lichess xd2YM, rated 986, hangingPiece kingsideAttack mate mateIn1 middlegame oneMove"
+   ],
+   "claim": [
+    "d5e7"
+   ],
+   "accepted": [
+    [
+     "d5e7"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r4rk1/ppp1bp2/5n1Q/3Npq2/8/4P3/PPP2PPP/2KR3R w - - 0 16",
+     "lines": [
+      {
+       "move": "Nxe7#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 22
+      },
+      {
+       "move": "e4",
+       "score": {
+        "cp": 197
+       },
+       "ep": 0.674,
+       "depth": 21
+      },
+      {
+       "move": "Qh3",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 21
+      },
+      {
+       "move": "g4",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 21
+      },
+      {
+       "move": "Qf4",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 21
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "82UI1",
+   "t": "pick",
+   "fen": "5r1k/7b/p6Q/qp1P4/2p2P2/5KP1/PP4P1/7R b - - 0 38",
+   "verdict": "ok",
+   "notes": [
+    "lichess 82UI1, rated 957, endgame hangingPiece mate mateIn1 oneMove"
+   ],
+   "claim": [
+    "h6f8"
+   ],
+   "accepted": [
+    [
+     "h6f8"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "5r1k/2q4b/p6Q/1p1P4/2p2P2/5KP1/PP4P1/7R w - - 1 39",
+     "lines": [
+      {
+       "move": "Qxf8#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 17
+      },
+      {
+       "move": "g4",
+       "score": {
+        "cp": 56
+       },
+       "ep": 0.551,
+       "depth": 16
+      },
+      {
+       "move": "Rh5",
+       "score": {
+        "cp": 15
+       },
+       "ep": 0.514,
+       "depth": 16
+      },
+      {
+       "move": "a3",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 16
+      },
+      {
+       "move": "Qxa6",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 16
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

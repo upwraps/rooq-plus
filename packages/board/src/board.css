@@ -1,0 +1,167 @@
+/* Rooq board: layers and state looks. Colours come from custom properties set by a theme. */
+.rq-wrap {
+  --rq-light: #dfe4ea;
+  --rq-dark: #8796a8;
+  --rq-last: rgba(10, 132, 255, 0.28);
+  --rq-selected: rgba(10, 132, 255, 0.5);
+  --rq-dest: rgba(0, 0, 0, 0.24);
+  --rq-dest-hover: rgba(10, 132, 255, 0.32);
+  --rq-premove: rgba(191, 90, 242, 0.55);
+  --rq-premove-dest: rgba(191, 90, 242, 0.5);
+  --rq-check: #ff453a;
+  --rq-coord-on-light: color-mix(in srgb, var(--rq-dark) 62%, #000);
+  --rq-coord-on-dark: color-mix(in srgb, var(--rq-light) 85%, #fff);
+  --rq-piece-scale: 88%;
+  --rq-focus: #0a84ff;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+}
+.rq-board {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: repeating-conic-gradient(var(--rq-dark) 0 25%, var(--rq-light) 0 50%) 0 0 / 25% 25%;
+  border-radius: var(--rq-radius, 0);
+  corner-shape: squircle;
+  contain: layout style;
+}
+.rq-wrap.interactive .rq-board { cursor: pointer; }
+.rq-marks, .rq-fades, .rq-pieces, .rq-auto, .rq-coords {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.rq-mark, .rq-piece {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 12.5%;
+  height: 12.5%;
+  pointer-events: none;
+}
+.rq-mark { z-index: 0; }
+.rq-mark.last { background: var(--rq-last); }
+.rq-mark.selected { background: var(--rq-selected); }
+.rq-mark.last.selected { background: var(--rq-selected); }
+.rq-mark.pre { background: var(--rq-premove); }
+.rq-mark.dest { pointer-events: auto; background: radial-gradient(circle closest-side, var(--rq-dest) 0 30%, transparent 32%); }
+.rq-mark.dest.occ { background: radial-gradient(circle closest-side, transparent 0 80%, var(--rq-dest) 82% 98%, transparent 100%); }
+.rq-mark.pdest { background: radial-gradient(circle closest-side, var(--rq-premove-dest) 0 30%, transparent 32%); }
+.rq-mark.pdest.occ { background: radial-gradient(circle closest-side, transparent 0 80%, var(--rq-premove-dest) 82% 98%, transparent 100%); }
+.rq-mark.dest.hover, .rq-mark.pdest.hover { background: var(--rq-dest-hover); }
+@media (hover: hover) {
+  .rq-mark.dest:hover { background: var(--rq-dest-hover); }
+}
+/* a king in check: a clear red disc behind it, so it reads on dark squares as well as light */
+.rq-mark.check { background: radial-gradient(circle, var(--rq-check) 0%, var(--rq-check) 34%, color-mix(in srgb, var(--rq-check) 55%, transparent) 52%, transparent 72%); }
+.rq-mark.last.check, .rq-mark.selected.check { background: radial-gradient(circle, var(--rq-check) 0%, var(--rq-check) 34%, color-mix(in srgb, var(--rq-check) 55%, transparent) 52%, transparent 72%), var(--rq-last); }
+.rq-mark.boom1 { background: radial-gradient(circle, #ffd60a 0%, rgba(255, 159, 10, 0.8) 40%, transparent 75%); }
+.rq-mark.boom2 { background: radial-gradient(circle, rgba(255, 69, 58, 0.7) 0%, transparent 85%); }
+.rq-mark.cursor { box-shadow: inset 0 0 0 calc(var(--rq-sq) * 0.06) var(--rq-focus); }
+
+.rq-coords { z-index: 3; }
+.rq-coord {
+  position: absolute;
+  width: 12.5%;
+  height: 12.5%;
+  box-sizing: border-box;
+  /* small boards (previews) keep readable coordinates */
+  font: 700 max(11px, calc(var(--rq-sq) * 0.19)) / 1 system-ui, -apple-system, 'Inter Variable', sans-serif;
+  letter-spacing: 0.01em;
+  pointer-events: none;
+  display: flex;
+}
+.rq-coord.light { color: var(--rq-coord-on-light); }
+.rq-coord.dark { color: var(--rq-coord-on-dark); text-shadow: 0 0 2px rgba(0, 0, 0, 0.6); }
+.rq-coord.rank { padding: calc(var(--rq-sq) * 0.04) calc(var(--rq-sq) * 0.05); }
+.rq-coord.rank.right { justify-content: flex-end; align-items: flex-start; }
+.rq-coord.rank.left { justify-content: flex-start; align-items: flex-start; }
+.rq-coord.file { padding: calc(var(--rq-sq) * 0.035) calc(var(--rq-sq) * 0.05); justify-content: flex-start; align-items: flex-end; }
+.rq-coord.square { padding: calc(var(--rq-sq) * 0.06) calc(var(--rq-sq) * 0.04); justify-content: flex-end; align-items: flex-start; font-size: calc(var(--rq-sq) * 0.19); }
+.rq-coord.square.left { justify-content: flex-start; }
+
+.rq-ink {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+.rq-ink.below { z-index: 1; }
+.rq-ink.above { z-index: 2; opacity: 0.6; }
+.rq-ink.over { z-index: 9; }
+
+.rq-piece {
+  z-index: 2;
+  background-size: var(--rq-piece-scale);
+  background-position: center;
+  background-repeat: no-repeat;
+  will-change: transform;
+}
+.rq-fades .rq-piece { z-index: 1; opacity: 0.5; }
+.rq-piece.moving { z-index: 8; }
+.rq-piece.lifted { z-index: 10; }
+.rq-piece.dragging { z-index: 11; cursor: move; cursor: grabbing; }
+.rq-piece.ghost { opacity: 0.3; z-index: 2; }
+.rq-piece.auto { opacity: 0.3; z-index: 2; }
+
+.rq-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: none;
+  background: rgba(0, 0, 0, 0.55);
+}
+.rq-overlay.open { display: block; animation: rq-overlay-in 140ms ease-out; }
+@keyframes rq-overlay-in { from { opacity: 0; } to { opacity: 1; } }
+.rq-promo-choice {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 12.5%;
+  height: 12.5%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  outline: none;
+}
+.rq-promo-choice::before {
+  content: '';
+  position: absolute;
+  inset: 6%;
+  border-radius: 50%;
+  background: var(--c1, #1a1816);
+  box-shadow: 0 0 0 1px var(--hl2, #45403a);
+  transition: background-color 120ms ease, box-shadow 120ms ease;
+}
+.rq-promo-choice:hover::before, .rq-promo-choice:focus-visible::before {
+  /* the theme's accent, not a blue glow */
+  background: var(--c3, #312d28);
+  box-shadow: 0 0 0 2px var(--acc, #cfa84e), 0 0 18px color-mix(in srgb, var(--acc, #cfa84e) 45%, transparent);
+}
+.rq-promo-choice .rq-piece {
+  position: absolute;
+  inset: 8%;
+  width: auto;
+  height: auto;
+  z-index: 1;
+}
+.rq-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

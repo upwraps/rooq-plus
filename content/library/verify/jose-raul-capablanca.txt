@@ -1,0 +1,710 @@
+{{Short description|Cuban chess player (1888–1942)}}
+{{family name hatnote|Capablanca|Graupera|lang=Spanish}}
+{{Use dmy dates|date=March 2023}}
+{{Infobox chess player
+|name          = José Raúl Capablanca
+|image         = José Raúl Capablanca 1931.jpg
+|caption       = Capablanca in 1931
+|birth_name    = José Raúl Capablanca y Graupera
+|country       = [[Republic of Cuba (1902–1959)|Cuba]]
+|birth_date    = {{Birth date|1888|11|19|df=y}}
+|birth_place   = [[Havana]], [[Captaincy General of Cuba]], Spanish Empire
+|death_date    = {{Death date and age|1942|3|8|1888|11|19|df=y}}
+|death_place   = New York City, US
+|world_champion = 1921–1927
+}}
+'''José Raúl Capablanca y Graupera''' (19 November 1888 – 8 March 1942) was a Cuban chess player who was the third [[World Chess Championship|world chess champion]] from 1921 to 1927. A [[chess prodigy]], he was widely renowned for his exceptional [[Chess endgame|endgame]] skill and speed of play.
+
+Capablanca was born in 1888 in the [[Castillo del Príncipe]], [[Havana]].<ref>{{cite web | url=https://www.thecubanhistory.com/2020/02/jose-raul-capablanca-the-child-prodigy-of-the-cuban-chess-jose-raul-capablanca-el-nino-prodigio-del-ajedrez-cubano-fotos/#:~:text=Jos%C3%A9%20Ra%C3%BAl%20Capablanca%20naci%C3%B3%20en%20La%20Habana%2C%20en,del%20Pr%C3%ADncipe%2C%20el%2019%20de%20noviembre%20de%201888. | title=– JOSÉ RAÚL CAPABLANCA, the Child Prodigy of the Cuban Chess. &#124; the History, Culture and Legacy of the People of Cuba | date=6 February 2020 }}</ref> He beat Cuban champion [[Juan Corzo]] in a match on 17 November 1901, two days before his 13th birthday.<ref>{{Cite web |url=http://www.chessgames.com/perl/nph-chesspgn?text=1&gid=1228468 |title=Event "Capablanca - Corzo" - Archived copy |access-date=6 April 2017 |archive-url=https://web.archive.org/web/20170729094329/http://www.chessgames.com/perl/nph-chesspgn?text=1&gid=1228468 |archive-date=29 July 2017 |url-status=dead }}</ref><ref>Miguel A. Sánchez (2015) Jose Raul Capablanca: A Chess Biography. pg 77 {{ISBN|9781476614991}}</ref> His victory over [[Frank Marshall (chess player)|Frank Marshall]] in a 1909 match earned him an invitation to the [[San Sebastián chess tournament|1911 San Sebastián tournament]], which he won ahead of players such as [[Akiba Rubinstein]], [[Aron Nimzowitsch]] and [[Siegbert Tarrasch]]. Over the next several years, Capablanca had a strong series of tournament results. After several unsuccessful attempts to arrange a match with then world champion [[Emanuel Lasker]], Capablanca finally won the world chess champion title from Lasker in 1921. Capablanca was undefeated from February 10, 1916, to March 21, 1924, a period that included the world championship match with Lasker.
+
+Capablanca lost the title in 1927 to [[Alexander Alekhine]], who had never beaten Capablanca before the match. Following unsuccessful attempts to arrange a rematch over many years, relations between them became bitter. Capablanca continued his excellent tournament results in this period but withdrew from serious chess in 1931. He made a comeback in 1934, with good results, but also showed symptoms of [[hypertension|high blood pressure]]. He died in 1942 of a [[brain hemorrhage]].
+
+Capablanca excelled in simple positions and endgames; [[Bobby Fischer]] said he had "a real light touch". He could play tactical chess when necessary, and had good defensive technique. He wrote several chess books during his career, of which ''Chess Fundamentals'' was regarded by [[Mikhail Botvinnik]] as the best chess book ever written. Capablanca preferred not to present detailed analysis but focused on critical moments in a game. His style of chess influenced the play of future world champions [[Bobby Fischer]] and [[Anatoly Karpov]].
+
+== Biography and career ==
+=== Childhood ===
+[[File:Capablanca jogando com o seu pai.jpg|thumb|left|Capablanca playing chess with his father, José María Capablanca, in 1892]]
+José Raúl Capablanca, the second surviving son of a [[Spaniards|Spanish]] army officer, José María Capablanca, and a [[Spaniards|Spanish]] woman from [[Catalonia]], Matilde María Graupera y Marín,<ref>{{cite web
+| url=http://www.chess-poster.com/english/great_players/jose_capablanca.htm | access-date=19 February 2015
+| title=Jose Capablanca
+}}</ref> was born in [[Havana]] on 19 November 1888. According to Capablanca, he learned to play chess at the age of four by watching his father play with friends, pointed out an [[Rules of chess#Illegal move|illegal move]] by his father, and then beat his father.<ref>{{cite news
+| title=How I learned to play chess |author1=Capablanca, J. R. | magazine= Munsey's Magazine | year=1916 | pages=94–96
+| url= http://www.chesshistory.com/winter/extra/capablanca4.html| access-date=27 January 2020}}</ref> At the age of eight he was taken to Havana Chess Club, which had hosted many important contests, but on the advice of a doctor he was not allowed to play frequently. Between November and December 1901, he narrowly beat the Cuban Chess Champion, [[Juan Corzo]], in a match.<ref name="Dumont1959MemoirOfCapa">{{cite book|author=Du Mont, J.|title=Capablanca's Hundred Best Games of Chess|publisher=G. Bell & Sons|year=1959|editor=Golombek, H.|pages=1–18|chapter=Memoir of Capablanca}}</ref><ref name="Reynolds1935OneMansMind" /><ref name="HooperBrandrethUnknownCapaCorzo">{{cite book
+| title=The Unknown Capablanca |author1=Hooper, D. |author2=Brandreth, D.A. | publisher=Courier Dover Publications | year=1994 | isbn=0486276147
+| chapter=The Corzo Match | pages=116–140
+| chapter-url=https://books.google.com/books?id=rIrb_zLiVd4C&q=capablanca+corzo&pg=PA116 | access-date=2 January 2009
+}}</ref> However, in April 1902 he came in fourth out of six in the National Championship, losing both his games with Corzo.<ref name="HooperBrandrethUnknownCapaCorzo" /> In 1905 Capablanca easily passed the entrance examinations for [[Columbia College (New York)]], where he wished to play for Columbia's strong [[baseball]] team, and soon was starting [[shortstop]] on the [[freshman]] team.<ref name="Reynolds1935OneMansMind" /> In the same year he joined the [[Manhattan Chess Club]], and was soon recognized as the club's strongest player.<ref name="Dumont1959MemoirOfCapa" /> He was particularly dominant in [[Fast chess|rapid chess]], winning a tournament ahead of the reigning World Chess Champion, [[Emanuel Lasker]], in 1906.<ref name="Dumont1959MemoirOfCapa" /> He represented Columbia on top board in intercollegiate team chess.<ref>''The Bobby Fischer I Knew And Other Stories'', by [[Arnold Denker]] and Larry Parr, Hypermodern, San Francisco, 1995, p. 5.</ref> In 1908 he left the university to concentrate on chess.<ref name="Dumont1959MemoirOfCapa" /><ref name="Reynolds1935OneMansMind">{{Cite news | title=One Man's Mind | author=Reynolds, Q. | newspaper=Collier's Weekly | date=2 March 1935 | url=http://www.chessarch.com/excavations/0017_capablanca/capablanca.shtml | access-date=2 January 2009 | archive-date=18 January 2000 | archive-url=https://web.archive.org/web/20000118142330/http://www.chessarch.com/excavations/0017_capablanca/capablanca.shtml | url-status=dead }}</ref>
+
+According to Columbia University, Capablanca enrolled at Columbia's School of Mines, Engineering and Chemistry in September 1910, to study chemical engineering.<ref>Columbia University: [http://www.c250.columbia.edu/c250_celebrates/remarkable_columbians/jose_raul_capablanca.html José Raúl Capablanca] (C250 Celebrates Columbians Ahead of Their Time).</ref> Later, his financial support was withdrawn because he preferred playing chess to studying engineering. He left Columbia after one semester to devote himself to chess full-time.
+
+=== Early adult career ===
+[[File:CAPABLANCA, JOSE R. CUBAN CHESS PLAYER; WORLD CHAMPION LCCN2016866175 (cropped).jpg|thumb|Capablanca in 1915]]
+Capablanca's skill in rapid chess lent itself to [[simultaneous exhibition]]s, and his increasing reputation in these events led to a US-wide tour in 1909.<ref name="Reinfeld1942ImmortalGamesOfCapaBio">{{cite book|last=Reinfeld|first=F.|title=The Immortal Games of Capablanca|publisher=Courier Dover Publications|orig-year=1942|year=1990|pages=1–13|chapter=Biography|isbn=0-486-26333-9|chapter-url=https://books.google.com/books?id=bUdw5Zc1diEC&pg=PA1}}</ref> Playing 602 games in 27 cities, he scored 96.4%—a much higher percentage than, for example, [[Géza Maróczy]]'s 88% and [[Frank Marshall (chess player)|Frank Marshall]]'s 86% in 1906. This performance gained him sponsorship for an exhibition match that year against Marshall, the [[US Chess Championship|US champion]],<ref>{{cite book | title=The Unknown Capablanca |author1=Hooper, D. |author2=Brandreth, D.A. | publisher=Courier Dover Publications | year=1994 | isbn=0-486-27614-7 | chapter=Simultaneous Exhibitions | page=141| chapter-url = https://books.google.com/books?id=rIrb_zLiVd4C&pg=PA116
+}}</ref> who had won the 1904 [[Cambridge Springs, Pennsylvania|Cambridge Springs]] tournament ahead of World Champion [[Emanuel Lasker]] and [[Dawid Janowski]], and whom [[Chessmetrics]] ranks as one of the world's top three players at his peak.<ref>{{cite web | url=http://chessmetrics.com/cm/CM2/PlayerProfile.asp?Params=199510SSSSS3S081701000000111000000000018610100 | access-date=2 January 2009 | title=Chessmetrics Player Profile: Frank Marshall}}</ref> Capablanca beat Marshall, 15–8 (8&nbsp;wins, 1&nbsp;loss, 14&nbsp;[[Draw (chess)|draws]])—a margin comparable to what Lasker achieved against Marshall (8&nbsp;wins, no&nbsp;losses, 7&nbsp;draws) in winning his [[World Chess Championship 1907|1907 World Championship match]]. After the match, Capablanca said that he had never opened a book on [[chess opening]]s.<ref name="Dumont1959MemoirOfCapa" /><ref>{{cite book | last = Kasparov |first = Garry | author-link=Garry Kasparov | year=2003 | title=My Great Predecessors, part I | publisher = [[Everyman Chess]]
+|isbn=1-85744-330-6 | page=232|title-link = My Great Predecessors }}</ref> Following this match, Chessmetrics rates Capablanca the world's third strongest player for most of the period from 1909 through 1912.<ref name="ChessmetricsProfileCapa">{{cite web|url=http://chessmetrics.com/cm/CM2/PlayerProfile.asp?Params=199510SSSSS3S019593000000131000000000000010100|title=Chessmetrics Player Profile: José Capablanca |last=Sonas|first=J.|access-date=1 June 2009}} (select the "Career Details" option)</ref>
+
+Capablanca won six games and drew one in the 1910 [[New York (state)|New York]] State Championship. Both Capablanca and Charles Jaffe won their four games in the knock-out preliminaries and met in a match to decide the winner, who would be the first to win two games. The first game was drawn and Capablanca won the second and third games. After another grueling series of simultaneous exhibitions,<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /> Capablanca placed second, with 9½ out of 12, in the 1911 National Tournament at [[New York City|New York]], half a point behind Marshall, and half a point ahead of [[Charles Jaffe]] and [[Oscar Chajes]].<ref name="Golombek1959Capas100BestResults" /><ref name="storiascacchiTornei1910Al1919">{{cite web | url = http://xoomer.alice.it/cserica/scacchi/storiascacchi/tornei/1900-49/1910ny.htm | archive-url = https://archive.today/20110605085423/http://xoomer.alice.it/cserica/scacchi/storiascacchi/tornei/1900-49/1910ny.htm | url-status = dead | archive-date = 5 June 2011 | access-date = 2 January 2009 | title = New York 1910 }}</ref> Marshall, invited to play in a tournament at [[San Sebastián]], Spain, in 1911, insisted that Capablanca also be allowed to play.<ref>{{cite web
+| url=http://www.chessville.com/vignettes/Capablanca.htm | archive-url=https://archive.today/20120524003200/http://www.chessville.com/vignettes/Capablanca.htm | url-status=usurped | archive-date=24 May 2012 | access-date=2 January 2009 | title=Chessville vignettes: José Raoul Capablanca y Graupera}}</ref>
+
+According to [[David Vincent Hooper|David Hooper]] and [[Ken Whyld]], [[San Sebastián chess tournament|San Sebastián 1911]] was "one of the strongest five tournaments held up to that time", as all the world's leading players competed except the World Champion, [[Emanuel Lasker|Lasker]].<ref name = "HooperWhyldOCC_SanSeb1911">{{cite book | author=David Hooper | author2=Kenneth Whyld | author-link=David Hooper (chess player) | author2-link=Kenneth Whyld | name-list-style=amp | title=The Oxford Companion to Chess | url=https://archive.org/details/oxfordcompaniont0000hoop | url-access=registration | edition=2 | year=1992 | page=[https://archive.org/details/oxfordcompaniont0000hoop/page/67 67] | isbn=0-19-866164-9 | publisher=Oxford University Press | location=Oxford}}</ref><ref name="Fine1952WorldsGreatChessGamesCapa" /> At the beginning of the tournament, [[Ossip Bernstein]] and [[Aron Nimzowitsch]] objected to Capablanca's participation because he had not fulfilled the entry condition of winning at least third prize in two master tournaments.<ref name="Dumont1959MemoirOfCapa" /> Capablanca won brilliantly against Bernstein in the very first round, more simply against Nimzowitsch,<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /> and astounded the chess world by taking first place, with six wins, one loss and seven draws, ahead of [[Akiba Rubinstein]], [[Milan Vidmar]], Marshall, [[Carl Schlechter]] and [[Siegbert Tarrasch]].<ref name="Dumont1959MemoirOfCapa" /> His loss, to Rubinstein, was one of the most brilliant achievements of the latter's career.<ref>{{cite book|last=Kmoch|first=H.|title=Rubinstein's Chess Masterpieces|publisher=Dover|year=1960|pages=65–67}} {{ISBN|0-486-20617-3}}.</ref> Some European critics grumbled that Capablanca's style was rather cautious, though he conceded fewer draws than any of the next six finishers in the event. Capablanca was now recognized as a serious contender for the world championship.<ref name="Reinfeld1942ImmortalGamesOfCapaBio" />
+
+=== World title contender ===
+In 1911, Capablanca challenged [[Emanuel Lasker|Lasker]] for the [[World Chess Championship]]. Lasker accepted his challenge while proposing 17 conditions for the match. Capablanca objected to some of the conditions, which favored Lasker, and the match did not take place.<ref>Hooper & Whyld 1992, pp. 67–68.</ref><ref name="graemecree1921WorldChessChampionship">{{Cite web
+ | url=http://members.aol.com/graemecree/chesschamps/world/world1921.htm
+ | title=1921 World Chess Championship
+ | access-date=21 November 2008
+ | date=20 January 2005
+ | archive-url = https://web.archive.org/web/20050120165616/http://members.aol.com/graemecree/chesschamps/world/world1921.htm |archive-date = 20 January 2005}} This cites: a report of Lasker's concerns about the location and duration of the match, in ''New York Evening Post''. 15 March 1911; Capablanca's letter of 20 December 1911 to Lasker, stating his objections to Lasker's proposal; Lasker's letter to Capablanca, breaking off negotiations; Lasker's letter of 27 April 1921 to Alberto Ponce of the Havana Chess Club, proposing to resign the 1921 match; and Ponce's reply, accepting the resignation.</ref>
+[[File:Capablanca vs Alekhine 1914.jpg|left|thumb|First Match game between [[Alexander Alekhine|Alekhine]] and Capablanca on 14 December 1913 in an exhibition in St. Petersburg ]]
+In 1913, Capablanca won a tournament in [[New York City|New York]] with 11/13, half a point ahead of Marshall.<ref name="Golombek1959Capas100BestResults" /><ref>{{cite book|last=Hooper |first=D.|author2=Brandreth, D.|title=The Unknown Capablanca|year=1975|publisher=R.H.M. Press|pages=170|isbn=0890582076}}</ref> Capablanca then finished second to Marshall in Havana, scoring 10 out of 14 and losing one of their individual games.<ref name="Golombek1959Capas100BestResults" /><ref name="MarshallBestGames">{{cite book|last=Marshall|first=F.J.|title=Frank J. Marshall's Best Games of Chess|publisher=Dover|year=1960|pages=19–20 }} {{ISBN|0-486-20604-1}}. Page 19: "My two 1913 tournaments took a curious course. At New York, Capa beat me out by half a point, but a month later I reversed the procedure at Havana." P. 20: Marshall thought the crowd were "after my blood for defeating their idol and asked for an escort to my hotel. It turned out, however, that the good Cubans were just showing their sportsmanship and were cheering ''me''!"</ref> The 600 spectators naturally favored their native hero, but sportingly gave Marshall "thunderous applause".<ref name="MarshallBestGames" /><ref>{{cite book|last=Winter|first=E.G.|title=Capablanca chess|publisher=McFarland|chapter=Rapid ascent|isbn=0-89950-455-8|year=1989}}</ref> In a tournament in New York in 1913, at the Rice Chess Club, Capablanca won all 13 games.<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /><ref name="Golombek1959Capas100BestResults" />
+
+In September 1913, Capablanca accepted a job in the Cuban Foreign Office,<ref name="Dumont1959MemoirOfCapa" /> which made him financially secure for life.<ref name="Fine1952WorldsGreatChessGamesCapa" /> Hooper and Whyld write, "He had no specific duties, but was expected to act as a kind of ambassador-at-large, a well-known figure who would put Cuba on the map wherever he travelled."<ref>Hooper & Whyld 1992, p. 68.</ref> His first instructions were to go to [[Saint Petersburg]], where he was due to play in a major tournament.<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /> On his way, he gave [[simultaneous exhibition]]s in London, Paris and Berlin, where he also played two-game matches against [[Richard Teichmann]] and [[Jacques Mieses]], winning all four games.<ref name="Dumont1959MemoirOfCapa" /><ref name="Reinfeld1942ImmortalGamesOfCapaBio" /> In Saint Petersburg, he played similar matches against [[Alexander Alekhine]], [[Eugene Znosko-Borovsky]] and [[Fyodor Duz-Chotimirsky]], losing one game to Znosko-Borovsky and winning the rest.<ref name="Dumont1959MemoirOfCapa" />
+
+The [[St. Petersburg 1914 chess tournament]] was the first in which Capablanca confronted [[Emanuel Lasker|Lasker]] under tournament conditions.<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /> This event was arranged in an unusual way: after a preliminary single [[round-robin tournament]] involving 11 players, the top five were to play a second stage in [[Round-robin tournament|double round-robin]] format, with total scores from the preliminary tournament carried forward to the second contest.<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /> Capablanca placed first in the preliminary tournament, 1½ points ahead of Lasker, who was out of practice and had made a shaky start. Despite a determined effort by Lasker, Capablanca still seemed on course for ultimate victory. But in their second game of the final, Lasker reduced Capablanca to a helpless position and Capablanca was so shaken by this that he blundered away his next game to Tarrasch.<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /> Lasker then won his final game, against Marshall, thus finishing half a point ahead of Capablanca and 3½ ahead of Alekhine.<ref name="Dumont1959MemoirOfCapa" /><ref>{{cite book|last=Soltis|first=A.|title=The Great Chess Tournaments and Their Stories|publisher=Chilton Book Company|year=1975|pages=96–103|isbn=0-8019-6138-6}}</ref>
+Alekhine commented:
+
+<blockquote>His real, incomparable gifts first began to make themselves known at the time of St. Petersburg, 1914, when I too came to know him personally. Neither before nor afterwards have I seen—and I cannot imagine as well—such a flabbergasting quickness of chess comprehension as that possessed by the Capablanca of that epoch. Enough to say that he gave ''all'' the St. Petersburg masters the odds of 5–1 in quick games—and won! With all this he was always good-humoured, the darling of the ladies, and enjoyed wonderful good health—really a dazzling appearance. That he came second to [[Emanuel Lasker|Lasker]] must be entirely ascribed to his youthful levity—he was already playing as well as Lasker.<ref name="AlekhineTribToCapa">{{cite book
+| last=Alekhine|first=A.|author2=Winter, E.G.|title=107 Great Chess Battles'|publisher=Dover|date=1980|pages=157–158|isbn=0-486-27104-8
+| url=https://books.google.com/books?id=ErJqoQ8oZ3wC&q=Capablanca+%22london+rules%22&pg=PA157 | access-date=2009-06-02
+}}</ref></blockquote>
+
+After the breakdown of his attempt to negotiate a title match in 1911, Capablanca drafted rules for the conduct of future challenges, which were agreed to by the other top players at the 1914 Saint Petersburg tournament, including Lasker, and approved at the [[Mannheim]] Congress later that year. The main points were: the champion must be prepared to defend his title once a year; the match should be won by the first player to win six or eight games, whichever the champion preferred; and the stake should be at least £1,000 (worth about £26,000 or $44,000 in 2013 terms<ref>Using average incomes for the conversion; if average prices are used, the result is about £66,000. {{cite web | url=http://www.measuringworth.com/ukcompare/result.php | title=Five Ways to Compute the Relative Value of a U.K. Pound Amount, 1830–2006 | access-date=9 June 2008 | archive-url=https://web.archive.org/web/20160331194822/https://measuringworth.com/ukcompare/result.php | archive-date=31 March 2016 | url-status=dead }}</ref>).<ref name="graemecree1921WorldChessChampionship" />
+
+=== During World War I ===
+[[World War I]] began in July 1914, bringing international chess to a virtual halt for more than four years.<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /> Capablanca won tournaments in New York in 1914, 1915, 1916 (with preliminary and final round-robin stages) and 1918, losing only one game in this sequence.<ref name="Golombek1959Capas100BestTowardsWorldChamp" /> In the 1918 event, Marshall, playing Black against Capablanca, unleashed a complicated gambit, later known as the [[Marshall Attack#Marshall Attack|Marshall Attack]], against the [[Ruy Lopez]] opening. Some writers later said that Marshall had kept this secret for use against Capablanca since his defeat in their 1909 match.<ref>{{cite web|url=http://www.scottishcca.co.uk/books/marshall.html|title=The Total Marshall|date=15 April 2002|access-date=1 June 2009}}</ref> However, Marshall had six opportunities to play the gambit against Capablanca in the intervening years, instead choosing the Petrov Opening on five occasions and the French Defence once. Furthermore, he played the gambit at least once (against Walter Frere) before the Capablanca game.<ref>{{cite web|url=http://www.chesshistory.com/winter/extra/marshallgambit.html|title=The Marshall Gambit|last=Winter|first=E.G.|access-date=1 June 2009}}</ref> Marshall had the advantage of using a {{chessgloss|prepared variation}}, but Capablanca found a way through the complications and won.<ref name="Fine1952WorldsGreatChessGamesCapa">{{cite book
+ | author=Fine, R. | title=The World's Great Chess Games | chapter=José Raúl Capablanca| pages=109–121
+ | year=1952 | publisher=André Deutsch (now as paperback from Dover)
+ | author-link=Reuben Fine
+}}</ref> Capablanca was challenged to a match in 1919 by [[Borislav Kostić]], who had come through the 1918 tournament undefeated to take second place. The match was to go to the first player to win eight games, but Kostić resigned the match after losing the first five.<ref name="Dumont1959MemoirOfCapa" /><ref>{{cite book
+ | author=Winter, E. | title=World Chess Champions | page=58
+ | year=1981 | publisher=Pergamon Press | isbn=0-08-024094-1 | author-link=Edward Winter (chess historian)}}</ref> Capablanca considered that he was at his strongest around this time.<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /><ref name="Capa1939InterviewGrafico" />
+
+=== World Champion ===
+{{mainarticle|World Chess Championship 1921}}
+
+[[File:José Raúl Capablanca 1920.jpg|thumb|Capablanca in 1920]]
+The [[Hastings International Chess Congress#Summer Congress|Hastings]] Victory tournament of 1919 was the first international competition on Allied soil since 1914. The field was not strong,<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /> and Capablanca won with 10½ points out of 11, one point ahead of Kostić.<ref name="Golombek1959Capas100BestTowardsWorldChamp" />
+
+In January 1920, [[Emanuel Lasker|Lasker]] and Capablanca signed an agreement to play a World Championship match in 1921, noting that Capablanca was not free to play in 1920. Because of the delay, Lasker insisted that if he resigned the title, then Capablanca should become World Champion. Lasker had previously included in his agreement before World War I to play [[Akiba Rubinstein]] for the title a similar clause that if he resigned the title, it should become Rubinstein's.<ref name="WinterHowCapaBecameChampion">{{cite web
+ | url=http://www.chesshistory.com/winter/extra/capablanca2.html
+ | title=How Capablanca Became World Champion
+ | author=Winter, Edward
+ | website=Chesshistory.com
+ | access-date=5 June 2008
+ | author-link=Edward Winter (chess historian)
+}}. Winter cites: ''American Chess Bulletin'' (July–August 1920 issue) for Lasker's resignation of the title, the ''ACB'''s theory about Lasker's real motive and Havana's offer of $20,000; [[Amos Burn]] in ''The Field'' of 3 July 1920, the ''British Chess Magazine'' of August 1920 and other sources for protestations that Lasker had no right to nominate a successor; [[Amos Burn]] in ''The Field'' of 3 July 1920 and E.S. Tinsley in ''The Times'' (London) of 26 June 1920 for criticism of the conditions Lasker set for the defense of the title; ''American Chess Bulletin'' September–October 1920 for Lasker's and Capablanca's statements that Capablanca was the champion and Lasker the challenger, for Capablanca's statement that Lasker's contract with Rubinstein had contained a clause allowing him to abdicate in favor of Rubinstein, for Lasker's intention to resign the title if he beat Capablanca and his support for an international organization, preferably based in the Americas, to manage international chess. Winter says that before Lasker's abdication, some chess correspondents had been calling for Lasker to be stripped of the title. For a very detailed account given by Capablanca after the match, see {{Cite journal
+ | journal=British Chess Magazine
+ | author=Capablanca, J.R.
+ | date=October 1922
+ | url=http://www.chesshistory.com/winter/extra/capablancalasker.html
+ | title = Capablanca's Reply to Lasker
+ | access-date=5 June 2008
+}}</ref> Lasker then resigned the title to Capablanca on 27 June 1920, saying, "You have earned the title not by the formality of a challenge, but by your brilliant mastery." When Cuban enthusiasts raised $20,000 to fund the match provided it was played in [[Havana]], Lasker agreed in August 1920 to play there, but insisted that he was the challenger as Capablanca was now the champion. Capablanca signed an agreement that accepted this point, and soon afterwards published a letter confirming it.<ref name="WinterHowCapaBecameChampion" />
+
+The match began on 15 March 1921. On 21 April, Lasker played a blunder under time pressure and resigned after 56 moves, leaving the score at four wins for Capablanca, none for Lasker, and ten draws, with ten games left to be played. A few days' rest followed, during which Lasker made a decision to resign the match, remarking, "''[[sic transit gloria mundi]]''!"<ref>{{cite journal |title=Jose Raul Capablanca, the Champion |work=American Chess Bulletin |volume=18 |issue=5 |date=May–June 1921|page=[https://books.google.com/books?id=DaZJAAAAYAAJ&pg=PA97 97]}}</ref><ref name="WinterHowCapaBecameChampion" />
+
+{{Chess diagram
+|floatright
+|Lasker—Capablanca, 21 April 1921
+
+|  |  |bd|  |rd|  |kd|  
+|  |pd|  |  |rd|pd|pd|  
+|pd|  |pd|pd|  |nd|  |pd
+|  |  |  |  |  |pl|  |  
+|  |  |pl|nl|pl|  |  |qd
+|  |pl|nl|ql|  |rl|  |pl
+|pl|  |  |  |rl|  |pl|  
+|  |  |  |  |  |  |kl|  
+
+| Position of the board in game 14 of the 1921 world championship match after 28. ...Qh4. Lasker played 29. Kh2, costing him [[the exchange (chess)|the exchange]] with no [[compensation (chess)|compensation]] after 29. ...Ng4+ 30. Kh1 Ne5 ([[fork (chess)|forking]] the queen and the rook on f3) 31. Qd2 Nxf3 32. Nxf3.
+|reverse=true
+}}
+
+[[Reuben Fine]] and [[Harry Golombek]] attributed the one-sided result to Lasker's mysteriously poor form.<ref name="Golombek1959Capas100BestTowardsWorldChamp" /><ref>{{cite book
+ | author=Fine, R. | title=The World's Great Chess Games | chapter=The Age of Capablanca | page=109
+ | year=1976 | edition=2nd | publisher=Dover (first edition published by André Deutsch in 1952) | author-link=Reuben Fine
+}}</ref> [[Fred Reinfeld]] mentioned speculations that Havana's humid climate weakened Lasker and that he was depressed about the outcome of World War I, especially as he had lost his life savings.<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /> On the other hand, [[Vladimir Kramnik]] thought that Lasker played quite well and the match was an "even and fascinating fight" until Lasker blundered in the last game. Kramnik explained that Capablanca was 20 years younger, a slightly stronger player, and had more recent competitive practice.<ref name="KramnikSteinitzToKasparov">{{cite web
+ |url          = http://www.kramnik.com/eng/interviews/getinterview.aspx?id=61
+ |access-date  = 2 January 2009
+ |title        = Kramnik Interview: From Steinitz to Kasparov
+ |author       = Vladimir Kramnik
+ |author-link  = Vladimir Kramnik
+ |website      = Kramnik.com
+ |archive-url  = https://web.archive.org/web/20080512052013/http://www.kramnik.com/eng/interviews/getinterview.aspx?id=61
+ |archive-date = 12 May 2008
+ |url-status   = dead
+}}</ref>
+
+Edward Winter, after a lengthy summary of the facts, concludes, "The press was dismissive of Lasker's wish to confer the title on Capablanca, even questioning the legality of such an initiative, and in 1921 it regarded the Cuban as having become world champion by dint of defeating Lasker over the board."<ref name="WinterHowCapaBecameChampion" /> Reference works invariably give Capablanca's reign as titleholder as beginning in 1921, not 1920.<ref>{{cite book | author1=Hooper, D. | author2=Whyld, K. | title=The Oxford Companion to Chess | pages=[https://archive.org/details/oxfordcompaniont0000hoop/page/67 67, 217] | year=1992 | edition=2nd | publisher=Oxford University Press | isbn=0-19-866164-9 | author-link1=David Hooper (chess player) | author-link2=Kenneth Whyld | title-link=The Oxford Companion to Chess }}</ref><ref>{{cite book | editor=Golombek, H.
+ | title=Golombek's Encyclopedia of Chess | pages=58, 172 | year=1977 | publisher=Crown Publishers | isbn=0-517-53146-1 | editor-link=Harry Golombek }}</ref><ref>{{cite book | author=B. M. Kazić | title=International Championship Chess: A Complete Record of FIDE Events | page=218
+ | year=1974 | publisher=Pitman | isbn=0-273-07078-9 }}</ref>
+
+[[Image:Planilha Réti e Capablanca.gif|thumb|left|upright|The score sheet of Capablanca's defeat by Richard Réti in the New York 1924 chess tournament, his first loss in eight years]]
+Capablanca won the London tournament of 1922 with 13 points in 15 games with no losses, ahead of Alekhine with 11½, [[Milan Vidmar]] (11), and [[Akiba Rubinstein]] (10½).<ref name="e195">{{cite web | title=London, 1922 |first=Edward |last=Winter | website=Chess Notes| date=22 June 2025|url=https://www.chesshistory.com/winter/extra/london1922.html | access-date=14 September 2025}}</ref><ref name="Golombek1959Capas100BestWorldChamp" /> During this event, Capablanca proposed the "London Rules" to regulate future World Championship negotiations: the first player to win six games would win the match; playing sessions would be limited to 5 hours; the time limit would be 40 moves in 2½ hours; the champion must defend his title within one year of receiving a challenge from a recognized master; the champion would decide the date of the match; the champion was not obliged to accept a challenge for a purse of less than US$10,000 (about $260,000 in 2006 terms<ref>Using incomes for the conversion; if prices are used, the result is about $103,000. {{cite web | url=http://www.measuringworth.com/ukcompare/result.php | title=Six Ways to Compute the Relative Value of a U.S. Dollar Amount, 1774 to Present | access-date=9 June 2008 | archive-url=https://web.archive.org/web/20160331194822/https://measuringworth.com/ukcompare/result.php | archive-date=31 March 2016 | url-status=dead }}</ref>); 20% of the purse was to be paid to the title holder and the remainder divided, 60% to the winner of the match, and 40% to the loser; the highest purse bid must be accepted.<ref>{{cite web
+|url=http://www.chesshistory.com/winter/extra/london.html|title=The London Rules|last=Winter|first=E.G.|access-date=1 June 2009
+}}</ref> Alekhine, [[Efim Bogoljubow]], [[Géza Maróczy]], [[Richard Réti]], Rubinstein, [[Savielly Tartakower|Tartakower]] and Vidmar promptly signed them.<ref name="chessvilleLondonRules">{{cite web
+ |url=http://www.chessville.com/misc/History/Mad_Aussie_Trivia_Archive_Three.htm
+ |title=The Mad Aussie's Chess Trivia: Archive #3
+ |author=Clayton, G.
+ |access-date=9 June 2008
+ |url-status=usurped
+ |archive-url=https://web.archive.org/web/20080516220224/http://www.chessville.com/misc/History/Mad_Aussie_Trivia_Archive_Three.htm
+ |archive-date=16 May 2008
+}}</ref> Between 1921 and 1923 Alekhine, Rubinstein and Nimzowitsch all challenged Capablanca, but only Alekhine could raise the money, in 1927.<ref name="chessmaniacCapablancaOnlineTribute">{{cite web
+ | title=Jose Raul Capablanca: Online Chess Tribute
+ | url=http://www.chessmaniac.com/2007/06/jose-raul-capablanca-online-chess.php
+ | date=28 June 2007
+ | website=Chessmaniac.com
+ | access-date=20 May 2008
+ | archive-date=13 May 2008
+ | archive-url=https://web.archive.org/web/20080513151615/http://www.chessmaniac.com/2007/06/jose-raul-capablanca-online-chess.php
+ | url-status=dead
+ }}</ref>
+
+In 1922, Capablanca had also given a simultaneous exhibition in [[Cleveland]] against 103 opponents, the largest in history up to that time, winning 102 and [[draw (chess)|drawing]] one—setting a record for the best winning percentage ever in a large simultaneous exhibition.<ref>{{cite book | last=Damsky | first=Yakov | year=2005 | title=The Batsford Book of Chess Records | page=[https://archive.org/details/batsfordbookofch0000dams/page/253 253] | publisher=Batsford | location=London | isbn=0-7134-8946-4 | url=https://archive.org/details/batsfordbookofch0000dams/page/253 }}</ref>
+
+After beginning with four draws, followed by a loss,<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /> Capablanca placed second at the [[New York 1924 chess tournament]] with the score of 14½/20 (+10−1=9), 1½ points behind Lasker, and 2½ ahead of third-placed Alekhine.<ref name="Golombek1959Capas100BestWorldChamp" /> Capablanca's defeat by Réti in the fifth round was his first in serious competition in eight years.<ref name="Golombek1959Capas100BestResults" /><ref name="GuinessRecordsCapaStreak" /> He made another bad start at the [[Moscow 1925 chess tournament]],<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /> and could only fight back to third place, two points behind Bogoljubow and ½ point behind Lasker. Capablanca won at [[Lake Hopatcong]], 1926 with 6 points out of 8, ahead of [[Abraham Kupchik]] (5) and Maroczy (4½).<ref name="Golombek1959Capas100BestVictoryDisaster" />
+
+A group of Argentinian businessmen, backed by a guarantee from the president of Argentina, promised the funds for a World Championship match between Capablanca and Alekhine in 1927.<ref name="chesscornerCapablanca">{{cite web
+| url=http://www.chesscorner.com/worldchamps/capablanca/capablanca.htm
+| title=Jose Raul Capablanca
+| website=Chesscorner.com
+| access-date=23 May 2008
+}}</ref> Since Nimzowitsch had challenged before Alekhine, Capablanca gave Nimzowitsch until 1 January 1927, to provide a deposit in order to arrange a match.<ref name="graemecreeWorldChessChampionship1927">{{Cite web
+| archive-url=https://web.archive.org/web/20050121124900/http://members.aol.com/graemecree/chesschamps/world/world1927.htm
+| url=http://members.aol.com/graemecree/chesschamps/world/world1927.htm |archive-date=21 January 2005 |title=1927 World Chess Championship |last=Cree |first=G. |access-date=2 June 2009
+}}</ref> When this did not materialize, a [[World Chess Championship 1927|Capablanca–Alekhine match]] was agreed, to begin in September 1927.<ref name="AlekhineBestGames1924To1937WCC1927">{{cite book|last=Alekhine|first=A.|title=My Best Games of Chess 1924–1937|publisher=Bell|year=1960|edition=2|pages=38–53
+}}</ref>
+
+In the [[New York 1927 chess tournament]], held from 19 February to 23 March 1927,<ref>{{cite book|last=Reti |first=R. |title=New York 1927 |editor=Tartakower, S. |editor2=Leach, C. |chapter=Introduction |chapter-url=http://labatechess.com/cart/index.php?main_page=product_info&cPath=133&products_id=237 |archive-url=https://web.archive.org/web/20110713180121/http://labatechess.com/cart/index.php?main_page=product_info&cPath=133&products_id=237 |url-status=dead |archive-date=13 July 2011 |access-date=2 June 2009 }}</ref><ref name="AlekhineBestGames1924To1937NY1927">{{cite book|last=Alekhine|first=A.|title=My Best Games of Chess 1924–1937|publisher=Bell|year=1960|edition=2|pages=28–33
+}}</ref> six of the world's strongest masters played a quadruple [[Round-robin tournament|round-robin]], with the others being Alekhine, [[Rudolf Spielmann]], [[Milan Vidmar]], Nimzowitsch and Marshall,<ref name="Golombek1959Capas100BestVictoryDisaster" /> with Bogoljubow and Lasker absent.<ref name="Fine1952WorldsGreatChessGamesCapa" /> Before the tournament, Capablanca wrote that he had "more experience but less power" than in 1911, that he had peaked in 1919 and that some of his competitors had become stronger in the meantime.<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /> But Capablanca had overwhelming success: he finished undefeated with 14/20, winning the mini-matches with each of his rivals, 2½ points ahead of second-place Alekhine, and won the "best game" prize for a win over Spielmann.<ref name="Golombek1959Capas100BestVictoryDisaster" />
+
+In December 1921, shortly after becoming World Champion, Capablanca married Gloria Simoni Betancourt. They had a son, José Raúl Jr., in 1923 and a daughter, Gloria, in 1925.<ref name="WinterCapaCompendiumCh5">{{cite book|last=Winter |first=E.G.|title=Capablanca: A Compendium ...|publisher=McFarland|year=1990|chapter=5: Champion|isbn=0-89950-455-8}}</ref> According to Capablanca's second wife, Olga, his first marriage broke down fairly soon, and he and Gloria had [[Affair#Extramarital affair|affairs]].<ref name="WinterGeniusAndPrincess">{{cite web|url=http://www.chesshistory.com/winter/extra/capablancaolga.html|title=The Genius and the Princess|last=Winter|first=E.G.|access-date=2 June 2009}}</ref> Both his parents died during his reign, his father in 1923 and mother in 1926.<ref name="WinterCapaCompendiumCh5" />
+<!-- *********
+Capablanca had overwhelming success at [[New York City|New York]] 1927, a quadruple-[[Round-robin tournament|round robin]] with six of the world's top players. He was undefeated, with 14/20, and 2½ points ahead of the second-placed [[Alexander Alekhine]]. Capablanca also defeated Alekhine in their first game,<ref>{{cite web|url=http://www.chessgames.com/perl/chessgame?gid=1012524|title=Alexander Alekhine vs Jose Raul Capablanca (1927)|website=Chessgames.com|access-date=8 October 2018}}</ref> won the first brilliancy prize against [[Rudolf Spielmann]],<ref>{{cite web|url=http://www.chessgames.com/perl/chessgame?gid=1007840|title=Jose Raul Capablanca vs Rudolf Spielmann (1927) One Man Gathers What Another Man Spiels|website=Chessgames.com|access-date=8 October 2018}}</ref> and won two games against Nimzowitsch.<ref>{{cite web|url=http://www.chessgames.com/perl/chessgame?gid=1007807|title=Aron Nimzowitsch vs Jose Raul Capablanca (1927)|website=Chessgames.com|access-date=8 October 2018}}</ref><ref>{{cite web|url=http://www.chessgames.com/perl/chessgame?gid=1007846|title=Aron Nimzowitsch vs Jose Raul Capablanca (1927) Heavy Artillery|website=Chessgames.com|access-date=8 October 2018}}</ref>
+********* -->
+<!-- ******
+The only match played under those rules was Capablanca vs. [[Alexander Alekhine|Alekhine]] in 1927, although there has been speculation that the actual contract might have included a "two-game lead" clause.<ref name="WinterCapablancaVsAlekhine1927">{{cite web
+ | title=Capablanca v Alekhine, 1927
+ | url=http://www.chesshistory.com/winter/extra/capablancaalekhine1927.html
+ | author=Winter, E. | access-date=9 June 2008
+}} Regarding a possible "two-game lead" clause, Winter cites Capablanca's messages to Julius Finn and Norbert Lederer dated 15 October 1927, in which he proposed that, if the Buenos Aires match were drawn, the second match could be limited to twenty games. Winter cites ''La Prensa'' 30 November 1927, for Alekhine's conditions for a return match.</ref> Alekhine, Rubinstein and [[Aron Nimzowitsch|Nimzowitsch]] had all challenged Capablanca in the early 1920s, but only Alekhine could raise the US $10,000 Capablanca demanded and only in 1927.<ref name="chessmaniacCapablancaOnlineTribute" /> Immediately after winning, Alekhine announced that he was willing to grant Capablanca a return match provided Capablanca met the requirements of the "London Rules".<ref name="WinterCapablancaVsAlekhine1927" /> Negotiations dragged on for several years, often breaking down when agreement seemed in sight.<ref name="Fine1952WorldsGreatChessGamesAlekhine">{{cite book
+ | author=Fine, Reuben
+ | author-link=Reuben Fine
+ | title=The World's Great Chess Games | chapter=Alexander Alexandrovitch Alekhine | pages=149–162
+ | year=1952 | publisher=Andre Deutsch (now as paperback from Dover)
+}}</ref>
+****** -->
+
+=== Losing the title ===
+[[Image:Alekhine Capablanca WCC 1927.jpg|right|thumb|Alekhine vs. Capablanca]]
+Since Capablanca had won the [[New York 1927 chess tournament]] overwhelmingly and had never lost a game to Alekhine, most pundits regarded the Cuban as the clear favorite in their [[World Chess Championship 1927]] match.<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /> But Alekhine won the match, played from September to November 1927 at Buenos Aires, by 6 wins, 3 losses, and 25 draws<ref name="graemecreeWorldChessChampionship1927" />—the longest formal World Championship match until the [[World Chess Championship 1984–1985|contest in 1984–85]] between [[Anatoly Karpov]] and [[Garry Kasparov]].<ref>{{cite journal|last=Byrne|first=R.|date=21 December 1984|title=Chess title match to become longest one in modern era|journal=[[The New York Times]]|url=https://www.nytimes.com/1984/12/21/nyregion/chess-title-match-to-become-longest-one-in-modern-era.html|access-date=3 June 2009}}</ref> Alekhine's victory surprised almost the entire chess world.<ref name="graemecreeWorldChessChampionship1927"/> Capablanca stated that his usual good form had failed him and that he was not his normal self during the match. He also praised Alekhine stating that he "is worthy of any man’s steel".<ref>{{Cite web |last=Winter |first=Edward |title=Alexander Alekhine Miscellanea by Edward Winter - Chess Note 7134 - page C3 of the Brooklyn Daily Eagle, 12 February 1928. |url=https://www.chesshistory.com/winter/extra/alekhine6.html |access-date=2026-10-31 |website=www.chesshistory.com}}</ref> After Capablanca's death, Alekhine expressed surprise at his own victory, since in 1927 he had not thought he was superior to Capablanca, and he suggested that Capablanca had been overconfident.<ref name="AlekhineTribToCapa" /> Capablanca entered the match with no technical or physical preparation,<ref name="Dumont1959MemoirOfCapa"/><ref name="Reinfeld1942ImmortalGamesOfCapaBio"/> while Alekhine got himself into good physical condition<ref name="Fine1952WorldsGreatChessGamesAlekhine">{{cite book
+ | author=Fine, Reuben | title=The World's Great Chess Games | chapter=Alexander Alexandrovitch Alekhine | pages=149–162
+ | year=1952 | publisher=André Deutsch (now as paperback from Dover) | author-link=Reuben Fine
+}}</ref> and had thoroughly studied Capablanca's play.<ref>{{cite book
+|last=Pachman|first=L.|author2=Russell, A.S.|title=Modern chess strategy|publisher=Courier Dover|year=1971|pages=306|chapter=Individual Style: Psychological Play|isbn=0-486-20290-9|chapter-url=https://books.google.com/books?id=TdWNkSYLQ8gC&q=alekhine+change+style&pg=PA306|access-date=2 June 2009
+}}</ref> According to Kasparov, Alekhine's research uncovered many small inaccuracies, which occurred because Capablanca was unwilling to concentrate intensely.<ref>{{cite web|url=http://www.chesscafe.com/text/skittles209.pdf|title=Interview with Garry Kasparov: Part 2|last=Kasparov|first=G.|author2=Russell, H. W.|date=28 July 2003|access-date=3 June 2009}}</ref> [[Vladimir Kramnik]] commented that this was the first contest in which Capablanca had no easy wins.<ref name=KramnikSteinitzToKasparov /> [[Luděk Pachman]] suggested that Capablanca, who was unaccustomed to losing games or to any other type of setback, became depressed over his unnecessary loss of the 11th game in a grueling endgame featuring errors by both players.<ref name="Pachman1987WCC1927">{{cite book|last=Pachman|first=L.|title=Decisive Games in Chess History|publisher=Courier Dover|year=1987|pages=86–90|chapter=World Championship 1927: Why Did Alekhin Win?|isbn=0-486-25323-6}}</ref><ref name="AlekhineBestGames1924To1937WCC1927Game11">Alekhine described the game as a "comedy of errors", and included it in his "Best Games" collection only because it was "the crucial point of the match": {{cite book|last=Alekhine|first=A.|title=My Best Games of Chess 1924–1937|publisher=Bell|year=1960|edition=2|pages=41–45
+}}</ref> The match became somewhat notorious for its extremely lopsided use of the [[Queen's Gambit Declined]]; all games after the first two used this opening, and Capablanca's defeat has been partially attributed to his unwillingness to attempt any other openings.
+
+Immediately after winning the match, Alekhine announced that he was willing to give Capablanca a rematch, on the same terms that Capablanca had required as champion—the challenger must provide a stake of US$10,000, of which more than half would go to the defending champion even if he was defeated.<ref name="WinterCapablancaVsAlekhine1927">{{cite web
+ | title=Capablanca v Alekhine, 1927
+ | url=http://www.chesshistory.com/winter/extra/capablancaalekhine1927.html
+ | author=Winter, E. | access-date=9 June 2008
+}} Regarding a possible "two-game lead" clause, Winter cites Capablanca's messages to Julius Finn and Norbert Lederer, dated 15 October 1927, in which he proposed that, if the Buenos Aires match were drawn, the second match could be limited to 20 games. Winter cites ''La Prensa'' 30 November 1927 for Alekhine's conditions for a return match.</ref> Alekhine had challenged Capablanca in the early 1920s, but Alekhine could not raise the money until 1927.<ref name="chessmaniacCapablancaOnlineTribute" /> On February 10 1928, Capablanca wrote to FIDE President [[Alexander Rueb]] suggesting changes to the format for future World Championship matches. Alekhine objected to this, stating that he and Capablanca had both agreed after the match that a rematch would be held under identical conditions, and that Capablanca was now changing the match format which he had "imposed" on his rivals in the 1922 London Rules agreement.<ref>{{Cite journal |last=Helms |first=Hermann |date=March 1928 |title=An Ultimatum from Dr. Alekhine |url=https://babel.hathitrust.org/cgi/pt?id=hvd.hxr7d3&seq=51 |journal=American Chess Bulletin |volume=25 |issue=3 |pages=45-47 |via=HathiTrust}}</ref> Capablanca replied by stating that he did not seek a change in the conditions of his rematch with Alekhine, and that he was offering guidance to FIDE for future matches which could happen under their watch. He stated that it cannot be expected that the format for the World Championship would stay unaltered for a unlimited amount of years, and said he "could not understand" Alekhine publishing his letter he had sent to Rueb, of which he had also sent Alekhine a courtesy copy.<ref>{{Cite journal |last=Helms |first=Hermann |date=July-August 1928 |title=Capablanca On His Travels |url=https://babel.hathitrust.org/cgi/pt?id=hvd.hxr7d3&seq=114 |journal=American Chess Bulletin |volume=25 |issue=6 |pages=108 |via=HathiTrust}}</ref> After Capablanca's death, Alekhine wrote that Capablanca's demand for a $10,000 stake was an attempt to avoid challenges.<ref name="AlekhineTribToCapa" /> Negotiations dragged on for several years, often breaking down when agreement seemed in sight. Their relationship became bitter, and Alekhine demanded much higher appearance fees for tournaments in which Capablanca also played.<ref name="Fine1952WorldsGreatChessGamesAlekhine" /><ref>{{cite book|last=Fine|first=R.|title=Lessons from My Games: A Passion for Chess|publisher=Dover|orig-year=1958|year=1983|pages=80|isbn=0-486-24429-6}}</ref>
+
+===Post-championship and partial retirement===
+[[Image:Bundesarchiv Bild 102-07977, Berlin, José Raul Capablanca bei Schachturnier.jpg|thumb|Giving a simultaneous display on thirty boards in Berlin, June 1929|left]]
+After losing the World Championship in late 1927, Capablanca played more often in tournaments, hoping to strengthen his claim for a rematch.<ref name="Golombek1959Capas100BestRehab" /> From 1928 through 1931, he won six first prizes, also finishing second twice and one joint second.<ref name="Golombek1959Capas100BestResults" /> But Capablanca and Alekhine never played in the same tournament during this period, not meeting until the [[Nottingham 1936 chess tournament]] after Alekhine had lost the world title to Euwe the previous year,<ref name="Golombek1959Capas100BestRehab" /><ref name="Golombek1959Capas100Best1929" /><ref name="Golombek1959Capas100BestPreRetirement" /> and Capablanca was unable to organise a rematch with Alekhine. One of the second-place finishes was to [[Efim Bogoljubow]] at the [[Bad Kissingen 1928 chess tournament]]; and in 1929, with offers for matches from both Bogoljubow and Capablanca, Alekhine chose to [[World Chess Championship 1929|play Bogoljubow for the World Championship]].
+
+In late 1931, Capablanca also won a match (+2−0=8) against Euwe,<ref name="Golombek1959Capas100BestResults" /><ref name="Golombek1959Capas100BestPreRetirement" /> whom [[Chessmetrics]] ranks sixth in the world at the time.<ref>{{cite web|url=http://chessmetrics.com/cm/CM2/PlayerProfile.asp?Params=199510SSSSS3S035520000000131000000000000010100|title=Chessmetrics Player Profile: Max Euwe |last=Sona|first=J.|website=Chessmetrics.com|access-date=3 June 2009}}</ref> But by the early 1930s there were other players looking more likely to challenge Alekhine, including [[Salo Flohr]], [[Max Euwe]] and [[Isaac Kashdan]].<ref>{{cite book
+ | author=Fine, Reuben | title=The World's Great Chess Games | chapter=Max Euwe | pages=192–200
+ | year=1952 | publisher=André Deutsch (now as paperback from Dover) | author-link=Reuben Fine
+}}</ref><ref>{{cite book
+ | author=Fine, Reuben | title=The World's Great Chess Games | chapter=Isaac Kashdan | pages=175–179
+ | year=1952 | publisher=André Deutsch (now as paperback from Dover) | author-link=Reuben Fine
+}}</ref>
+
+Despite these excellent results, Capablanca's play showed signs of decline: his play slowed from the speed of his youth, with occasional [[time trouble]];<ref name="Fine1952WorldsGreatChessGamesCapa" /> he continued to produce many superb games, but also made some gross blunders.<ref name="Reinfeld1942ImmortalGamesOfCapaBio" /><ref name="Fine1952WorldsGreatChessGamesCapa" /><ref name="Golombek1959Capas100BestPreRetirement" /> Chessmetrics nonetheless ranks Capablanca as the second strongest player in the world (after Alekhine) from his loss of the title through to autumn 1932, except for a brief appearance in the top place.<ref name="ChessmetricsProfileCapa" />
+
+Alekhine's offer to play Capablanca in a rematch if $10,000 could be raised came to naught due to the [[Great Depression]].{{dubious|reason=it didnt stop matches with Bogoljubow or Euwe|date=March 2026}} After winning an event at New York in 1931, he withdrew from serious chess,<ref name="Golombek1959Capas100BestResults" /> perhaps disheartened by his inability to secure a rematch with Alekhine,<ref name="Golombek1959Capas100BestPreRetirement" /> and played only less serious games at the [[Manhattan Chess Club]] and {{chessgloss|simultaneous chess|simultaneous displays}}.<ref name="Manhat"/> On 6 December 1933, Capablanca won all 9&nbsp;of his games in one of the club's weekly [[rapid chess]] tournaments, finishing 2&nbsp;points ahead of [[Samuel Reshevsky]], [[Reuben Fine]] and [[Milton Hanauer]].<ref name="Manhat">{{cite web|url=http://www.chesshistory.com/winter/winter30.html#4817._Capablancas_clean_sweep|title=Capablanca's clean sweep|last=Winter|first=E.G.|access-date=3 June 2009}} Based on reports in: ''American Chess Bulletin'', January 1934, page 15; ''The New York Times'', 7 December 1933, page 31.</ref>
+
+It is from this period that the only surviving voiced film footage survives. He is with Euwe and Dutch radio sports journalist [[Han Hollander]]. Hollander asks Capablanca for his views on [[World Chess Championship 1935|the upcoming world Championship match]] between Euwe and Alekhine in October of that year (1935). Capablanca replies: "Dr. Alekhine's game is 20% bluff. Dr. Euwe's game is clear and straightforward. Dr. Euwe's game—not so strong as Alekhine's in some respects—is more evenly balanced." Then Euwe gives his assessment in Dutch.<ref>[http://www.geschiedenis24.nl/speler.program.7099385.html Han interviews Dutchman Max Euwe and Capablanca], ''Dutch Public Broadcasting'' archives, 18 May 2012</ref>
+
+=== Return to competitive chess ===
+At first Capablanca did not divorce his first wife, as he had not intended to remarry. [[Olga Clark|Olga]], Capablanca's second wife, wrote that she met him in the late spring of 1934; by late October the pair were deeply in love, and Capablanca recovered his ambition to prove he was the world's best player.<ref name="WinterGeniusAndPrincess" /> In 1938 he divorced his first wife and married Olga on 20 October,<ref name="WinterGeniusAndPrincess" /> about a month before the [[AVRO 1938 chess tournament|AVRO tournament]].<ref>{{cite web
+|url=http://chessmetrics.com/cm/CM2/SingleEvent.asp?Params=193805SSSSS3S000000000000111100201300000010100|title=Event Details: AVRO, 1938 |last=Sonas|first=J.|publisher=Chessmetrics|access-date=4 June 2009
+}}</ref>
+
+Starting his comeback at the Hastings tournament of 1934–35, Capablanca finished fourth, although coming ahead of [[Mikhail Botvinnik]] and [[Andor Lilienthal]].<ref name="Golombek1959Capas100BestReturn" /> He placed second by ½&nbsp;point in the Margate tournaments of 1935 and 1936. At [[Moscow 1935 chess tournament|Moscow 1935]] Capablanca finished fourth, 1&nbsp;point behind the joint winners,<ref name="Golombek1959Capas100BestReturn" /> while Lasker's third place at the age of 66 was hailed as "a biological miracle."<ref>{{cite book
+ | author=Fine, R. | title=The World's Great Chess Games | chapter=The Age of Lasker | page=51
+ | year=1976 | edition=2nd | publisher=Dover (first edition published by André Deutsch in 1952) |isbn=0-486-24512-8 | author-link=Reuben Fine}}</ref> The following year, Capablanca won an even stronger tournament in Moscow, one point ahead of Botvinnik and 3½ ahead of [[Salo Flohr]], who took third place;<ref name="Golombek1959Capas100BestReturn" /> A month later, he shared first place with Botvinnik at Nottingham, with a score of (+5−1=8), losing only to Flohr. The loss to Flohr was because of being disturbed while in [[time trouble]] by the bystander Euwe.<ref>{{cite book|last=Winter|first=E.G.|title=Capablanca chess|publisher=McFarland|chapter=Rapid ascent|isbn=0-89950-455-8|year=1989}}, p. 279.</ref> Alekhine placed sixth, only one&nbsp;point behind the joint winners.<ref name="Golombek1959Capas100BestReturn" /> These tournaments of 1936 were the last two Lasker played,<ref>{{cite book
+ | author=Hannak, J. | title=Emanuel Lasker: The Life of a Chess Master | pages=284, 297
+ | year=1959 | publisher=Simon and Schuster
+}}</ref> and the only ones in which Capablanca finished ahead of Lasker, now 67.<ref>{{cite book
+ | author=Fine, R. | title=The World's Great Chess Games | chapter=The Age of Lasker | page=50
+ | year=1976 | edition=2nd | publisher=Dover (first edition published by André Deutsch in 1952) |isbn=0-486-24512-8 | author-link=Reuben Fine}}</ref> During these triumphs Capablanca began to suffer symptoms of [[hypertension|high blood pressure]].<ref name="Capa1939InterviewGrafico">{{cite journal|last=Winter|first=Edward|year=1939|title=Capablanca Interviewed|url=http://www.chesshistory.com/winter/extra/capablanca11.html|journal=El Gráfico|access-date=3 June 2009}}</ref> He tied for second place at [[Semmering, Austria|Semmering]] in 1937, then could only finish seventh of the eight players at the 1938 [[AVRO]] tournament,<ref name="Golombek1959Capas100BestFinal" /> an elite contest designed to select a challenger for Alekhine's world title.<ref name="WinterWorldChampionshipDisorder">{{cite web
+ | title=World Championship Disorder
+ | url=http://www.chesshistory.com/winter/extra/disorder.html | access-date=15 September 2008
+ | author=Winter, E.
+}}</ref><ref name="EndgameAVRO1938">{{cite web
+ |title=AVRO 1938
+ |url=http://www.endgame.nl/AVRO1938.htm
+ |access-date=15 September 2008
+ |url-status=dead
+ |archive-url=https://web.archive.org/web/20081020142455/http://www.endgame.nl/AVRO1938.htm
+ |archive-date=20 October 2008
+}}</ref>
+
+Capablanca's high blood pressure was not correctly diagnosed and treated until after the AVRO tournament, and caused him to lose his train of thought towards the end of playing sessions.<ref name="Capa1939InterviewGrafico" /> In 1940, he had extremely dangerous hypertension of 210 [[Systole (medicine)|systolic]]/180 [[diastolic]] ([[hypertensive crisis]] is 180/120 or above, and even after treatment Capablanca had 180/130).<ref>[http://www.chesshistory.com/winter/extra/capablanca13.html Capablanca's Death], ''chesshistory.com''.</ref>
+
+After winning at Paris in 1938 and placing second in a slightly stronger tournament at Margate in 1939, Capablanca played for Cuba in the [[8th Chess Olympiad]], in Buenos Aires, and won the gold medal for the best performance on the {{chessgloss|first board|top board}}.<ref name="olimpbase1930Intro">{{cite web
+ |url=http://www.olimpbase.org/1930/1930in.html
+ |title=3rd Chess Olympiad: Hamburg 1930
+ |access-date=23 May 2008
+}}</ref> While Capablanca and Alekhine were both representing their countries in Buenos Aires, Capablanca made a final attempt to arrange a World Championship match. Alekhine declined, saying he was obliged to be available to defend his adopted homeland, France, as World War II had just broken out.<ref>{{cite web|url=http://www.chesshistory.com/winter/winter28.html#4696._Capablanca_and_Alekhine_in_Buenos|title=4696. Capablanca and Alekhine in Buenos Aires, 1939|last=Winter|first=E.G.|access-date=3 June 2009}} See also {{cite web|url=http://www.chesshistory.com/winter/winter28.html#4742._Capablanca_and_Alekhine_in_Buenos|title=4742. Capablanca and Alekhine in Buenos Aires, 1939 (C.N. 4696)|last=Winter|first=E.G.|access-date=3 June 2009}}</ref> Capablanca announced in advance that he would not play Alekhine if their teams met.<ref>{{cite web|url=http://www.chesshistory.com/winter/winter28.html#4696._Capablanca_and_Alekhine_in_Buenos|title=4696. Capablanca and Alekhine in Buenos Aires, 1939|last=Winter|first=E.G.|access-date=3 June 2009}}</ref>
+
+===Death===
+[[File:Cabaplanca grave.jpg|thumb|right|Capablanca's grave at [[Colon Cemetery|Colón Cemetery]]]]
+
+Not long before his death, his familial hypertension had shot up to the hazardous 200–240/160+. The day before his fatal [[stroke]], his vascular specialist Dr. Schwarzer strongly advised him that his life was endangered unless he totally relaxed, but Capablanca said that he could not because his ex-wife and children had started court proceedings against him. The doctor blamed his death on "his troubles and aggravation".<ref name="WinterCapasDeath">{{cite web|url=http://www.chesshistory.com/winter/extra/capablanca13.html|title=Capablanca's Death|last=Winter |first=E.G.|access-date=4 June 2009}}</ref>
+
+On 7 March 1942, Capablanca was observing a {{chessgloss|skittles}} game and chatting with friends at the [[Manhattan Chess Club]] in New York City, when he asked for help removing his coat, and collapsed shortly afterward. Eminent physician [[Eli Moschcowitz]] administered first aid and then arranged an ambulance. He was taken to [[Mount Sinai Hospital, New York|Mount Sinai Hospital]], where he died at 6:00{{nbsp}}a.m. the next day. Emanuel Lasker had died in the same hospital only a year earlier.<ref name="World Chess Champions">{{cite book
+ | editor=Edward Winter
+ | title=World Chess Champions
+ | publisher=Pergamon Press
+ | year=1981
+ | page=64
+ | isbn=0-08-024094-1
+}}</ref> The cause of death was given as "a [[cerebral hemorrhage]] provoked by [[hypertension]]", in particular a hypertensive [[thalamus|thalamic]] hemorrhage. The hospital admissions report stated:
+
+<blockquote>When admitted to Mt. Sinai Hospital, the examination showed: Patient critically ill in deep coma, unreceptive to nocioceptive stimuli, unequal pupils with the left one dilated (fixed and unresponsive to light), left facial palsy, left hemiplegia, globally depressed tendinous reflexes and arterial tension 280/140. A lumbar puncture was performed which showed hemorrhagic cerebrospinal fluid (CSF) with a pressure of 500 mm of water.<ref name="Sanchez biography">Miguel Angel Sánchez (2015). ''Jose Raul Capablanca: A Chess Biography'', Jefferson, North Carolina: McFarland & Company, p. 490.</ref></blockquote>
+
+The full autopsy, by Drs. Moschcowitz, Prill, and Levin, showed that the right [[thalamus]] was almost totally destroyed, and in its place was a [[hematoma]] 2 inches wide and 2 inches high. The whole [[ventricular system]] and [[cisterna magna]] were flooded with blood. The [[gyrus|gyri]] were flattened and [[sulcus (neuroanatomy)|sulci]] narrowed, consistent with years of extreme hypertension. He also had severe [[cardiomegaly]] or enlarged heart, in his case 575 g instead of the normal 300–350 g, including [[left ventricular hypertrophy]] (LVH): 3&nbsp;cm [hypertrophy] of the left ventricle wall. This wall had a number of subendiocardial hemorrhages, which was later proved to be common in patients with severe intercranial hypertension. This caused the release of a large amount of [[vasoactive]] substances into the bloodstream, including [[acetylcholine]] and [[noradrenaline]] that caused these hemorrhages.<ref>{{cite journal | pmid=11620526 | year=1998 | last1=Hernandez-Meilan | first1=O. | last2=Hernandez-Meilan | first2=M. | last3=Machado-Curbelo | first3=C. | title=Capablanca's stroke: An early case of neurogenic heart disease. Cuban-world-champion of chess 1921–1927 | journal=Journal of the History of the Neurosciences | volume=7 | issue=2 | pages=137–140 | doi=10.1076/jhin.7.2.137.1866 }}</ref><ref>{{Cite journal |journal=[[British Medical Journal]]|year=1964 |pmc=1814701 |last1=Koskelo |first1=P. |last2=Punsar |first2=S. |last3=Sipilä |first3=W. |title=Subendocardial Haemorrhage and E.C.G. Changes in Intracranial Bleeding |volume=1 |issue=5396 |pages=1479–1480 |doi=10.1136/bmj.1.5396.1479 |pmid=14132084 }}</ref>
+
+The [[lumbar puncture]] was a bad idea, as intracranial hypertension is now a well-known [[contraindication]] because it releases the pressure of the [[cerebrospinal fluid]] counteracting the [[Brain herniation|herniating]] force of the hypertension. But neurosurgeon [[Orlando Hernández-Meilán]] has said that it made no difference, as Capablanca could not have been revived even if the best modern medicine had been available.<ref name="Sanchez biography" />
+
+Capablanca was given a public funeral in Havana's [[Colon Cemetery|Colón Cemetery]] on 15 March 1942.<ref name="WinterCapasDeath" />
+
+====Tributes====
+
+Alekhine wrote in a tribute to Capablanca: "Capablanca was snatched from the chess world much too soon. With his death, we have lost a very great chess genius whose like we shall never see again."<ref name="AlekhineTribToCapa" /> Lasker once said: "I have known many chess players, but only one chess genius: Capablanca."<ref>[http://www.artchess.org/chess/kh.capablanca.html Jose Raul Capablanca] {{Webarchive|url=https://web.archive.org/web/20230602074308/https://www.artchess.org/chess/kh.capablanca.html |date=2 June 2023 }}, ChessGames.com. Retrieved on 14 January 2021</ref>
+
+An annual [[Capablanca Memorial]] tournament has been held in Cuba, most often in Havana, since 1962.<ref>{{cite web|url=http://www.endgame.nl/capamem.htm|title=All Capablanca Memorial chess tournaments|access-date=4 June 2009|archive-date=13 October 2009|archive-url=https://web.archive.org/web/20091013235907/http://www.endgame.nl/capamem.htm|url-status=dead}}</ref>
+
+==Assessment==
+
+===Playing strength and style===
+{{Further|Comparison of top chess players throughout history}}
+As an adult, Capablanca lost only 34 serious games.<ref name="World Chess Champions"/> He was undefeated from 10 February 1916, when he lost to [[Oscar Chajes]] in the New York 1916 tournament, to 21 March 1924, when he lost to Richard Réti in the [[New York City|New York]] International tournament. During this streak, which included his 1921 World Championship match against Lasker, Capablanca played 63 games, winning 40 and drawing 23.<ref name="GuinessRecordsCapaStreak">34 losses out of 571 games, according to {{cite book
+| title=Guinness Book of World Records, 1999 | year=1998 | edition=26 | author=Young, M.C.
+| publisher=Bantam Books | isbn=0-553-58075-2 | page=117
+}} Edward Winter quotes page 565 of the 1988 edition, which does not include the number of games – {{cite web
+| url=http://www.chesshistory.com/winter/extra/records.html | access-date=2 January 2009
+| title=Chess Records
+}}</ref><ref>{{cite book
+| title=Chess Lists, Second Edition | year=2002 | author=Soltis, A.
+| publisher=McFarland | isbn=0-7864-1296-8 | pages=42–43 | author-link=Andrew Soltis}}</ref> In fact, only Marshall, Lasker, Alekhine and [[Rudolf Spielmann]] won two or more serious games from the mature Capablanca, though in each case, their overall lifetime scores were minus (Capablanca beat Marshall +20−2=28, Lasker +6−2=16, Alekhine +9−7=33), except for Spielmann who was level (+2−2=8).<ref>{{Cite web|title=CHESSGAMES.COM * Chess game search engine|url=https://www.chessgames.com/perl/chess.pl?pid=47544&pid2=10264|access-date=12 June 2020|website=chessgames.com}}</ref> Of top players, only Keres had a narrow plus score against him  (+1−0=5).<ref>[http://www.chessgames.com/perl/chess.pl?yearcomp=exactly&year=&playercomp=either&pid=&player=Keres&pid2=&player2=Capablanca&movescomp=exactly&moves=&opening=&eco=&result= Capablanca–Keres games]. ChessGames.com. Retrieved on 2 June 2009.</ref> Keres's win was at the [[AVRO 1938 chess tournament]], during which tournament Capablanca turned 50, while Keres was 22.<ref>''A.V.R.O. 1938'', British Chess Magazine, pp. xiii, 1.</ref>
+
+Statistical ranking systems place Capablanca high among the greatest players of all time. [[Nathan Divinsky]] and [[Raymond Keene]]'s book ''Warriors of the Mind'' (1989) ranks him fifth, behind [[Garry Kasparov]], [[Anatoly Karpov]], [[Bobby Fischer]] and [[Mikhail Botvinnik]]—and immediately ahead of [[Emanuel Lasker]].<ref name="WarriorsOfTheMind">{{Cite book
+| title=Warriors of the Mind | last1=Keene | first1=Raymond | author1-link=Raymond Keene | last2=Divinsky | first2=Nathan
+| author2-link=Nathan Divinsky | year=1989 | publisher=Hardinge Simpole | location=Brighton, UK
+}} See the summary list at {{cite web
+ |url=http://chess.eusa.ed.ac.uk/Chess/Trivia/AlltimeList.html
+ |access-date=21 November 2008
+ |title=All Time Rankings
+ |url-status=dead
+ |archive-url=https://web.archive.org/web/20091126000035/http://chess.eusa.ed.ac.uk/Chess/Trivia/AlltimeList.html
+ |archive-date=26 November 2009
+}}</ref> In his 1978 book ''The Rating of Chessplayers, Past and Present'', [[Arpad Elo]] gave retrospective ratings to players based on their performance over the best five-year span of their career. He concluded that Capablanca was the strongest of those surveyed, with Lasker and Botvinnik sharing second place.<ref>{{cite book
+ | title=The Rating of Chessplayers, Past and Present
+ | author=Elo, A.
+ | year=1978
+ | publisher=Arco
+ | isbn=0-668-04721-6
+ | url=http://www.chessbase.com/newsdetail.asp?newsid=1160
+ | author-link=Arpad Elo
+}} The URL provides greater detail, covering 47&nbsp;players whom Elo rated, and notes that [[Bobby Fischer]] and [[Anatoly Karpov]] would have topped the list if the 1 January 1978 [[FIDE]] ratings had been included – the FIDE ratings use Elo's system.</ref> [[Chessmetrics]] (2005) is rather sensitive to the length of the periods being compared, and ranks Capablanca between third and fourth strongest of all time for peak periods ranging in length from one to 15 years.<ref>{{cite web
+ |url=http://chessmetrics.com/cm/CM2/PeakList.asp?Params=199510SSSSS1S000000000000111000000000000010100
+ |title=Peak Average Ratings: 1 year peak range
+ |access-date=10 June 2008
+ |url-status=dead
+ |archive-url=https://web.archive.org/web/20120309155451/http://chessmetrics.com/cm/CM2/PeakList.asp?Params=199510SSSSS1S000000000000111000000000000010100
+ |archive-date=9 March 2012
+}}{{cite web
+ |url=http://chessmetrics.com/cm/CM2/PeakList.asp?Params=199510SSSSS5S000000000000111000000000000010100
+ |title=Peak Average Ratings: 5 year peak range
+ |access-date=10 June 2008
+ |url-status=dead
+ |archive-url=https://web.archive.org/web/20120309154749/http://chessmetrics.com/cm/CM2/PeakList.asp?Params=199510SSSSS5S000000000000111000000000000010100
+ |archive-date=9 March 2012
+}}{{cite web
+ |url=http://chessmetrics.com/cm/CM2/PeakList.asp?Params=199510SSSSSTS000000000000111000000000000010100
+ |title=Peak Average Ratings: 10 year peak range
+ |access-date=10 June 2008
+ |url-status=dead
+ |archive-url=https://web.archive.org/web/20120309155152/http://chessmetrics.com/cm/CM2/PeakList.asp?Params=199510SSSSSTS000000000000111000000000000010100
+ |archive-date=9 March 2012
+}}{{cite web
+ |url=http://chessmetrics.com/cm/CM2/PeakList.asp?Params=199510SSSSSFS000000000000111000000000000010100
+ |title=Peak Average Ratings: 15 year peak range
+ |access-date=10 June 2008
+ |url-status=dead
+ |archive-url=https://web.archive.org/web/20120309154756/http://chessmetrics.com/cm/CM2/PeakList.asp?Params=199510SSSSSFS000000000000111000000000000010100
+ |archive-date=9 March 2012
+}}</ref> Its author, the statistician [[Jeff Sonas]], concluded that Capablanca had more years in the top three than anyone except Lasker, Karpov and Kasparov—though Alekhine had more years in the top two positions.<ref>{{cite web
+ | url=http://www.chessbase.com/newsdetail.asp?newsid=2409
+ | title=The Greatest Chess Player of All Time – Part IV
+ | author =Sonas, J.
+ | website=Chessbase.com
+ | year=2005
+ | access-date=19 November 2008
+}} Part IV gives links to all three earlier parts.</ref> A 2006 study found that Capablanca was the most accurate of all the World Champions when compared with computer analysis of World Championship match games.<ref>{{cite journal
+|title=Computer Analysis of World Chess Champions |last1=Guid |first1=Matej |last2=Bratko |first2=Ivan
+|journal=[[ICGA Journal]] |volume=29 |issue=2 |date=June 2006 |pages=65–73
+|url=http://chessbase.com/newsdetail.asp?newsid=3455 |access-date=7 January 2015
+|doi=10.3233/ICG-2006-29203 |url-access=subscription }}</ref><ref>{{cite web|url=http://www.chessbase.com/newsdetail.asp?newsid=3455|title=Computers choose: who was the strongest player?|last=Guid|first=M.|author2=Bratko, I.|date=30 December 2006|publisher=Chessbase|access-date=1 June 2009}}</ref> This analysis was criticized for using a second-rank chess program, ''[[Crafty]]'', modified to limit its calculations to six moves by each side, and for favoring players whose style matched that of the program;<ref>{{cite web
+| url=http://www.chessbase.com/newsdetail.asp?newsid=3465 | access-date=2 January 2009
+| title=Review of "Computer Analysis of World Chess Champions" | author=Riis, S.| publisher=Chessbase| year=2006
+}}</ref> however a 2011 computer analysis by Bratko and Guid using the stronger engines Rybka 2 and Rybka 3 found similar results to the 2006 Crafty analysis for Capablanca.<ref>{{cite web
+| url=http://www.chessbase.com/newsdetail.asp?newsid=7621 | access-date=11 November 2011
+| title=Review of "Computer Analysis of World Chess Champions" | author=Bratko and Guid.| publisher=Chessbase| year=2011
+}}</ref>
+
+[[Boris Spassky]], World Champion from 1969 to 1972, considered Capablanca the best player of all time.<ref>''Chess Canada'' magazine, February 2008, p. 13.</ref> Bobby Fischer, who held the title from 1972 to 1975, admired Capablanca's "light touch" and ability to see the right move very quickly. Fischer reported that in the 1950s, older members of the [[Manhattan Chess Club]] spoke of Capablanca's performances with awe.<ref name="FischerIcelandic Radio4Nov2006">{{cite web|url=http://chessbase.com/newsdetail.asp?newsid=3468|title=Fischer on Icelandic Radio|date=4 November 2006|publisher=[[Chessbase]]|access-date=18 June 2009}}</ref>
+
+Capablanca excelled in simple positions and endgames, and his positional judgment was outstanding, so much so that most attempts to attack him came to grief without any apparent defensive efforts on his part. But he could play great tactical chess when necessary—most famously in the 1918 Manhattan Chess Club Championship tournament, when Marshall sprang a deeply analyzed {{chessgloss|prepared variation}} on him, which he refuted while playing under the normal time limit (although ways have since been found to strengthen the Marshall Attack).<ref name="Fine1952WorldsGreatChessGamesCapa" /><ref name="CapaVsMarshallNY1918">{{cite web
+ | url=http://www.chessgames.com/perl/chessgame?gid=1095025
+ | title=Jose Raul Capablanca vs Frank James Marshall, New York 1918
+ | website=chessgames.com
+}} A page where you can play through the game (no annotation)</ref> He was also capable of using aggressive tactical play to drive home a positional advantage, provided he considered it safe and the most efficient way to win, for example against [[Rudolf Spielmann|Spielmann]] in the 1927 New York tournament.<ref name="GolombekCapas100BestGames">{{cite book
+ | title=Capablanca's 100 Best Games of Chess
+ | author=Golombek, H.
+ | publisher=Bell
+ | year=1947
+}}</ref><ref name="CapaVsSpielmannNY1927">{{cite web
+ | url=http://www.chessgames.com/perl/chessgame?gid=1007840
+ | title=Jose Raul Capablanca vs Rudolf Spielmann, New York 1927
+ | website=Chessgames.com
+}} A page where you can play through the game (no annotation)</ref>
+
+===Influence on the game===
+Capablanca did not found any school ''per se'', but his style influenced world champions Fischer, Karpov, and Botvinnik. Alekhine received schooling from Capablanca in positional play before their fight for the world title made them bitter enemies.
+
+As a chess writer, Capablanca did not present large amounts of detailed analysis, instead focusing on the critical moments in a game. His writing style was plain and easy to understand.<ref name="WinterCapablancaAlgebraic" /> Botvinnik regarded Capablanca's book ''Chess Fundamentals'' as the best chess book ever written.<ref name="WinterCapablancaAlgebraic" /> Capablanca in a lecture and in his book ''[[A Primer of Chess]]'' pointed out that while the [[bishop (chess)|bishop]] was usually stronger than the [[knight (chess)|knight]], queen and knight was usually better than queen and bishop, especially in endings—the bishop merely mimics the queen's diagonal move, while the knight can immediately reach squares the queen cannot.<ref>{{cite web | url = http://www.chesshistory.com/winter/extra/capablanca10.html |archive-url=https://web.archive.org/web/20130120070250/http://chesshistory.com/winter/extra/capablanca10.html| title = A Lecture by Capablanca | access-date = 30 May 2010 | last = Winter | first = Edward | archive-date = 20 January 2013}}</ref><ref>{{cite book|chapter-url=https://books.google.com/books?id=pi37L2kBk4UC&q=Queen+and+Knight,+Queen+and+Bishop,+Capablanca&pg=PA202|title=A Primer of Chess|last=Capablanca|first=José|publisher=Houghton Mifflin Harcourt|year=2002|isbn=0-15-602807-7|page=202|chapter=Synthesis of General Theory|access-date=4 September 2016}}</ref> <!-- Botvinnik credits Capablanca as the first with this insight.{{Citation needed|date=June 2009}} -->Research is divided over Capablanca's conclusion: in 2007, [[Glenn Flear]] found little difference,<ref>{{Cite book
+|last=Flear|first=Glenn|author-link=Glenn Flear
+|year=2007 | title=Practical Endgame Play – beyond the basics: the definitive guide to the endgames that really matter
+|publisher=[[Everyman Chess]] |pages=422–23 |isbn=978-1-85744-555-8
+}}</ref> while in 1999, [[Larry Kaufman]], analysing a large [[database]] of games, concluded that results very slightly favored queen plus knight.<ref>{{cite journal|last=Kaufman|first=L.|date=March 1999|title=The Evaluation of Material Imbalances|journal=Chess Life|url=http://home.comcast.net/~danheisman/Articles/evaluation_of_material_imbalance.htm|archive-url=https://archive.today/20120630212329/http://home.comcast.net/~danheisman/Articles/evaluation_of_material_imbalance.htm|url-status=dead|archive-date=30 June 2012|access-date=1 June 2009}}</ref> [[John L. Watson|John Watson]] wrote in 1998 that an unusually large proportion of queen and knight versus queen and bishop endings are drawn, and that most decisive games are characterized by the winning side having one or more obvious advantages in that specific game.<!--(for example, having a knight against a bad bishop in a [[Glossary of chess#closed game|closed]] position, or having a bishop in a position with pawns on both sides of the board, particularly if the knight has no natural [[outpost (chess)|outpost]]). Watson states that positions in this endgame in general "are very volatile, and often the winning side is simply the one who starts out being able to win material or launch an attack on the opposing king".--><ref>{{Cite book
+|last=Watson|first=John|author-link=John L. Watson
+|year=1998 | title=Secrets of Modern Chess Strategy: Advances Since Nimzowitsch
+|publisher=[[Gambit Publications]] |page=73 |isbn=1-901983-07-2
+}}</ref>
+
+===Personality===
+Early in his chess career, Capablanca received some criticism, mainly in Britain, for the allegedly conceited description of his accomplishments in his first book, ''My Chess Career''. He therefore took the unprecedented step of including virtually all of his tournament and match defeats up to that time in ''Chess Fundamentals'', together with an instructive group of his victories. Nevertheless, his preface to the 1934 edition of ''Chess Fundamentals'' is confident that the "reader may therefore go over the contents of the book with the assurance that there is in it everything he needs."<ref name="WinterCapablancaAlgebraic" /> [[Julius du Mont]] wrote that he knew Capablanca well and could vouch that he was not conceited. In du Mont's opinion, critics should understand the difference between the merely gifted and the towering genius of Capablanca, and the contrast between the British tendency towards modesty and the Latin and American tendency to say "I played this game as well as it could be played" if he honestly thought that was true.<ref name="Dumont1959MemoirOfCapa" /> Capablanca himself said, in his author's note prefacing ''My Chess Career'': "Conceit I consider a foolish thing, but more foolish still is the false modesty that vainly attempts to conceal which all facts tend to prove." Fischer also admired this frankness.<ref name="FischerIcelandic Radio4Nov2006" /> Du Mont also said that Capablanca was rather sensitive to criticism,<ref name="Dumont1959MemoirOfCapa" /> and chess historian Edward Winter documented a number of examples of self-criticism in ''My Chess Career''.<ref name="WinterCapablancaAlgebraic">{{cite web | url=http://www.chesshistory.com/winter/extra/capablanca.html | title=Capablanca Goes Algebraic | author=Winter, E. | year=1997 }}</ref>
+<!--
+<blockquote>
+''"[[Paul Morphy|Morphy]] and Capablanca had enormous talent, [[Wilhelm Steinitz|Steinitz]] was very great too. Alekhine was great, but I am not a big fan of his. Maybe it's just my taste. I've studied his games a lot, but I much prefer Capablanca and Morphy. Alekhine had a rather heavy style, Capablanca was much more brilliant and talented, he had a real light touch. Everyone I've spoken to who saw Capablanca play still speak of him with awe. If you showed him any position he would instantly tell you the right move. When I used to go to the Manhattan Chess Club back in the fifties, I met a lot of old-timers there who knew Capablanca, because he used to come around to the Manhattan club in the forties – before he died in the early forties. They spoke about Capablanca with awe. I have never seen people speak about any chess player like that, before or since. Capablanca really was fantastic. But even he had his weaknesses, especially when you play over his games with his notes he would make idiotic statements like 'I played the rest of the game perfectly.' But then you play through the moves and it is not true at all. But the thing that was great about Capablanca was that he really spoke his mind, he said what he believed was true, he said what he felt."'' – Bobby Fischer, Icelandic Radio Interview, 2006<ref>[http://chessbase.com/newsdetail.asp?newsid=3468 Fischer on Icelandic Radio], [[Chessbase]], 4 November 2006</ref>
+</blockquote>
+-->
+
+Despite his achievements Capablanca appeared more interested in baseball than in chess, which he described as "not a difficult game to learn and it is an enjoyable game to play."<ref>{{cite journal | url=http://www.chessarch.com/excavations/0017_capablanca/capablanca.shtml | title=One Man's Mind | author=Reynolds. Q. | journal=Collier's Magazine | date=2 March 1935 | access-date=2 May 2008 | archive-date=18 January 2000 | archive-url=https://web.archive.org/web/20000118142330/http://www.chessarch.com/excavations/0017_capablanca/capablanca.shtml | url-status=dead }}</ref> His second wife, Olga, thought he resented that chess had dominated his life, and wished he could have studied music or medicine.<ref name="WinterGeniusAndPrincess" />
+
+==Capablanca chess==
+{{Main|Capablanca chess}}
+{{Chess diagram 8x10| floatright
+|
+|rd|nd|ad|bd|qd|kd|bd|cd|nd|rd
+|pd|pd|pd|pd|pd|pd|pd|pd|pd|pd
+|__|__|__|__|__|__|__|__|__|__
+|__|__|__|__|__|__|__|__|__|__
+|__|__|__|__|__|__|__|__|__|__
+|__|__|__|__|__|__|__|__|__|__
+|pl|pl|pl|pl|pl|pl|pl|pl|pl|pl
+|rl|nl|al|bl|ql|kl|bl|cl|nl|rl
+|Capablanca Chess. The archbishops (bishop+knight compounds) start on c1/c8; the chancellors (rook+knight compounds), on h1/h8.<ref name="Trice2004-80SqChess" />
+}}
+In an interview in 1925, Capablanca denied reports that he thought chess had already currently reached its limit because it was easy for top players to obtain a [[draw (chess)|draw]]. He was concerned, however, that the accelerating development of chess technique and opening knowledge might cause such stagnation in 50&nbsp;years. Hence, he suggested the adoption of a 10×8 board with two extra pieces per side:
+* [[Image:Chess cll44.png|Chancellor|30px]] a [[empress (chess)|chancellor]] that combines the movements of a [[rook (chess)|rook]] and a [[knight (chess)|knight]];
+* [[Image:Chess all44.png|Archbishop|30px]] an [[princess (chess)|archbishop]] that combines the movements of a [[bishop (chess)|bishop]] and a [[knight (chess)|knight]]. This piece would be able to deliver [[checkmate]] on its own, which none of the conventional pieces can do, but checkmate cannot be forced without the help of its own king. He thought this would prevent technical knowledge from becoming such a dominant factor, at least for a few centuries.<ref>{{cite web|url=http://www.chesshistory.com/winter/extra/capablanca7.html|title=Capablanca on Moscow|last=Winter|first=E.G.|access-date=4 June 2009}}</ref>
+
+Capablanca and [[Edward Lasker]] experimented with 10×10 and 10×8 boards, using the same expanded set of pieces. They preferred the 8-{{chessgloss|rank}} version as it encouraged combat to start earlier, and their games typically lasted 20 to 25&nbsp;moves.<ref name="Trice2004-80SqChess">{{cite journal |last=Trice |first=E. |date=June 2004 |title=80-Square Chess |journal=ICGA Journal |publisher=International Computer Games Association |volume=27 |issue=2 |pages=81–95 |url=http://www.gothicchess.com/80.pdf |access-date=4 June 2009 |url-status=dead |archive-url=https://web.archive.org/web/20090306154725/http://www.gothicchess.com/80.pdf |archive-date=6 March 2009 |doi=10.3233/ICG-2004-27203 }}</ref> Contrary to the claims of some critics, Capablanca proposed this variant while he was world champion, not as [[The Fox and the Grapes|sour grapes]] after losing his title.<ref name="WinterCapaCompendiumCh8">{{cite book|last=Winter |first=E.G.|title=Capablanca: A Compendium ...|publisher=McFarland|year=1990|chapter=8: Changing the Rules|isbn=0-89950-455-8}}</ref>
+
+Similar 10×8 variants had previously been described in 1617 by [[Pietro Carrera]] and in 1874 by [[Henry Bird (chess player)|Henry Bird]], differing only in how the new pieces were placed in each side's back row. Subsequent variants inspired by Capablanca's experimentation have been proposed, including [[Grand Chess]] (a 10×10 board with pawns on the third rank) and [[Embassy Chess]] (the Grand Chess setup on a 10×8 board).
+
+==Capablanca's writings==
+* {{cite book |last=Capablanca |first=J. R. |title=Torneo internacional de ajedrez: celebrado en La Habana del 15 de febrero al 6 de marzo de 1913 |location=Havana | publisher=Imp. del Avisador comercial|year=1913 |url=https://books.google.com/books?id=OW49AAAAYAAJ |language=es}} (2013 Ishi Press International edition  {{ISBN|0-486-20604-1}}). This is the only tournament book he wrote. Translated into English by Edward Winter as ''Havana 1913''. It appeared as a ''[[British Chess Magazine]]'' reprint, Quarterly No. 18, in 1976.
+* {{cite book |last=Capablanca |first=J. R. |title=My Chess Career |location=New York |publisher=The Macmillan Company |year=1920 |url=https://books.google.com/books?id=ICRFAQAAMAAJ}} Preface by [[Julius du Mont]]. Published simultaneously by G. Bell and Sons, Ltd. of London. Republished by Dover in 1966. Republished by Hardinge Simpole Limited, 2003, {{ISBN|1-84382-091-9}}.
+* {{cite book |last=Capablanca |first=José R. |title=Chess Fundamentals |location=New York |publisher=Harcourt, Brace and Company |year=1921 |url=https://books.google.com/books?id=B249AAAAYAAJ}} This was the first part of a planned three-volume treatise on chess.{{sfn|Capablanca|1920|p=viii}} Republished by Everyman Chess, 1994, {{ISBN|4871878414}}. Revised and updated by [[Nick de Firmian]] in 2006, {{ISBN|0-8129-3681-7}}.
+* ''The World's Championship Chess Match Played at Havana Between Jose Raul Capablanca and Dr. Emanuel Lasker: With an Introduction, the Scores of All the Games Annotated by the Champion, Together with Statistical Matter and the Biographies of the Two Masters''. Originally published in 1921 by American Chess Bulletin. Republished in 1977 by Dover, together with a book on the 1927 match with annotations by [[Frederick Yates (chess player)|Frederick Yates]] and [[William Winter (chess player)|William Winter]], as ''World's Championship Matches, 1921 and 1927'', {{ISBN|0-486-23189-5}}.
+* {{cite book |last=Capablanca |first=José R. |title=A Primer of Chess |location=New York |publisher=Harcourt, Brace and Company |year=1935}} Preface by [[Benjamin Anderson]]. This was the second book after ''Chess Fundamentals'' in Capablanca's projected trilogy; the last part would have dealt mainly with openings.{{sfn|Capablanca|1935|p=3}} Republished in 2002 by Harvest Books, {{ISBN|0-15-602807-7}}.
+* {{cite book |last=Capablanca |first=José Raoul |title=Last Lectures |location=New York |publisher=Simon and Schuster |year=1966}} Foreword by Olga Capablanca. These lectures were delivered in Spanish on the radio to Latin American listeners shortly before Capablanca's death in 1942.
+
+== Tournament results ==
+The following table gives Capablanca's placings and scores in tournaments.<ref name="Golombek1959Capas100BestResults">{{cite book
+| title=Capablanca's Hundred Best Games of Chess | author=Golombek, H. | publisher=G. Bell & Sons | year=1959
+| chapter=List of Tournaments and Matches | pages=19–20 }}. Note: Edward Winter gives a list of errors in Golombek's book : [http://www.chesshistory.com/winter/extra/golombek_capa.pdf Chesshistory document by Edward Winter]</ref><ref name="Golombek1959Capas100BestTowardsWorldChamp">{{cite book
+| title=Capablanca's Hundred Best Games of Chess | author=Golombek, H. | publisher=G. Bell & Sons | year=1959
+| chapter=On the Way to the World Championship | pages=59–86 }}</ref><ref name="Golombek1959Capas100BestWorldChamp">{{cite book
+| title=Capablanca's Hundred Best Games of Chess | author=Golombek, H. | publisher=G. Bell & Sons | year=1959
+| chapter=World Champion | pages=60–114 }}</ref><ref name="Golombek1959Capas100BestVictoryDisaster">{{cite book
+| title=Capablanca's Hundred Best Games of Chess | author=Golombek, H. | publisher=G. Bell & Sons | year=1959
+| chapter=Victory and Disaster | pages=115–147 }}</ref><ref name="Golombek1959Capas100BestRehab">{{cite book
+| title=Capablanca's Hundred Best Games of Chess | author=Golombek, H. | publisher=G. Bell & Sons | year=1959
+| chapter=Attempts at Rehabilitation | pages=148–170 }}</ref><ref name="Golombek1959Capas100Best1929">{{cite book
+| title=Capablanca's Hundred Best Games of Chess | author=Golombek, H. | publisher=G. Bell & Sons | year=1959
+| chapter=1929 – A Rich Year | pages=171–202 }}</ref><ref name="Golombek1959Capas100BestPreRetirement">{{cite book
+| title=Capablanca's Hundred Best Games of Chess | author=Golombek, H. | publisher=G. Bell & Sons | year=1959
+| chapter=Prelude to Retirement | pages=171–202 }}</ref><ref name="Golombek1959Capas100BestReturn">{{cite book
+| title=Capablanca's Hundred Best Games of Chess | author=Golombek, H. | publisher=G. Bell & Sons | year=1959
+| chapter=Triumphant Return | pages=203–249 }}</ref><ref name="Golombek1959Capas100BestFinal">{{cite book
+| title=Capablanca's Hundred Best Games of Chess | author=Golombek, H. | publisher=G. Bell & Sons | year=1959
+| chapter=The Final Phase | pages=250–267 }}</ref><ref name="Golombek1959Capas100BestRapidDev">{{cite book
+| title=Capablanca's Hundred Best Games of Chess | author=Golombek, H. | publisher=G. Bell & Sons | year=1959
+| chapter=Rapid Development | pages=35–58 }}</ref><!-- **** Use the following for notes when appropriate<ref name="storiascacchiTornei1880Al1899">{{cite web
+ | url=http://xoomer.alice.it/cserica/scacchi/storiascacchi/tornei/pagine/itornei1880-99.htm
+ | title=I tornei di scacchi dal 1880 al 1899
+ | access-date=29 May 2008
+}}</ref><ref name="storiascacchiTornei1900Al1909">{{cite web
+ | url=http://xoomer.alice.it/cserica/scacchi/storiascacchi/tornei/pagine/itornei1900-09.htm
+ | title=I tornei di scacchi dal 1900 al 1909
+ | access-date=29 May 2008
+}}</ref><ref name="storiascacchiTornei1910Al1919">{{cite web
+ | url=http://xoomer.alice.it/cserica/scacchi/storiascacchi/tornei/pagine/itornei1910-19.htm
+ | title=I tornei di scacchi dal 1910 al 1919
+ | access-date=29 May 2008
+}}</ref><ref name="storiascacchiTornei1920Al1929">{{cite web
+ | url=http://xoomer.alice.it/cserica/scacchi/storiascacchi/tornei/pagine/itornei1920-29.htm
+ | title=I tornei di scacchi dal 1920 al 1929
+ | access-date=29 May 2008
+}}</ref><ref name="storiascacchiTornei1930Al1939">{{cite web
+ | url=http://xoomer.alice.it/cserica/scacchi/storiascacchi/tornei/pagine/itornei1930-39.htm
+ | title=I tornei di scacchi dal 1930 al 1939
+ | access-date=29 May 2008
+}}</ref><ref name="BillWallEmLasker">{{cite web
+ | url=http://www.geocities.com/SiliconValley/Lab/7378/lasker.htm
+ | title=Dr. Emanuel Lasker (1868–1941)
+ | author=Bill Wall
+ | access-date=3 August 2007
+}}</ref><ref name="wndgameNLLondon1883And1899">{{cite web
+ | url=http://www.endgame.nl/london1883.htm
+ | title=London 1883 and 1899
+ | access-date=29 May 2008
+}}</ref> ***** --> The first "Score" column gives the number of points out of the total possible. In the second "Score" column, "+" indicates the number of won games, "−" the number of losses, and "=" the number of draws.
+
+{| ! class="wikitable" style="text-align:left; margin:1em auto 1em auto"
+! Date !! width="15%"| Location !! Place !! class="unsortable" colspan="2" |Score !! class="unsortable"|Notes
+|-
+| 1910 || {{flagicon|United States}} [[New York State]] || 1st || 6½/7 || +6−0=1 || Capablanca won six games and drew one in the 1910 New York State Championship. Both Capablanca and Charles Jaffe won their four games in the knock-out preliminaries and met in a match to decide the winner, who would be the first to win two games. The first game was drawn and Capablanca won the second and third games.
+|-
+|rowspan="2"| 1911 || align=left|{{flagicon|United States}} [[New York City|New York]] || 2nd || 9½/12 || +8−1=3 || align=left | Marshall was 1st ahead of Capablanca.
+|-
+|| {{flagicon|Spain|1785}} [[San Sebastián]] (Spain) || 1st || 9½/14 || +6−1=7 || align=left | Ahead of [[Akiba Rubinstein]] and [[Milan Vidmar]] (9), [[Frank James Marshall]] (8½)<ref name="Golombek1959Capas100BestRapidDev" /> and 11 other world-class players.<ref name="HooperWhyldOCC_SanSeb1911"/> His only loss was to Rubinstein, and his win against [[Ossip Bernstein]] was awarded the brilliancy prize.<ref name="Golombek1959Capas100BestRapidDev" />{{sfn|Capablanca|1920|p=53}}
+|-
+|rowspan="3"| 1913 || align=left| {{flagicon|United States}} New York || 1st || 11/13 || +10−1=2 || align=left | Ahead of Marshall (10½), [[Charles Jaffe]] (9½) and [[Dawid Janowski]] (9)<ref name="Golombek1959Capas100BestRapidDev" />
+|-
+| {{flagicon|Cuba}} [[Havana]] || 2nd || 10/14 || +8−2=4 || align=left | Behind Marshall (10½); ahead of Janowski (9) and five others.<ref name="Golombek1959Capas100BestRapidDev" /> Capablanca annotated this tournament.{{sfn|Capablanca|1913}} His win against Corzo in the first round was awarded the brilliancy prize.{{sfn|Capablanca|1913|pp=10, 15}}
+|-
+| {{flagicon|United States}} New York || 1st || 13/13 || +13−0=0 || align=left | Ahead of [[Oldřich Duras]]
+|-
+|1914 || align=left| {{flagicon|Russian Empire}} [[St. Petersburg]] || 2nd || 13/18 || +10−2=6 || align=left | Behind [[Emanuel Lasker]] (13½); ahead of [[Alexander Alekhine]] (10), [[Siegbert Tarrasch]] (8½) and Marshall (8). This tournament had an unusual structure: there was a preliminary tournament in which eleven players played each other player once; the top five players then played a separate final tournament in which each player who made the "cut" played the other finalists twice; but their scores from the preliminary tournament were carried forward. Even the preliminary tournament would now be considered a "super-tournament". Capablanca "won" the preliminary tournament by 1½ points without losing a game, but Lasker achieved a plus score against all his opponents in the final tournament and finished with a combined score ½ point ahead of Capablanca's.<ref name="Golombek1959Capas100BestRapidDev" />
+|-
+| 1915 || align=left| {{flagicon|United States}} New York || 1st || 13/14 || +12−0=2 || align=left | Ahead of Marshall (12) and six others.<ref name="Golombek1959Capas100BestTowardsWorldChamp" />
+|-
+| 1916 || align=left| {{flagicon|United States}} New York || 1st || 14/17 || +12−1=4 || align=left | Ahead of Janowski (11) and 11 others. The structure was similar to that of St. Petersburg 1914.<ref name="Golombek1959Capas100BestTowardsWorldChamp" />
+|-
+| 1918 || align=left| {{flagicon|United States}} New York || 1st || 10½/12 || +9−0=3 || align=left | Ahead of [[Boris Kostić]] (9), Marshall (7), and four others
+|-
+| 1919 || align=left| {{flagicon|United Kingdom}} [[Hastings International Chess Congress|Hastings]] || 1st || 10½/11 || +10−0=1 || align=left | Ahead of Kostić (9½), [[George Alan Thomas|Sir George Thomas]] (7), [[Frederick Yates (chess player)|Frederick Yates]] (7) and eight others<ref name="Golombek1959Capas100BestTowardsWorldChamp" />
+|-
+| 1922 || align=left| {{flagicon|United Kingdom}} London || 1st || 13/15 || +11−0=4 || align=left | Ahead of Alekhine (11½), Vidmar (11), Rubinstein (10½), [[Efim Bogoljubow]] (9), and 11 other players, mostly very strong<ref name="Golombek1959Capas100BestWorldChamp" />
+|-
+| 1924 || align=left| {{flagicon|United States}} New York || 2nd || 14½/20 || +10−1=9 || align=left | Behind Lasker (16); ahead of Alekhine (12), Marshall (11), [[Richard Réti]] (10½) and six others, mostly very strong<ref name="Golombek1959Capas100BestWorldChamp" />
+|-
+| 1925 || align=left| {{flagicon|Soviet Union}} Moscow || 3rd || 13½/20 || +9−2=9 || align=left | Behind Bogoljubow (15½) and Lasker (14); ahead of Marshall (12½) and a mixture of strong international players and rising [[Soviet Union|Soviet]] players<ref name="Golombek1959Capas100BestVictoryDisaster" />
+|-
+| 1926 || align=left| {{flagicon|United States}} [[Lake Hopatcong]] || 1st || 6/8 || +4−0=4 || align=left | Ahead of [[Abraham Kupchik]] (5), [[Géza Maróczy]] (4½), Marshall (3) and [[Edward Lasker]] (1½)<ref name="Golombek1959Capas100BestVictoryDisaster" />
+|-
+| 1927 || align=left| {{flagicon|United States}} New York || 1st || 14/20 || +8−0=12 || align=left | Ahead of Alekhine (11½), [[Aron Nimzowitsch]] (10½), Vidmar (10), [[Rudolf Spielmann]] (8) and Marshall (6).<ref name="Golombek1959Capas100BestVictoryDisaster" />
+|-
+|rowspan="3"| 1928 || align=left| {{flagicon|Weimar Republic}} [[Bad Kissingen 1928 chess tournament]] || 2nd || 7/11 || +4−1=6 || align=left | Behind Bogoljubow (8); ahead of [[Max Euwe]] (6½), Rubinstein (6½), Nimzowitsch (6) and seven other strong masters<ref name="Golombek1959Capas100BestRehab" />
+|-
+| {{flagicon|Hungary}} [[Budapest]] || 1st || 7/9 || +5−0=4 || align=left | Ahead of Marshall (6), [[Hans Kmoch]] (5), Spielmann (5) and six others<ref name="Golombek1959Capas100BestRehab" />
+|-
+| {{flagicon|Weimar Republic}} Berlin || 1st || 8½/12 || +5−0=7 || align=left | Ahead of Nimzowitsch (7), Spielmann (6½) and four other very strong players<ref name="Golombek1959Capas100BestRehab" />
+|-
+|rowspan="4"|  1929 || align=left| {{flagicon|United Kingdom}} [[Ramsgate]] || 1st || 5½/7 || +4−0=3 || align=left | Ahead of [[Vera Menchik]] (5), Rubinstein (5), and four others<ref name="Golombek1959Capas100Best1929" />
+|-
+| {{flagicon|Czechoslovakia}} [[Karlovy Vary|Carlsbad]] || 2nd= || 14½/21 || +10−2=9 || align=left | Behind Nimzowitsch (15); tied with Spielmann; ahead of Rubinstein (13½) and 18 others, mostly very strong<ref name="Golombek1959Capas100Best1929" />
+|-
+| {{flagicon|Hungary}} Budapest || 1st || 10½/13 || +8−0=5 || align=left | Ahead of Rubinstein (9½), [[Savielly Tartakower]] (8) and 11 others<ref name="Golombek1959Capas100Best1929" />
+|-
+| {{flagicon|Spain|1785}} [[Barcelona]] || 1st || 13½/14 || +13−0=1 || align=left | Ahead of Tartakower (11½) and 13 others<ref name="Golombek1959Capas100Best1929" />
+|-
+| 1929–30 || align=left| {{flagicon|United Kingdom}} Hastings || 1st || 6½/9 || +4-0=5 || align=left | <ref>Irving Chernev, ''Capablanca Best Chess Endings'', p. 284.</ref>
+|-
+| 1930–31 || align=left| {{flagicon|United Kingdom}} Hastings || 2nd || 6½/9 || +5−1=3 || align=left | Behind Euwe (7); ahead of eight others<ref name="Golombek1959Capas100BestPreRetirement" />
+|-
+| 1931 || align=left| {{flagicon|United States}} New York || 1st || 10/11 || +9−0=2 || align=left | Ahead of [[Isaac Kashdan]] (8½) and 10 others<ref name="Golombek1959Capas100BestPreRetirement" />
+|-
+| 1934–35 || align=left| {{flagicon|United Kingdom}} Hastings || 4th || 5½/9 || +4−2=3 || align=left | Behind Thomas (6½), Euwe (6½) and [[Salo Flohr]] (6½); ahead of [[Mikhail Botvinnik]] (5), [[Andor Lilienthal]] (5) and four others<ref name="Golombek1959Capas100BestReturn" />
+|-
+|rowspan="2"| 1935 || align=left| {{flagicon|Soviet Union}} Moscow || 4th || 12/19 || +7−2=10 || align=left | Behind Botvinnik (13), Flohr (13) and Lasker (12½); ahead of Spielmann (11) and 15 others, mainly Soviet players<ref name="Golombek1959Capas100BestReturn" />
+|-
+| {{flagicon|United Kingdom}} [[Margate]] || 2nd || 7/9 || +6−1=2 || align=left | Behind [[Samuel Reshevsky]] (7½); ahead of eight others.<ref name="Golombek1959Capas100BestReturn" />
+|-
+|rowspan="3"| 1936 || align=left| {{flagicon|United Kingdom}} Margate || 2nd || 7/9 || +5−0=4 || align=left | Behind Flohr (7½); ahead of [[Gideon Ståhlberg]] and eight others.<ref name="Golombek1959Capas100BestReturn" />
+|-
+| {{flagicon|Soviet Union}} Moscow || 1st || 13/18 || +8−0=10 || align=left | Ahead of Botvinnik (12), Flohr (9½), Lilienthal (9), Viacheslav Ragozin (8½), Lasker (8) and four others<ref name="Golombek1959Capas100BestReturn" />
+|-
+| {{flagicon|United Kingdom}} [[Nottingham]] || 1st= || 10/14 || +7−1=6 || align=left | Tied with Botvinnik; ahead of Euwe (9½), [[Reuben Fine]] (9½), Reshevsky (9½), Alekhine (9), Flohr (8½), Lasker (8½) and seven other strong opponents<ref name="Golombek1959Capas100BestReturn" />
+|-
+| 1937 || align=left| {{flagicon|Austria}} [[Semmering Pass|Semmering]] || 3rd= || 7½/14 || +2−1=11 || align=left | Behind [[Paul Keres]] (9), Fine (8); tied with Reshevsky; ahead of Flohr (7), [[Erich Eliskases]] (6), Ragozin (6) and [[Vladimirs Petrovs]] (5)<ref name="Golombek1959Capas100BestFinal" />
+|-
+|rowspan="2"| 1938 || align=left| {{flagicon|France}} Paris || 1st= || 8/10 || +6−0=4 || align=left | Ahead of [[Nicolas Rossolimo]] (7½) and four others<ref name="Golombek1959Capas100BestFinal" />
+|-
+|{{flagicon|Netherlands}} [[AVRO tournament]], at ten cities in the Netherlands || 7th || 6/14 || +2-4=8
+| align=left | Behind Keres (8½), Fine (8½), Botvinnik (7½), Alekhine (7), Euwe (7) and Reshevsky (7); ahead of Flohr (4½)<ref name="Golombek1959Capas100BestFinal" />
+|-
+| 1939 || align=left| {{flagicon|United Kingdom}} Margate || 2nd= || 6½/9 || +4−0=5 || align=left | Behind Keres (7½); tied with Flohr; ahead of seven others<ref name="Golombek1959Capas100BestFinal" />
+|}
+
+At the 1939 [[Chess Olympiad]] in Buenos Aires, Capablanca took the medal for best performance on a country's first board.<ref name="Golombek1959Capas100BestFinal" />
+
+== Match results ==
+Here are Capablanca's results in matches.<ref name="Golombek1959Capas100BestResults" /><!-- **** use the following as needed in "comments" col ***** <ref name="storiascacchiMatches1880Al1999">{{cite web
+ | url=http://xoomer.alice.it/cserica/scacchi/storiascacchi/matches/1880-99.htm
+ | title=I matches 1880/99
+ | access-date=29 May 2008
+}}</ref><ref name="storiascacchiMatches1900Al1914">{{cite web
+ | url=http://xoomer.alice.it/cserica/scacchi/storiascacchi/matches/1900-14.htm
+ | title=I matches 1900/14
+ | access-date=29 May 2008
+}}</ref><ref name="storiascacchiMatches1915Al1929">{{cite web
+ | url=http://xoomer.alice.it/cserica/scacchi/storiascacchi/matches/1915-29.htm
+ | title=I matches 1915/29
+ | access-date=29 May 2008
+}}</ref><ref name="chessmetricsCareerDetailsEmanuelLasker">Select the "Career details" option at {{cite web
+ | url=http://chessmetrics.com/cm/CM2/PlayerProfile.asp?Params=188510SSSSS3S073076189006131000000000017510100
+ | title=Chessmetrics Player Profile: Emanuel Lasker (career details)
+ | access-date=30 May 2008
+}}</ref> *** --> The first "Score" column gives the number of points on the total possible. In the second "Score" column, "+" indicates the number of won games, "−" the number of losses, and "=" the number of draws.
+
+{| class="wikitable" style="text-align:center; margin:1em auto 1em auto"
+! Date !! Opponent !! Result !! class="unsortable" | Location !! class="unsortable" colspan="2"|Score !! class="unsortable"|Notes
+<!-- ***************** Source for von Feyerfeil play-off -->
+|-
+| 1901 || [[Juan Corzo]] || Won || Havana || 7–6 || +4−3=6 || Corzo was the reigning champion of Cuba.
+|-
+| 1909 || [[Frank James Marshall]] || Won || New York || 15–8 || +8−1=14 || &nbsp;
+|-
+| 1912 || [[Charles Jaffe]] || Won || New York || 2½–½ || +2−0=1 || &nbsp;
+|-
+| 1912 || [[Oscar Chajes]] || Won || New York || 1–0 || +1−0=0 || &nbsp;
+|-
+| 1913 || [[Richard Teichmann]] || Won || Berlin || 2–0 || +2−0=0 || &nbsp;
+|-
+| 1913 || [[Jacques Mieses]] || Won || Berlin || 2–0 || +2−0=0 || &nbsp;
+|-
+| 1913 || [[Eugene Znosko-Borovsky]] || Drawn || St. Petersburg || 1–1 || +1−1=0
+| rowspan="3" | The three matches against Russian masters were played for stakes.<br /> Besides the stake-money there was a gold cup to be awarded for the series,<br /> either to Capablanca if he won all his games,<br /> or to the player who made the best score against him.<br /> The cup went to Znosko-Borovsky.
+|-
+| 1913 || [[Alexander Alekhine]] || Won || St. Petersburg || 2–0 || +2−0=0
+|-
+| 1913 || [[Fedor Duz-Khotimirsky]] || Won || St. Petersburg || 2–0 || +2−0=0
+|-
+| 1914 || [[Ossip Bernstein]] || Won || Moscow ||1½–½ || +1−0=1 || &nbsp;
+|-
+| 1914 || [[Savielly Tartakower]] || Won || Vienna || 1½–½ || +1−0=1 || &nbsp;
+|-
+| 1914 || [[Arnold Aurbach]] || Won || Paris || 2–0 || +2−0=0 || &nbsp;
+|-
+| 1919 || [[Boris Kostić]] || Won || Havana || 5–0 || +5−0=0 || &nbsp;
+|-
+| 1921 || [[Emanuel Lasker]] || Won || Havana || 9–5 || +4−0=10 || Won [[World Chess Championship]].
+|-
+| 1927 || [[Alexander Alekhine]] || Lost || [[Buenos Aires]] || 15½–18½ || +3−6=25 || Lost World Chess Championship.
+|-
+| 1931 || [[Max Euwe]] || Won || Netherlands || 6–4 || +2−0=8 || Euwe became World Champion 1935–1937.<ref name="Fine1952WorldsGreatChessGamesEuwe">{{cite book
+ | author=Fine, R.
+ | author-link=Reuben Fine
+ | title=The World's Great Chess Games | chapter=Max Euwe | year=1952 | publisher=André Deutsch (now as paperback from Dover)
+}}</ref>
+|}
+
+==Notable games==
+* Capablanca vs. L Molina, Buenos Aires 1911, Queen's Gambit Declined: Modern. Knight Defense (D52), {{chessAN|1–0}}<ref>{{cite web |url=http://www.chessgames.com/perl/chessgame?gid=1361800 |title=Jose Raul Capablanca vs. L Molina, Buenos Aires 1911 |website=[[Chessgames.com]] }}</ref> This game features a [[Greek gift sacrifice]].
+* [http://www.chessgames.com/perl/chessgame?gid=1095025 Jose Raul Capablanca vs Frank James Marshall, ch Manhattan CC, New York 1918, Spanish Game: Marshall Attack. Original Marshall Attack (C89), 1–0] One of the most famous games of Capablanca. That Marshall unveiled this attack after having kept it secret for years is a myth.<ref>{{cite web|url=http://www.chesshistory.com/winter/extra/marshallgambit.html|title=The Marshall Gambit|last=Winter|first=E.G.|access-date=6 August 2011}}</ref> Capablanca defends against an extremely aggressive attack.
+* [http://www.chessgames.com/perl/chessgame?gid=1265585 Jose Raul Capablanca vs Professor Marc Fonaroff, New York 1918, Spanish Game: Berlin Defense. Hedgehog Variation (C62), 1–0] Capablanca wins quickly with some precise play.
+* [http://www.chessgames.com/perl/chessgame?gid=1241504 Emanuel Lasker vs Jose Raul Capablanca, Lasker–Capablanca World Championship Match, Havana 1921. Queen's Gambit Declined: Orthodox Defense. Rubinstein Variation (D61), 0–1]
+* [http://www.chessgames.com/perl/chessgame?gid=1102104 Jose Raul Capablanca vs Savielly Tartakower, New York 1924, Dutch Defense, Horwitz Variation: General (A80), 1–0] This game concludes with one of the most revered endgames in chess history.
+* [http://www.chessgames.com/perl/chessgame?gid=1007840 Jose Raul Capablanca vs Rudolf Spielmann, New York 1927, Queen's Gambit Declined: Barmen Variation (D37), 1–0] A tactical game that earned the {{chessgloss|brilliancy prize}} for Capablanca.
+* [http://www.chessgames.com/perl/chessgame?gid=1090864 Jose Raul Capablanca vs Andor Lilienthal, Moscow 1936, Reti Opening: Anglo-Slav. Bogoljubow Variation (A12), 1–0] Pawn play utilizing {{chessgloss|space}} against {{chessgloss|material}} advantage.
+* [http://www.chessgames.com/perl/chessgame?gid=1228690 Ilia Abramovich Kan vs Jose Raul Capablanca, Moscow 1936, Vienna Game: Anderssen Defense (C25), 0–1] This game contains one of Capablanca's most famous endgames.
+
+==See also==
+{{Portal|Cuba}}
+* [[Botvinnik versus Capablanca, AVRO 1938]]
+* ''[[Chess Fever]]'' – a 1925 film starring Capablanca
+* [[List of covers of Time magazine (1920s)]] – 7 December 1925
+* [[Capablanca Memorial]]
+
+==References==
+{{Reflist|colwidth=30em}}
+
+== Further reading ==
+* [[Harold Schonberg]] (1973). ''Grandmasters of Chess''. New York: W W Norton & Co Inc.
+* [[Edward Winter (chess historian)|Edward Winter]] (1981). ''World Chess Champions''. London, UK: Pergamon Press.
+* [[Irving Chernev]] (1982). ''Capablanca's Best Chess Endings''. New York: Dover Publications.
+* [[Harry Golombek]] (1947). ''Capablanca's Hundred Best Games of Chess''. London, UK: Bell.
+* [[Fred Reinfeld]] (1990). ''The Immortal Games of Capablanca''. New York: Dover Publications.
+* Dale Brandreth & [[David Hooper (chess player)|David Hooper]] (1993). ''The Unknown Capablanca''. New York: Dover Publications.
+* {{Cite book |author-link=Irving Chernev |first=Irving |last=Chernev |year=1995 |title=Twelve Great Chess Players and Their Best Games |location=New York |publisher=Dover |isbn=0-486-28674-6 |pages=181–212 }}
+* Edward Winter (1989). ''Capablanca: A Compendium of Games, Notes, Articles, Correspondence, Illustrations and Other Rare Archival Materials on the Cuban Chess Genius José Raúl Capablanca, 1888–1942''. Jefferson, North Carolina: McFarland & Company, {{ISBN|978-0899504551}}.
+* [[Garry Kasparov]] (2003). ''[[My Great Predecessors]]: part 1''. Everyman Chess, {{ISBN|1-85744-330-6}}.
+* Isaak Linder and Vladimir Linder (2009). ''José Raúl Capablanca: Third World Chess Champion''. Russell Enterprises, {{ISBN|978-1-888690-56-9}}.
+* Miguel Angel Sánchez (2015). ''José Raúl Capablanca: A Chess Biography'', Jefferson, North Carolina: McFarland & Company, {{ISBN|978-0786470044}}.
+
+==External links==
+{{Commons category}}
+{{Wikiquote}}
+{{Wikisource}}
+* {{chessgames player|id=47544}}
+* [http://www.chesscorner.com/worldchamps/capablanca/capablanca.htm Biography on Chesscorner.com]
+* [https://web.archive.org/web/20050320091409/http://batgirl.atspace.com/LaskerMagazine.html Lasker's Chess Magazine (Feb 1905) recognizes Capablanca at age 16]
+* [https://web.archive.org/web/20060207092954/http://www.chessclub.demon.co.uk/culture/worldchampions/capablanca/capablanca.htm Capablanca biography]
+* [http://www.two-paths.com/bg/capablanca.htm Capablanca's Chess] – a program implementation.
+* [http://www.chesshistory.com/winter/extra/capablancaolga.html The Genius and the Princess] by Edward Winter (1999), with considerable input by Capablanca's widow Olga on his life.
+* Edward Winter, [http://www.chesshistory.com/winter/extra/capablancaalekhine.html List of Books About Capablanca and Alekhine]
+* {{Gutenberg author |id=36760| name=José Raúl Capablanca}}
+* {{Internet Archive author |sname=José Raúl Capablanca}}
+* ''[http://www.gutenberg.org/author/capablanca Chess Fundamentals]'' available at Gutenberg.org in multiple formats 
+* ''[http://www.openchessbooks.org/capablanca-cf/chapter1/some_simple_mates.html Chess Fundamentals] {{Webarchive|url=https://web.archive.org/web/20211230070714/http://www.openchessbooks.org/capablanca-cf/chapter1/some_simple_mates.html |date=30 December 2021 }}'' work in progress transcription with animated diagrams
+
+{{S-start}}
+{{S-ach}}
+{{Succession box
+| before= [[Emanuel Lasker]]
+| title= [[World chess champion|World Chess Champion]]
+| years= 1921–27
+| after= [[Alexander Alekhine]]
+}}
+{{s-end}}
+
+{{World Chess Championships}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Capablanca, Jose}}
+[[Category:1888 births]]
+[[Category:1942 deaths]]
+[[Category:20th-century Cuban chess players]]
+[[Category:Chess players from Havana]]
+[[Category:World chess champions]]
+[[Category:Chess theoreticians]]
+[[Category:Chess Olympiad competitors]]
+[[Category:Columbia School of Engineering and Applied Science alumni]]
+[[Category:Chess writers]]
+[[Category:Chess variant inventors]]
+[[Category:Cuban diplomats]]
+[[Category:Hispanic and Latino American people]]

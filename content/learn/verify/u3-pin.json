@@ -1,0 +1,778 @@
+{
+ "lesson": "u3-pin",
+ "title": "Pins",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "IKw7r",
+   "t": "pick",
+   "fen": "r7/3q2k1/pp2R1p1/2pP2Qp/2Pbp3/8/PP3PP1/6K1 b - - 1 24",
+   "verdict": "ok",
+   "notes": [
+    "lichess IKw7r, rated 1246, advantage endgame pin short"
+   ],
+   "claim": [
+    "e6e7",
+    "e7f7"
+   ],
+   "accepted": [
+    [
+     "e6e7"
+    ],
+    [
+     "e7f7"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r7/5qk1/pp2R1p1/2pP2Qp/2Pbp3/8/PP3PP1/6K1 w - - 2 25",
+     "lines": [
+      {
+       "move": "Re7",
+       "score": {
+        "cp": 220
+       },
+       "ep": 0.692,
+       "depth": 23
+      },
+      {
+       "move": "Qe7",
+       "score": {
+        "cp": -491
+       },
+       "ep": 0.141,
+       "depth": 23
+      },
+      {
+       "move": "Kh1",
+       "score": {
+        "cp": -586
+       },
+       "ep": 0.104,
+       "depth": 23
+      },
+      {
+       "move": "Kh2",
+       "score": {
+        "cp": -589
+       },
+       "ep": 0.103,
+       "depth": 22
+      },
+      {
+       "move": "Qd2",
+       "score": {
+        "cp": -618
+       },
+       "ep": 0.093,
+       "depth": 22
+      }
+     ]
+    },
+    {
+     "fen": "8/r3Rqk1/pp4p1/2pP2Qp/2Pbp3/8/PP3PP1/6K1 w - - 4 26",
+     "lines": [
+      {
+       "move": "Rxf7+",
+       "score": {
+        "cp": 237
+       },
+       "ep": 0.705,
+       "depth": 21
+      },
+      {
+       "move": "Rxa7",
+       "score": {
+        "cp": -553
+       },
+       "ep": 0.115,
+       "depth": 21
+      },
+      {
+       "move": "d6",
+       "score": {
+        "cp": -704
+       },
+       "ep": 0.07,
+       "depth": 21
+      },
+      {
+       "move": "Qe5+",
+       "score": {
+        "cp": -779
+       },
+       "ep": 0.054,
+       "depth": 20
+      },
+      {
+       "move": "a4",
+       "score": {
+        "cp": -798
+       },
+       "ep": 0.05,
+       "depth": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9YU2e",
+   "t": "pick",
+   "fen": "rnb1kb1r/pp1p1ppp/4p3/q2n4/3P4/4P1B1/PP3PPP/RN1QKBNR w KQkq - 3 7",
+   "verdict": "ok",
+   "notes": [
+    "lichess 9YU2e, rated 1247, advantage opening pin short"
+   ],
+   "claim": [
+    "f8b4",
+    "d5c3"
+   ],
+   "accepted": [
+    [
+     "f8b4"
+    ],
+    [
+     "d5c3"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "rnb1kb1r/pp1p1ppp/4p3/q2n4/3P4/4P1B1/PP1Q1PPP/RN2KBNR b KQkq - 4 7",
+     "lines": [
+      {
+       "move": "Bb4",
+       "score": {
+        "cp": 441
+       },
+       "ep": 0.835,
+       "depth": 25
+      },
+      {
+       "move": "Nc6",
+       "score": {
+        "cp": 4
+       },
+       "ep": 0.504,
+       "depth": 25
+      },
+      {
+       "move": "Qxd2+",
+       "score": {
+        "cp": -21
+       },
+       "ep": 0.481,
+       "depth": 25
+      },
+      {
+       "move": "Qb6",
+       "score": {
+        "cp": -59
+       },
+       "ep": 0.446,
+       "depth": 25
+      },
+      {
+       "move": "Qb4",
+       "score": {
+        "cp": -66
+       },
+       "ep": 0.44,
+       "depth": 25
+      }
+     ]
+    },
+    {
+     "fen": "rnb1k2r/pp1p1ppp/4p3/q2n4/1b1P4/2N1P1B1/PP1Q1PPP/R3KBNR b KQkq - 6 8",
+     "lines": [
+      {
+       "move": "Nxc3",
+       "score": {
+        "cp": 482
+       },
+       "ep": 0.855,
+       "depth": 24
+      },
+      {
+       "move": "h5",
+       "score": {
+        "cp": 32
+       },
+       "ep": 0.529,
+       "depth": 23
+      },
+      {
+       "move": "b6",
+       "score": {
+        "cp": -4
+       },
+       "ep": 0.496,
+       "depth": 23
+      },
+      {
+       "move": "O-O",
+       "score": {
+        "cp": -6
+       },
+       "ep": 0.494,
+       "depth": 23
+      },
+      {
+       "move": "Nc6",
+       "score": {
+        "cp": -9
+       },
+       "ep": 0.492,
+       "depth": 23
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tNUcD",
+   "t": "pick",
+   "fen": "r2r4/5pkp/p3b1n1/1p1Nq3/P1p1P3/4B3/2Q3PP/3R1RK1 b - - 3 30",
+   "verdict": "ok",
+   "notes": [
+    "lichess tNUcD, rated 1220, advantage middlegame pin short"
+   ],
+   "claim": [
+    "e3d4",
+    "d1d4"
+   ],
+   "accepted": [
+    [
+     "e3d4"
+    ],
+    [
+     "d1d4"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r2r4/5pkp/p5n1/1p1bq3/P1p1P3/4B3/2Q3PP/3R1RK1 w - - 0 31",
+     "lines": [
+      {
+       "move": "Bd4",
+       "score": {
+        "cp": 271
+       },
+       "ep": 0.731,
+       "depth": 21
+      },
+      {
+       "move": "Rxd5",
+       "score": {
+        "cp": -304
+       },
+       "ep": 0.246,
+       "depth": 21
+      },
+      {
+       "move": "Rd4",
+       "score": {
+        "cp": -349
+       },
+       "ep": 0.217,
+       "depth": 21
+      },
+      {
+       "move": "axb5",
+       "score": {
+        "cp": -394
+       },
+       "ep": 0.19,
+       "depth": 21
+      },
+      {
+       "move": "Rde1",
+       "score": {
+        "cp": -400
+       },
+       "ep": 0.187,
+       "depth": 21
+      }
+     ]
+    },
+    {
+     "fen": "r2r4/5pkp/p5n1/1p1b4/P1pqP3/8/2Q3PP/3R1RK1 w - - 0 32",
+     "lines": [
+      {
+       "move": "Rxd4",
+       "score": {
+        "cp": 315
+       },
+       "ep": 0.761,
+       "depth": 24
+      },
+      {
+       "move": "Kh1",
+       "score": {
+        "cp": -726
+       },
+       "ep": 0.065,
+       "depth": 24
+      },
+      {
+       "move": "Rf2",
+       "score": {
+        "cp": -739
+       },
+       "ep": 0.062,
+       "depth": 24
+      },
+      {
+       "move": "Qf2",
+       "score": {
+        "cp": -755
+       },
+       "ep": 0.058,
+       "depth": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5qzyc",
+   "t": "pick",
+   "fen": "1r4k1/2b2p1p/r1N1b1p1/2PpP3/5P2/4P3/1q1NQ1PP/R1R3K1 w - - 0 24",
+   "verdict": "ok",
+   "notes": [
+    "lichess 5qzyc, rated 1206, crushing middlegame pin short"
+   ],
+   "claim": [
+    "a6a1",
+    "b2a1"
+   ],
+   "accepted": [
+    [
+     "a6a1"
+    ],
+    [
+     "b2a1"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "1r4k1/2b2p1p/r1N1b1p1/2PpP3/5P2/4P3/1q1NQ1PP/RR4K1 b - - 1 24",
+     "lines": [
+      {
+       "move": "Rxa1",
+       "score": {
+        "cp": 478
+       },
+       "ep": 0.853,
+       "depth": 21
+      },
+      {
+       "move": "Rxc6",
+       "score": {
+        "cp": -241
+       },
+       "ep": 0.292,
+       "depth": 21
+      },
+      {
+       "move": "Qxa1",
+       "score": {
+        "cp": -327
+       },
+       "ep": 0.231,
+       "depth": 21
+      },
+      {
+       "move": "Qxb1+",
+       "score": {
+        "cp": -464
+       },
+       "ep": 0.153,
+       "depth": 21
+      },
+      {
+       "move": "Ra3",
+       "score": {
+        "cp": -477
+       },
+       "ep": 0.147,
+       "depth": 20
+      }
+     ]
+    },
+    {
+     "fen": "1r4k1/2b2p1p/2N1b1p1/2PpP3/5P2/4P3/1q1NQ1PP/R5K1 b - - 0 25",
+     "lines": [
+      {
+       "move": "Qxa1+",
+       "score": {
+        "cp": 512
+       },
+       "ep": 0.868,
+       "depth": 22
+      },
+      {
+       "move": "Qc3",
+       "score": {
+        "cp": -195
+       },
+       "ep": 0.328,
+       "depth": 22
+      },
+      {
+       "move": "Re8",
+       "score": {
+        "cp": -224
+       },
+       "ep": 0.305,
+       "depth": 22
+      },
+      {
+       "move": "Rf8",
+       "score": {
+        "cp": -230
+       },
+       "ep": 0.3,
+       "depth": 22
+      },
+      {
+       "move": "Bd7",
+       "score": {
+        "cp": -326
+       },
+       "ep": 0.231,
+       "depth": 22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zWe1W",
+   "t": "pick",
+   "fen": "2r3k1/6pp/p2n1n2/P3q3/1R6/4NP2/1P4PP/2BQ2K1 w - - 1 29",
+   "verdict": "ok",
+   "notes": [
+    "lichess zWe1W, rated 1235, advantage deflection middlegame pin short"
+   ],
+   "claim": [
+    "c8c1",
+    "e5d4"
+   ],
+   "accepted": [
+    [
+     "c8c1"
+    ],
+    [
+     "e5d4"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "2r3k1/6pp/p2n1n2/P3q3/3R4/4NP2/1P4PP/2BQ2K1 b - - 2 29",
+     "lines": [
+      {
+       "move": "Rxc1",
+       "score": {
+        "cp": 308
+       },
+       "ep": 0.757,
+       "depth": 22
+      },
+      {
+       "move": "Rc6",
+       "score": {
+        "cp": -224
+       },
+       "ep": 0.305,
+       "depth": 22
+      },
+      {
+       "move": "Nfe8",
+       "score": {
+        "cp": -324
+       },
+       "ep": 0.233,
+       "depth": 22
+      },
+      {
+       "move": "Nb7",
+       "score": {
+        "cp": -348
+       },
+       "ep": 0.217,
+       "depth": 22
+      },
+      {
+       "move": "Nf7",
+       "score": {
+        "cp": -336
+       },
+       "ep": 0.225,
+       "depth": 21
+      }
+     ]
+    },
+    {
+     "fen": "6k1/6pp/p2n1n2/P3q3/3R4/4NP2/1P4PP/2Q3K1 b - - 0 30",
+     "lines": [
+      {
+       "move": "Qxd4",
+       "score": {
+        "cp": 317
+       },
+       "ep": 0.763,
+       "depth": 22
+      },
+      {
+       "move": "h5",
+       "score": {
+        "cp": -547
+       },
+       "ep": 0.118,
+       "depth": 22
+      },
+      {
+       "move": "Nfe8",
+       "score": {
+        "cp": -558
+       },
+       "ep": 0.114,
+       "depth": 22
+      },
+      {
+       "move": "Qe6",
+       "score": {
+        "cp": -559
+       },
+       "ep": 0.113,
+       "depth": 21
+      },
+      {
+       "move": "Kh8",
+       "score": {
+        "cp": -560
+       },
+       "ep": 0.113,
+       "depth": 21
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "NFIb8",
+   "t": "pick",
+   "fen": "2r3k1/6p1/4p2p/1pB2P1R/2rP1q2/P2R4/7P/3Q2K1 w - - 0 39",
+   "verdict": "ok",
+   "notes": [
+    "lichess NFIb8, rated 1249, advantage middlegame pin short"
+   ],
+   "claim": [
+    "c4c1",
+    "f4c1"
+   ],
+   "accepted": [
+    [
+     "c4c1"
+    ],
+    [
+     "f4c1"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "2r3k1/6p1/4P2p/1pB4R/2rP1q2/P2R4/7P/3Q2K1 b - - 0 39",
+     "lines": [
+      {
+       "move": "Rc1",
+       "score": {
+        "cp": 259
+       },
+       "ep": 0.722,
+       "depth": 20
+      },
+      {
+       "move": "g6",
+       "score": {
+        "cp": -229
+       },
+       "ep": 0.301,
+       "depth": 20
+      },
+      {
+       "move": "b4",
+       "score": {
+        "cp": -344
+       },
+       "ep": 0.22,
+       "depth": 20
+      },
+      {
+       "move": "g5",
+       "score": {
+        "cp": -418
+       },
+       "ep": 0.177,
+       "depth": 20
+      },
+      {
+       "move": "Re8",
+       "score": {
+        "cp": -392
+       },
+       "ep": 0.191,
+       "depth": 19
+      }
+     ]
+    },
+    {
+     "fen": "2r3k1/6p1/4P2p/1pB4R/3P1q2/P2R4/7P/2Q3K1 b - - 0 40",
+     "lines": [
+      {
+       "move": "Qxc1+",
+       "score": {
+        "cp": 281
+       },
+       "ep": 0.738,
+       "depth": 21
+      },
+      {
+       "move": "Qg4+",
+       "score": {
+        "cp": -641
+       },
+       "ep": 0.086,
+       "depth": 20
+      },
+      {
+       "move": "Qf6",
+       "score": {
+        "cp": -748
+       },
+       "ep": 0.06,
+       "depth": 20
+      },
+      {
+       "move": "Qe4",
+       "score": {
+        "cp": -789
+       },
+       "ep": 0.052,
+       "depth": 20
+      },
+      {
+       "move": "Qf8",
+       "score": {
+        "cp": -807
+       },
+       "ep": 0.049,
+       "depth": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "40UhK",
+   "t": "pick",
+   "fen": "5r2/pp1kb3/2p1pnQ1/8/3P1q2/5B2/PPP1K1P1/7R b - - 0 27",
+   "verdict": "ok",
+   "notes": [
+    "lichess 40UhK, rated 1211, advantage middlegame pin short"
+   ],
+   "claim": [
+    "h1d1",
+    "e2d1"
+   ],
+   "accepted": [
+    [
+     "h1d1"
+    ],
+    [
+     "e2d1"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "5r2/pp1kb3/2p1pnQ1/8/3q4/5B2/PPP1K1P1/7R w - - 0 28",
+     "lines": [
+      {
+       "move": "Rd1",
+       "score": {
+        "cp": 263
+       },
+       "ep": 0.725,
+       "depth": 23
+      },
+      {
+       "move": "c3",
+       "score": {
+        "cp": -480
+       },
+       "ep": 0.146,
+       "depth": 23
+      },
+      {
+       "move": "Qd3",
+       "score": {
+        "cp": -487
+       },
+       "ep": 0.143,
+       "depth": 23
+      },
+      {
+       "move": "Qh6",
+       "score": {
+        "cp": -538
+       },
+       "ep": 0.121,
+       "depth": 22
+      },
+      {
+       "move": "Qg5",
+       "score": {
+        "cp": -541
+       },
+       "ep": 0.12,
+       "depth": 22
+      }
+     ]
+    },
+    {
+     "fen": "5r2/pp1kb3/2p1pnQ1/8/8/5B2/PPP1K1P1/3q4 w - - 0 29",
+     "lines": [
+      {
+       "move": "Kxd1",
+       "score": {
+        "cp": 284
+       },
+       "ep": 0.74,
+       "depth": 30
+      },
+      {
+       "move": "Kf2",
+       "score": {
+        "mate": -8
+       },
+       "ep": 0,
+       "depth": 30
+      },
+      {
+       "move": "Ke3",
+       "score": {
+        "mate": -4
+       },
+       "ep": 0,
+       "depth": 30
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

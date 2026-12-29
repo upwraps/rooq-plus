@@ -1,0 +1,824 @@
+{
+ "lesson": "u2-defend",
+ "title": "Saving a piece",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u2-1qwcl8",
+   "t": "rule",
+   "fen": "6k1/ppp2ppp/8/4n3/8/3B1N2/PPP2PPP/6K1 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal capture:e5: Nxe5",
+    "Nxe5 0.923 (best Nxe5 0.937)"
+   ],
+   "lines": [
+    {
+     "move": "Nxe5",
+     "score": {
+      "cp": 732
+     },
+     "ep": 0.937,
+     "depth": 23
+    }
+   ],
+   "claim": [
+    "f3e5"
+   ],
+   "accepted": [
+    [
+     "f3e5"
+    ]
+   ]
+  },
+  {
+   "id": "g2HJY",
+   "t": "pick",
+   "fen": "2k2r1r/1pp1b1p1/p1q2n2/3pB2p/8/1NP1PQ1P/PP3PP1/R4RK1 w - - 5 16",
+   "verdict": "ok",
+   "notes": [
+    "lichess g2HJY, rated 1151, advantage defensiveMove middlegame short"
+   ],
+   "claim": [
+    "f6d7",
+    "d7e5"
+   ],
+   "accepted": [
+    [
+     "f6d7"
+    ],
+    [
+     "d7e5"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "2k2r1r/1pp1b1p1/p1q2n2/3pBQ1p/8/1NP1P2P/PP3PP1/R4RK1 b - - 6 16",
+     "lines": [
+      {
+       "move": "Nd7",
+       "score": {
+        "cp": 419
+       },
+       "ep": 0.824,
+       "depth": 23
+      },
+      {
+       "move": "Kb8",
+       "score": {
+        "cp": -236
+       },
+       "ep": 0.295,
+       "depth": 23
+      },
+      {
+       "move": "Qd7",
+       "score": {
+        "cp": -285
+       },
+       "ep": 0.259,
+       "depth": 23
+      },
+      {
+       "move": "Kd8",
+       "score": {
+        "cp": -302
+       },
+       "ep": 0.248,
+       "depth": 23
+      },
+      {
+       "move": "Qe6",
+       "score": {
+        "cp": -778
+       },
+       "ep": 0.054,
+       "depth": 23
+      }
+     ]
+    },
+    {
+     "fen": "2k2r1r/1ppnb1p1/p1q5/3pB2p/8/1NP1P2P/PPQ2PP1/R4RK1 b - - 8 17",
+     "lines": [
+      {
+       "move": "Nxe5",
+       "score": {
+        "cp": 434
+       },
+       "ep": 0.832,
+       "depth": 24
+      },
+      {
+       "move": "Qh6",
+       "score": {
+        "cp": -99
+       },
+       "ep": 0.41,
+       "depth": 23
+      },
+      {
+       "move": "Rhg8",
+       "score": {
+        "cp": -171
+       },
+       "ep": 0.348,
+       "depth": 23
+      },
+      {
+       "move": "Re8",
+       "score": {
+        "cp": -180
+       },
+       "ep": 0.34,
+       "depth": 23
+      },
+      {
+       "move": "Bf6",
+       "score": {
+        "cp": -190
+       },
+       "ep": 0.332,
+       "depth": 23
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sgXDf",
+   "t": "pick",
+   "fen": "4k3/6Q1/7p/p2q1K2/6P1/4P2P/8/8 w - - 13 66",
+   "verdict": "ok",
+   "notes": [
+    "lichess sgXDf, rated 1183, crushing defensiveMove endgame long queenEndgame"
+   ],
+   "claim": [
+    "d5g5",
+    "g5g7",
+    "a5a4"
+   ],
+   "accepted": [
+    [
+     "d5g5"
+    ],
+    [
+     "g5g7"
+    ],
+    [
+     "a5a4"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "4k3/6Q1/6Kp/p2q4/6P1/4P2P/8/8 b - - 14 66",
+     "lines": [
+      {
+       "move": "Qg5+",
+       "score": {
+        "cp": 603
+       },
+       "ep": 0.902,
+       "depth": 24
+      },
+      {
+       "move": "Qe6+",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 25
+      },
+      {
+       "move": "Qd6+",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 25
+      },
+      {
+       "move": "a4",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 25
+      },
+      {
+       "move": "Qe4+",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 25
+      }
+     ]
+    },
+    {
+     "fen": "4k3/6QK/7p/p5q1/6P1/4P2P/8/8 b - - 16 67",
+     "lines": [
+      {
+       "move": "Qxg7+",
+       "score": {
+        "cp": 768
+       },
+       "ep": 0.944,
+       "depth": 27
+      },
+      {
+       "move": "Qxe3",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 27
+      },
+      {
+       "move": "a4",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 27
+      },
+      {
+       "move": "Qd5",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 27
+      },
+      {
+       "move": "Kd8",
+       "score": {
+        "cp": -23
+       },
+       "ep": 0.479,
+       "depth": 27
+      }
+     ]
+    },
+    {
+     "fen": "4k3/6K1/7p/p7/6P1/4P2P/8/8 b - - 0 68",
+     "lines": [
+      {
+       "move": "a4",
+       "score": {
+        "cp": 525
+       },
+       "ep": 0.874,
+       "depth": 19
+      },
+      {
+       "move": "Kd7",
+       "score": {
+        "cp": -374
+       },
+       "ep": 0.201,
+       "depth": 18
+      },
+      {
+       "move": "Ke7",
+       "score": {
+        "cp": -484
+       },
+       "ep": 0.144,
+       "depth": 18
+      },
+      {
+       "move": "Kd8",
+       "score": {
+        "cp": -680
+       },
+       "ep": 0.076,
+       "depth": 18
+      },
+      {
+       "move": "h5",
+       "score": {
+        "cp": -932
+       },
+       "ep": 0.031,
+       "depth": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wClhD",
+   "t": "pick",
+   "fen": "3r3k/1b2bprp/2q1pR2/2p5/1pP4Q/3P3P/1P1BK3/1B2R1N1 b - - 0 35",
+   "verdict": "ok",
+   "notes": [
+    "lichess wClhD, rated 1196, advantage defensiveMove middlegame short"
+   ],
+   "claim": [
+    "h4f6",
+    "e2d1"
+   ],
+   "accepted": [
+    [
+     "h4f6"
+    ],
+    [
+     "e2d1"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "3r3k/1b3prp/2q1pb2/2p5/1pP4Q/3P3P/1P1BK3/1B2R1N1 w - - 0 36",
+     "lines": [
+      {
+       "move": "Qxf6",
+       "score": {
+        "cp": 327
+       },
+       "ep": 0.769,
+       "depth": 21
+      },
+      {
+       "move": "Qf4",
+       "score": {
+        "cp": -757
+       },
+       "ep": 0.058,
+       "depth": 21
+      },
+      {
+       "move": "Qe4",
+       "score": {
+        "cp": -781
+       },
+       "ep": 0.053,
+       "depth": 21
+      },
+      {
+       "move": "Qh6",
+       "score": {
+        "cp": -817
+       },
+       "ep": 0.047,
+       "depth": 21
+      },
+      {
+       "move": "Qf2",
+       "score": {
+        "cp": -840
+       },
+       "ep": 0.043,
+       "depth": 21
+      }
+     ]
+    },
+    {
+     "fen": "3r3k/1b3prp/4pQ2/2p5/1pP5/3P3P/1P1BK1q1/1B2R1N1 w - - 1 37",
+     "lines": [
+      {
+       "move": "Kd1",
+       "score": {
+        "cp": 326
+       },
+       "ep": 0.769,
+       "depth": 25
+      },
+      {
+       "move": "Ke3",
+       "score": {
+        "cp": -381
+       },
+       "ep": 0.197,
+       "depth": 24
+      },
+      {
+       "move": "Qf2",
+       "score": {
+        "cp": -421
+       },
+       "ep": 0.175,
+       "depth": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2XJG",
+   "t": "pick",
+   "fen": "8/8/1pk2p2/1N4p1/Pp1K4/2p2P2/7P/8 w - - 0 37",
+   "verdict": "ok",
+   "notes": [
+    "lichess t2XJG, rated 1199, advancedPawn crushing defensiveMove endgame knightEndgame short"
+   ],
+   "claim": [
+    "c6b7",
+    "c3c2"
+   ],
+   "accepted": [
+    [
+     "c6b7"
+    ],
+    [
+     "c3c2"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "8/N7/1pk2p2/6p1/Pp1K4/2p2P2/7P/8 b - - 1 37",
+     "lines": [
+      {
+       "move": "Kb7",
+       "score": {
+        "cp": 695
+       },
+       "ep": 0.928,
+       "depth": 21
+      },
+      {
+       "move": "Kc7",
+       "score": {
+        "cp": -395
+       },
+       "ep": 0.189,
+       "depth": 21
+      },
+      {
+       "move": "Kd6",
+       "score": {
+        "cp": -469
+       },
+       "ep": 0.151,
+       "depth": 21
+      },
+      {
+       "move": "Kd7",
+       "score": {
+        "cp": -415
+       },
+       "ep": 0.178,
+       "depth": 20
+      }
+     ]
+    },
+    {
+     "fen": "8/1k6/1p3p2/1N4p1/Pp1K4/2p2P2/7P/8 b - - 3 38",
+     "lines": [
+      {
+       "move": "c2",
+       "score": {
+        "cp": 708
+       },
+       "ep": 0.931,
+       "depth": 23
+      },
+      {
+       "move": "Ka6",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 23
+      },
+      {
+       "move": "g4",
+       "score": {
+        "cp": -372
+       },
+       "ep": 0.203,
+       "depth": 22
+      },
+      {
+       "move": "f5",
+       "score": {
+        "cp": -465
+       },
+       "ep": 0.153,
+       "depth": 22
+      },
+      {
+       "move": "Kc8",
+       "score": {
+        "cp": -538
+       },
+       "ep": 0.121,
+       "depth": 22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hMXaA",
+   "t": "pick",
+   "fen": "3b4/1p6/4k2p/1P2Bp2/5P2/4K2P/8/8 b - - 7 51",
+   "verdict": "ok",
+   "notes": [
+    "lichess hMXaA, rated 1173, bishopEndgame crushing defensiveMove endgame long master"
+   ],
+   "claim": [
+    "e5f6",
+    "e3d4",
+    "d4c5"
+   ],
+   "accepted": [
+    [
+     "e5f6"
+    ],
+    [
+     "e3d4"
+    ],
+    [
+     "d4c5"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "8/1p6/4kb1p/1P2Bp2/5P2/4K2P/8/8 w - - 8 52",
+     "lines": [
+      {
+       "move": "Bxf6",
+       "score": {
+        "cp": 693
+       },
+       "ep": 0.928,
+       "depth": 22
+      },
+      {
+       "move": "Bd4",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 22
+      },
+      {
+       "move": "Bc7",
+       "score": {
+        "cp": -483
+       },
+       "ep": 0.144,
+       "depth": 22
+      },
+      {
+       "move": "Bb8",
+       "score": {
+        "cp": -514
+       },
+       "ep": 0.131,
+       "depth": 22
+      },
+      {
+       "move": "h4",
+       "score": {
+        "cp": -694
+       },
+       "ep": 0.072,
+       "depth": 22
+      }
+     ]
+    },
+    {
+     "fen": "8/1p6/5k1p/1P3p2/5P2/4K2P/8/8 w - - 0 53",
+     "lines": [
+      {
+       "move": "Kd4",
+       "score": {
+        "cp": 845
+       },
+       "ep": 0.957,
+       "depth": 23
+      },
+      {
+       "move": "Kd3",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 23
+      },
+      {
+       "move": "h4",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 23
+      },
+      {
+       "move": "b6",
+       "score": {
+        "cp": -8
+       },
+       "ep": 0.493,
+       "depth": 23
+      },
+      {
+       "move": "Kd2",
+       "score": {
+        "cp": -560
+       },
+       "ep": 0.113,
+       "depth": 23
+      }
+     ]
+    },
+    {
+     "fen": "8/1p6/4k2p/1P3p2/3K1P2/7P/8/8 w - - 2 54",
+     "lines": [
+      {
+       "move": "Kc5",
+       "score": {
+        "cp": 865
+       },
+       "ep": 0.96,
+       "depth": 24
+      },
+      {
+       "move": "h4",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 24
+      },
+      {
+       "move": "Kc4",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 24
+      },
+      {
+       "move": "b6",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 24
+      },
+      {
+       "move": "Kd3",
+       "score": {
+        "cp": -569
+       },
+       "ep": 0.11,
+       "depth": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bumq7",
+   "t": "pick",
+   "fen": "rn1q1rk1/4bppp/bp2pn2/pN1p4/P1PP4/6P1/1B2PPBP/R2QK1NR b KQ - 0 11",
+   "verdict": "ok",
+   "notes": [
+    "lichess bumq7, rated 1160, advantage defensiveMove hangingPiece long middlegame"
+   ],
+   "claim": [
+    "g2a8",
+    "a4b5",
+    "e1f1"
+   ],
+   "accepted": [
+    [
+     "g2a8"
+    ],
+    [
+     "a4b5"
+    ],
+    [
+     "e1f1"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "rn1q1rk1/4bppp/bp2pn2/pN6/P1pP4/6P1/1B2PPBP/R2QK1NR w KQ - 0 12",
+     "lines": [
+      {
+       "move": "Bxa8",
+       "score": {
+        "cp": 295
+       },
+       "ep": 0.748,
+       "depth": 23
+      },
+      {
+       "move": "Rc1",
+       "score": {
+        "cp": -146
+       },
+       "ep": 0.369,
+       "depth": 23
+      },
+      {
+       "move": "Qc2",
+       "score": {
+        "cp": -192
+       },
+       "ep": 0.33,
+       "depth": 23
+      },
+      {
+       "move": "Qc1",
+       "score": {
+        "cp": -185
+       },
+       "ep": 0.336,
+       "depth": 22
+      },
+      {
+       "move": "e3",
+       "score": {
+        "cp": -219
+       },
+       "ep": 0.309,
+       "depth": 22
+      }
+     ]
+    },
+    {
+     "fen": "Bn1q1rk1/4bppp/1p2pn2/pb6/P1pP4/6P1/1B2PP1P/R2QK1NR w KQ - 0 13",
+     "lines": [
+      {
+       "move": "axb5",
+       "score": {
+        "cp": 309
+       },
+       "ep": 0.757,
+       "depth": 23
+      },
+      {
+       "move": "Rc1",
+       "score": {
+        "cp": -117
+       },
+       "ep": 0.394,
+       "depth": 22
+      },
+      {
+       "move": "Bf3",
+       "score": {
+        "cp": -150
+       },
+       "ep": 0.365,
+       "depth": 22
+      },
+      {
+       "move": "h4",
+       "score": {
+        "cp": -196
+       },
+       "ep": 0.327,
+       "depth": 22
+      },
+      {
+       "move": "Kf1",
+       "score": {
+        "cp": -204
+       },
+       "ep": 0.321,
+       "depth": 22
+      }
+     ]
+    },
+    {
+     "fen": "Bn1q1rk1/5ppp/1p2pn2/pP6/1bpP4/6P1/1B2PP1P/R2QK1NR w KQ - 1 14",
+     "lines": [
+      {
+       "move": "Kf1",
+       "score": {
+        "cp": 328
+       },
+       "ep": 0.77,
+       "depth": 25
+      },
+      {
+       "move": "Bc3",
+       "score": {
+        "cp": -363
+       },
+       "ep": 0.208,
+       "depth": 24
+      },
+      {
+       "move": "Qd2",
+       "score": {
+        "cp": -516
+       },
+       "ep": 0.13,
+       "depth": 24
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "lesson": "u0-values",
+ "title": "What the pieces are worth",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u0-tjd7a7",
+   "t": "rule",
+   "fen": "6k1/8/8/2r1n3/3P4/8/8/6K1 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal capture:c5: dxc5",
+    "dxc5: tablebase draw before, draw for the other side after"
+   ],
+   "claim": [
+    "d4c5"
+   ],
+   "accepted": [
+    [
+     "d4c5"
+    ]
+   ]
+  },
+  {
+   "id": "u0-1tjr8d",
+   "t": "rule",
+   "fen": "6k1/8/8/1q3r2/3N4/8/8/6K1 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal capture:b5: Nxb5",
+    "Nxb5: tablebase loss before, win for the other side after"
+   ],
+   "claim": [
+    "d4b5"
+   ],
+   "accepted": [
+    [
+     "d4b5"
+    ]
+   ]
+  },
+  {
+   "id": "u0-13aw2p",
+   "t": "rule",
+   "fen": "6k1/2n5/8/3r4/8/5b2/8/K2Q4 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal capture:f3: Qxf3",
+    "Qxf3: tablebase draw before, draw for the other side after"
+   ],
+   "claim": [
+    "d1f3"
+   ],
+   "accepted": [
+    [
+     "d1f3"
+    ]
+   ]
+  },
+  {
+   "id": "u0-qhi762",
+   "t": "rule",
+   "fen": "r5k1/8/4p3/3p4/1n6/8/3Q4/6K1 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal capture:b4: Qxb4",
+    "Qxb4: tablebase win before, loss for the other side after"
+   ],
+   "claim": [
+    "d2b4"
+   ],
+   "accepted": [
+    [
+     "d2b4"
+    ]
+   ]
+  },
+  {
+   "id": "u0-120xuh",
+   "t": "rule",
+   "fen": "6k1/5ppp/8/3p4/8/2N5/5PPP/6K1 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal capture:d5: Nxd5",
+    "Nxd5 0.889 (best Kf1 0.899)"
+   ],
+   "lines": [
+    {
+     "move": "Kf1",
+     "score": {
+      "cp": 594
+     },
+     "ep": 0.899,
+     "depth": 34
+    }
+   ],
+   "claim": [
+    "c3d5"
+   ],
+   "accepted": [
+    [
+     "c3d5"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{{Short description|Mexican chess grandmaster (1904–1978)}}
+{{Distinguish|Eugenio Torre}}
+{{family name hatnote|Torre| Repetto|lang=Spanish}}
+{{Infobox chess biography
+| name        = Carlos Torre Repetto
+| image       = Carlostorrerepetto.jpg
+| caption     = Torre at the Moscow 1925 tournament
+| birth_name   = Carlos Jesús Torre Repetto
+| country     = Mexico
+| birth_date  = {{Birth date|1904|11|29|df=yes}}
+| birth_place = [[Mérida, Yucatán]]
+| death_date  = {{Death date and age|1978|3|19|1904|11|29|df=yes}}
+| death_place = Mérida, Yucatán
+| title       = [[Grandmaster (chess)#Honorary grandmasters|Grandmaster]] (1977)
+}}
+
+'''Carlos Jesús<ref name=genea/> Torre Repetto''' (29 November 1904<ref name=genea>[https://en.geneanet.org/archives/actes/view?idacte=807728 Carlos Torre's birth certificate], ''[[Geneanet]]''</ref><ref>Golombek, US Census 1920, Shakhmatny Slovar, Torre, www.myheritage.es (Baptism date: 1 December 1904)</ref><ref group="note">Hooper/Whyld, Gaige say 1905.</ref> – 19 March 1978) was a Mexican [[chess]] player and the first from his country to be awarded the title of [[Grandmaster (chess)|grandmaster]], which was accorded by [[FIDE]] in 1977.
+
+==Biography==
+Born in [[Mérida, Yucatán]], Torre spent much of his early life in [[New Orleans]], US and developed as a young player under the tutelage of the New Orleans player Edwin Ziegler Adams. Torre later published an extraordinary combination that was supposed to have occurred in a game Adams–Torre and featured White's victory. It was determined subsequently that this combination was never played in a game; Torre's attribution of it to Adams was an [[Homage (arts)|homage]] to his teacher.<ref>{{cite web |last=Winter |first=Edward |url=http://www.chesshistory.com/winter/winter02.html#3472._Adams_v_Torre |website=Chess Notes |title=C.N. 3472. Adams v Torre |date=22 November 2004 |accessdate=5 June 2013}}</ref>
+
+Torre first came to international attention when he attended the great [[New York 1924 chess tournament|New York 1924 tournament]] and impressed both the American and European masters with the high quality of his [[speed chess]] and analytical ability. The website [[Chessmetrics.com]] places Torre as eighth in the world following his tour of Europe. He was awarded the Grandmaster title in 1977.
+
+Torre's career was cut short by mental illness. Torre spent much if not the remainder of his life hospitalized following his breakdown in 1926.  A coming marriage that was broken by a [[Dear John letter]] is believed to have played a role in his breakdown, according to ''[[The Oxford Companion to Chess]]''. Chess historian [[Edward Winter (chess historian)|Edward Winter]], however, regards this as an open question.<ref>{{citation |last=Winter |first=Edward |authorlink=Edward Winter (chess historian) |url=http://www.chesshistory.com/winter/winter67.html#6485._Carlos_Torres_breakdown_C.N.s |work=Chess Notes |title=6485. Carlos Torre's breakdown (C.N.s 5759 & 5767) |date=16 February 2010 |accessdate=5 June 2013}}</ref> [[Reuben Fine]] visited him many years later and found that he still played very well.<ref group="note">The game is included in Fine's book ''Lessons From My Games'' (1958), along with some comments on Torre's demeanor and condition.</ref>
+
+==Major tournament results==
+Torre won the Louisiana state championship at New Orleans 1923, and began to reach world prominence in 1924. He was first at Detroit 1924 (25th [[U.S. Open Chess Championship|Western Open]]), followed by [[Samuel Factor (chess player)|Samuel Factor]], [[Herman H. Hahlbohm]], [[Norman Tweed Whitaker|Norman Whitaker]], [[Samuel Reshevsky]], etc. He won at [[Rochester, New York]] 1924 (with Jennings). In 1924, Torre took third place in New York ([[Abraham Kupchik]] won).
+
+In 1925, he made his European debut, in events with much stronger and deeper fields of more experienced masters. Torre took tenth place in [[Baden-Baden]] ([[Alexander Alekhine]] won). In 1925, he tied for third-fourth places with [[Frank James Marshall|Frank Marshall]], behind [[Aron Nimzowitsch]] and [[Akiba Rubinstein]], in [[Marienbad]]. In 1925, he tied for fifth-sixth with [[Savielly Tartakower]] in [[Moscow 1925 chess tournament|Moscow]] ([[Efim Bogoljubow]] won), tied for second-third in [[Leningrad]] (quadrangular; [[Solomon Gotthilf]] won). In 1926, he tied for second-third places with [[Géza Maróczy]], behind Marshall, in Chicago. In 1926, he won, ahead of [[José Joaquín Araiza]], in Mexico City.
+
+==Legacy==
+{{chess notation|pos=secright}}
+The [[chess opening]] [[Torre Attack]] is named after him. It is characterized by the moves: 1.d4 Nf6 2.Nf3 e6 3.Bg5. Torre also introduced the [[Black Knights' Tango|Mexican Defence]] to chess theory in a match against [[Friedrich Sämisch|Fritz Sämisch]] in 1925 in [[Baden-Baden]], Germany. It runs: 1.d4 Nf6 2.c4 Nc6.
+
+A [[Carlos Torre Repetto Memorial|memorial tournament]] in his honour has been held annually since 1987 in his native city.
+
+==="The Windmill"===
+{{Chess diagram
+ |floatright
+ |Torre vs. Lasker, Moscow 1925 
+ |rd|  |  |  |rd|nd|kd|  
+ |pd|bd|  |  |  |pd|pd|  
+ |  |  |  |pd|pd|  |  |pd
+ |  |qd|  |  |  |  |bl|ql
+ |  |pl|  |pl|  |  |  |  
+ |  |  |  |  |nl|  |rl|  
+ |pl|  |  |  |  |pl|pl|pl
+ |  |  |  |  |rl|  |kl|  
+ |Position after 24...Qb5
+}}
+In the [[Moscow 1925 chess tournament]], Torre defeated former [[World Chess Champion|world champion]] [[Emanuel Lasker]] with a [[queen sacrifice]]. The famous sequence is known as "The [[Windmill (chess)|Windmill]]": 
+:Torre vs. E. Lasker <br />1.d4 Nf6 2.Nf3 e6 3.Bg5 c5 4.e3 cxd4 5.exd4 Be7 6.Nbd2 d6 7.c3 Nbd7 8.Bd3 b6 9.Nc4 Bb7 10.Qe2 Qc7 11.0-0 0-0 12.Rfe1 Rfe8 13.Rad1 Nf8 14.Bc1 Nd5 15.Ng5 b5 16.Na3 b4 17.cxb4 Nxb4 18.Qh5 Bxg5 19.Bxg5 Nxd3 20.Rxd3 Qa5 21.b4{{chesspunc|!}} Qf5 22.Rg3 h6 23.Nc4 Qd5 24.Ne3 Qb5 (''diagram'') 
+Torre wins with a queen sacrifice, as his [[rook (chess)|rook]] and [[bishop (chess)|bishop]] form a [[grindstone]] that crushes Black with a series of [[Check (chess)|checks]] and [[discovered check]]s.
+:25.Bf6{{chesspunc|!!}} Qxh5 26.Rxg7+ Kh8 27.Rxf7+ Kg8 28.Rg7+ Kh8 29.Rxb7+ Kg8 30.Rg7+ Kh8 31.Rg5+ Kh7 32.Rxh5 Kg6 33.Rh3 Kxf6 34.Rxh6+ Kg5 35.Rh3 Reb8 36.Rg3+ Kf6 37.Rf3+ Kg6 38.a3 a5 39.bxa5 Rxa5 40.Nc4 Rd5 41.Rf4 Nd7 42.Rxe6+ Kg5 43.g3 {{chessAN|1–0}}<ref>{{cite web |url=http://www.chessgames.com/perl/chessgame?gid=1100063 |title=Carlos Torre Repetto vs. Emanuel Lasker, Moscow (1925), URS |website=[[Chessgames.com]]}}</ref>
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://web.archive.org/web/20110727053732/http://ajedrez.magdalenajalisco.org/index.php?id=13 Carlos Torre Repetto un campeón sin corona – Ajedrez Magdalena Jalisco]
+* [https://web.archive.org/web/20110727053732/http://ajedrez.magdalenajalisco.org/index.php?id=13 Carlos Torre vs Emanuel Lasker – Ajedrez Magdalena Jalisco]
+* [http://www.chesshistory.com/winter/extra/adamstorre.html “Adams v Torre – A Sham?” by Edward Winter]
+* {{Chessgames player|12991}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Torre Repetto, Carlos}}
+{{Mexican GMs}}
+[[Category:1904 births]]
+[[Category:1978 deaths]]
+[[Category:Mexican chess players]]
+<!-- [[Category:Mexican people of Italian descent]] not stated in the article-->
+[[Category:Chess Grandmasters]]
+[[Category:Chess theoreticians]]
+[[Category:Sportspeople from Yucatán (state)]]
+[[Category:Sportspeople from New Orleans]]
+[[Category:People from Mérida, Yucatán]]
+[[Category:20th-century chess players]]

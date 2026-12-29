@@ -1,0 +1,209 @@
+{{Short description|British chess player (1841–1924)}}
+{{Use dmy dates|date=January 2023}}
+{{Infobox person
+| name               = Joseph Henry Blackburne
+| image              = BlackburneAltered.jpg
+| alt                = <!-- descriptive text for use by speech synthesis (text-to-speech) software -->
+| caption            = 
+| birth_date         = {{Birth date|1841|12|10|df=y}}
+| birth_place        = [[Manchester]], England
+| death_date         = {{Death date and age|1924|9|1|1841|12|10|df=y}}
+| death_place        = London, England
+| other_names        = "The Black Death"
+| occupation         = Chess player
+| years_active       = 1862–1914
+| known_for          = 
+| notable_works      = 
+}}
+'''Joseph Henry Blackburne''' (10 December 1841 – 1 September 1924) was a British [[chess]] player. Nicknamed "The Black Death", he dominated the British scene during the latter part of the 19th century. Blackburne learned the game at the relatively late age of 17 or 18, but he quickly became a strong player and went on to develop a professional chess career that spanned over 50&nbsp;years. At one point he was one of the world's leading players, with a string of tournament victories behind him, and popularised chess by giving [[simultaneous chess|simultaneous]] and [[blindfold chess|blindfold]] displays around the country. Blackburne also published a collection of his own games.
+
+==Biography==
+Joseph Henry Blackburne was born in [[Manchester]] in December 1841. He learned how to play [[draughts]] as a child, but when he was aged 17 or 18, he heard about [[Paul Morphy]]'s exploits around Europe, and he switched to playing chess:
+
+{{Blockquote|I learnt the game in, say, 1859.<ref name="interviewB">{{cite web | url=https://www.chesshistory.com/winter/winter54.html#5940._Chess_and_alcohol | title=Chess and alcohol }}</ref>|Blackburne}}
+
+Blackburne joined the [[Manchester Chess Club]] in 1861. In July 1861 he lost 5–0 in a match with Manchester's strongest player, Eduard Pindar (and champion of the Provinces), but in August/September, Blackburne defeated Pindar (five wins, two [[draw (chess)|draws]], one loss). By the next year, Blackburne became champion of the city club, ahead of [[Bernhard Horwitz]] (who taught him endgame theory).<ref name="oxfordcompanion">{{cite book | author=Hooper & Whyld | title=The Oxford Companion to Chess | year=1996 | publisher=Oxford University Press }}</ref>
+
+Blackburne's introduction to blindfold chess was a little later. In November 1861, [[Louis Paulsen]] gave a simultaneous blindfold exhibition in Manchester, beating Blackburne among others; Blackburne was soon thereafter playing chess blindfolded with three players simultaneously.<ref name="oxfordcompanion" />
+
+===Competitive chess===
+[[Image:Steinitz, William-4 - DPLA - 9eeab9ac335135c24b69ab7e36fc5354 (cropped).jpg| thumb |right | 180px | Blackburne's contemporary [[Wilhelm Steinitz]] dominated chess in the 1870s and 1880s]]
+Less than three years after learning the moves to chess, Blackburne entered the [[London 1862 chess tournament|1862 London International Tournament]] (the world's first chess [[Round-robin tournament|round-robin]] or all-play-all tournament) and defeated [[Wilhelm Steinitz]] in their individual game, although Blackburne finished in 9th place. Up to that point, timekeeping was measured with [[hourglasses]], and it was Blackburne who suggested [[chess clocks]]. This trip cost Blackburne his job back in Manchester (accounts vary about what it was), and he became a professional chess player.
+
+In the 1868–69 season he won the British championship by beating the current holder, [[Cecil Valentine De Vere]], and he was therefore regarded as England's best player. His first major international success was in a strong [[Baden-Baden 1870 chess tournament|tournament at Baden-Baden in 1870]], where he shared third place with [[Gustav Neumann]], behind [[Adolf Anderssen]] and [[Wilhelm Steinitz]] but ahead of Paulsen, De Vere, [[Simon Winawer]], [[Samuel Rosenthal]] and [[Johannes von Minckwitz]].<ref name="endgameNLBaden1870">{{cite web | url=http://www.endgame.nl/bad1870.htm | title=Baden-Baden 1870 | url-status=dead | archiveurl=https://web.archive.org/web/20081026085730/http://www.endgame.nl/bad1870.htm | archivedate=26 October 2008 }}</ref>
+
+Blackburne was regularly one of the world's top five players from 1871 to 1889, although Steinitz, [[Emanuel Lasker]] and, during his brief prime, [[Johannes Zukertort]] were clearly better players; and he remained in the top 20 until 1902, when he was 61 years old.<ref name="ChessmetricsPlayerProfileBlackburne">{{cite web | url=http://chessmetrics.com/cm/CM2/PlayerProfile.asp?Params=199510SSSSS3S012785000000111000000000000010100 | title=Chessmetrics Player Profile: Joseph Blackburne }}</ref> His best results were in international tournaments. Although tournaments were much less frequent then than they are now,<ref name="Fine1952WorldsGreatChessGames">{{cite book | author=Fine, R. | title=The World's Great Chess Games | year=1952 | publisher=André Deutsch (now as paperback from Dover) }}</ref> Blackburne played in nearly one strong tournament per year from 1870 to 1899; in particular he competed regularly in the [[German Chess Championship]], which was an open tournament.<ref name="sympatico19thCentMatchesTournaments" /> In the 1870s and 1880s he was almost always a high prize-winner. His best results were 1st equal with Steinitz at [[Vienna 1873 chess tournament|Vienna 1873]], where the commentators nicknamed Blackburne "the [[Black Death]]" (Steinitz won the play-off); 1st in London 1876 with a score of 10/11, ahead of Zukertort; and 1st in Berlin 1881, 3 points ahead of Zukertort. He also achieved 2nd place in: a strong mini-tournament in London 1872 (behind Steinitz but ahead of Zukertort), [[George Alcock MacDonnell]] and De Vere; shared 2nd place at [[Hamburg]] 1885 (with [[Siegbert Tarrasch]], [[James Mason (chess player)|James Mason]], [[Berthold Englisch]] and [[Max Weiss (chess player)|Max Weiss]]; behind [[Isidor Gunsberg]]; ahead of [[George Henry Mackenzie]] and five others); shared 2nd place at [[Frankfurt]] 1887 (with Weiss; behind Mackenzie; ahead of [[Curt von Bardeleben]], Tarrasch and several others).<ref name="sympatico19thCentMatchesTournaments" /> His worst result from this 20-year period was 6th place in the very strong [[Vienna 1882 chess tournament]], the one occasion on which all his major rivals placed ahead of him.<ref name="sympatico19thCentMatchesTournaments" />
+
+[[Image:Lasker, Emanuel "-8" - DPLA - aa442dc47950f347989fadd72f31d04c (cropped).jpg| thumb | left | 180px | [[Emanuel Lasker]], Steinitz's successor as [[World Chess Champion]], dominated the second half of Blackburne's playing career]]
+In the mid to late 1890s Blackburne was less successful in tournaments, but by this time he was competing against the next generation of players, [[Emanuel Lasker]] and Lasker's major rivals. Blackburne's worst results were 10th place at [[Hastings International Chess Congress|Hastings]] 1895 and 11th at [[Nuremberg]] 1896; but both of these tournaments included Lasker and most of the other top players of the new generation; and in both of these he finished ahead of several of the new stars and ahead of the few competing players of his own generation.
+
+[[Chessmetrics]] concludes that Blackburne's best performances, taking account of the strength of his opponents, were his second places at Frankfurt 1887 (behind Mackenzie) and London 1892 (behind Emanuel Lasker). At London 1892 he finished only ½ point behind Emanuel Lasker and 2 points ahead of the third-placed player, Mason.<ref name="ChessmetricsPlayerProfileBlackburne" /> Emanuel Lasker thought that Blackburne had more talent than Steinitz, but lacked the willpower and capacity for hard work needed for becoming world champion.<ref>{{Cite journal | last = Wilson | first = Fred | title = A picture history of Chess | publisher = [[Dover Publications]] | year = 1981}}</ref>
+
+Blackburne's match results are weaker. He was twice soundly beat by Steinitz, in 1862/3 (+1−7=2) and 1876 (+0−7=0); but in 1862 Blackburne had been playing chess for barely 3 years, and in 1876 Steinitz was playing at his life-time best and in the middle of a 24-game winning streak.<ref name="ChessmetricsProfileSteinitz">{{cite web | url=http://chessmetrics.com/cm/CM2/PlayerProfile.asp?Params=199510SSSSS3S126127000000111000000000000010100 | title=Chessmetrics Player Profile: Wilhelm Steinitz }}</ref> Emanuel Lasker beat Blackburne in 1892, but Lasker also beat Steinitz very decisively in their [[World Chess Championship 1894|1894 championship match]]. Blackburne was also comfortably beaten in 1881 by Zukertort (+2−7=5), who was in great form at the time;<ref name="ChessmetricsProfileZukertort">{{cite web | url=http://chessmetrics.com/cm/CM2/PlayerProfile.asp?Params=199510SSSSS3S147051000000121000078300000010100 | title=Chessmetrics Player Profile: Johannes Zukertort }}</ref> and Zukertort's health and play were declining rapidly when Blackburne beat him in 1887 (+5−1=7). On the other hand, against Gunsberg, Blackburne won his 1881 match (+7−4=3) and lost his 1887 match (+2−5=6); the 1887 match was Gunsberg's strongest performance,<ref name="ChessmetricsProfileGunsberg">{{cite web | url=http://chessmetrics.com/cm/CM2/PlayerProfile.asp?Params=199510SSSSS3S147051000000121000078300000010100 | title=Chessmetrics Player Profile: Isidor Gunsberg }}</ref> and Gunsberg only narrowly lost a world title match against Steinitz in 1890 (+6−4=9).<ref name="sympatico19thCentMatchesTournaments" />
+
+<!-- "unofficial world championship match" has no citation, is dubious
+The 1876 match against Steinitz was held at the West-end Chess Club in London and it was considered at the time to be an unofficial world championship match. -->
+The 1876 match against Steinitz was held at the West-end Chess Club in London.<ref>The development of London chess clubs is described at {{cite web | url=https://www.victorianlondon.org/dickens/dickens-chr.htm | title=Dickens's Dictionary of London, by Charles Dickens, Jr., 1879 – CHA-CHR | author=Charles Dickens, Jr. | author-link=Charles Dickens, Jr. | year=1879 }}</ref> The stakes were £60 a side with the winner taking all. This was a considerable sum of money in [[Victorian era|Victorian]] times – £60 in 1876 would be roughly equivalent to £29,000 in 2006's money.<ref>This is as a percentage of average earnings, which are the best measure for the results of several days' hard work. If we use average prices as the conversion factor, the 2006 value is about £3,900 – {{cite web | url=http://www.measuringworth.com/ukcompare/result.php?use%5B%5D=CPI&use%5B%5D=DEFIND&use%5B%5D=WAGE&use%5B%5D=GDPCP&use%5B%5D=GDPC&year_early=1876&pound71=60&shilling71=0&pence71=0&amount=60&year_source=1876&year_result=2008 | title=Five Ways to Compute the Relative Value of a UK Pound Amount, 1830&ndash;2006: 2006 equivalent of £60 guineas in 1876 | access-date=4 May 2008 | archive-date=7 February 2012 | archive-url=https://web.archive.org/web/20120207035027/http://www.measuringworth.com/ukcompare/result.php?use%5B%5D=CPI&use%5B%5D=DEFIND&use%5B%5D=WAGE&use%5B%5D=GDPCP&use%5B%5D=GDPC&year_early=1876&pound71=60&shilling71=0&pence71=0&amount=60&year_source=1876&year_result=2008 | url-status=dead }}</ref> This was the first time that spectators were charged an entrance fee (half a guinea, = 52.5p in decimal terms) to see a chess match.
+{{clear}}
+
+===Exhibitions and other games===
+{{AN chess|pos=secleft}}
+{{chess diagram
+|floatright
+|
+|rd|  |bd|qd|kd|bd|nd|rd
+|pd|pd|pd|pd|  |pd|pd|pd
+|  |  |  |  |  |  |  |  
+|  |  |  |  |pd|  |  |  
+|  |  |bl|nd|pl|  |  |  
+|  |  |  |  |  |nl|  |  
+|pl|pl|pl|pl|  |pl|pl|pl
+|rl|nl|bl|ql|kl|  |  |rl
+|{{hidden |multiline=y |ta1=left |fw1=normal |The [[Blackburne Shilling Gambit]] after 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nd4 |After the natural 4.Nxe5{{chesspunc|!?}}, Black wins material with 4...Qg5{{chesspunc|!}} Now the obvious 5.Nxf7{{chesspunc|??}} loses to 5...Qxg2 6.Rf1 Qxe4+ 7.Be2 Nf3{{chessAN|#}}, a [[smothered mate]]. }}
+}}
+After losing his job and discovering that he had a special aptitude for [[blindfold chess]], Blackburne began giving blindfold and [[simultaneous exhibition]]s all over Britain, and for most of his career made most of his income from these exhibitions, including blindfold displays against up to twelve opponents simultaneously.<ref name="SchoenbergGrandmasters">Tim Harding, Joseph Henry Blackburne: A Chess Biography (McFarland 2015)</ref> He even travelled to Australia in 1885 to give exhibitions; on his arrival in Melbourne he was fined five pounds for assaulting a fellow passenger on the ship.<ref name=Geelong>[https://trove.nla.gov.au/newspaper/article/148777409 Melbourne (from our correspondent)], Geelong Advertiser, 13 January 1885</ref>
+
+The Teesside Chess Association (formed in 1883; now called the Cleveland Chess Association) invited world-class players to give exhibitions, in order to raise money for the Association. Blackburne's fee for two simultaneous displays and a blindfold event in 1889 was 9 [[Guinea (British coin)|guineas]] (about £4,600 at 2006 values<ref>Conversion based on average incomes: {{cite web | url=http://www.measuringworth.com/ukcompare/result.php?use%5B%5D=CPI&use%5B%5D=DEFIND&use%5B%5D=WAGE&use%5B%5D=GDPCP&use%5B%5D=GDPC&year_early=1887&pound71=9&shilling71=9&pence71=0&amount=9.45&year_source=1887&year_result=2008 | title=Five Ways to Compute the Relative Value of a UK Pound Amount, 1830&ndash;2006: 2006 equivalent of 9 guineas in 1889 | access-date=4 May 2008 | archive-url=https://web.archive.org/web/20081216145235/http://www.measuringworth.com/ukcompare/result.php?use%5B%5D=CPI&use%5B%5D=DEFIND&use%5B%5D=WAGE&use%5B%5D=GDPCP&use%5B%5D=GDPC&year_early=1887&pound71=9&shilling71=9&pence71=0&amount=9.45&year_source=1887&year_result=2008 | archive-date=16 December 2008 | url-status=dead }}</ref>). Players paid the club a [[shilling]] for a simultaneous game or a [[Half crown (British coin)|half-crown]] to play him blindfold. In the simultaneous games he won 29, [[draw (chess)|drew]] two and lost only one; in the blindfold he won seven and drew one with no losses.<ref name="ClevelandChessAssocHist">{{cite web | url=http://www.clevelandchessassociation.org.uk/cca/history/index.htm | title=History of the CCA | url-status=dead | archiveurl=https://web.archive.org/web/20081217031526/http://www.clevelandchessassociation.org.uk/cca/history/index.htm | archivedate=17 December 2008 }}</ref>
+
+In addition he played (mostly on top board) for the British team in 11 of the Anglo-American cable matches which commenced in 1896 and in the first six matches he recorded a score of 3½–2½ against the top American, [[Harry Pillsbury]].
+
+It is estimated that Blackburne played 100,000 games in his career, more than any other professional chess-player. However, he still had time to marry three times and with his second wife, Beatrice Lapham, he had a son, Julius, and with his third wife Mary Goodway (née Fox) another son, Frederick.<ref>Tim Harding, Eminent Victorian Chess Players (McFarland 2012) pp. 206-208 {{ISBN|978-0-7864-6568-2}}</ref>
+
+The dubious chess opening the [[Blackburne Shilling Gambit]] (1.e4 e5 2.Nf3 Nc6 3.Bc4 Nd4{{chesspunc|?!}}) has been named for Blackburne because he purportedly used it to win quickly against amateurs, thus winning the [[shilling]] wagered on the game. The opening is mentioned by Steinitz in his book ''The Modern Chess Instructor'' (1889).
+
+===Writings===
+In 1899 he published ''Mr. Blackburne's Games at Chess'', edited by P. Anderson Graham.<ref name="BlackburnesGamesAtChess">Available as an [[e-book]]; not specified whether it has been translated to [[algebraic chess notation]]: {{cite web | url=http://www.chesscentral.com/pickard/blackburne_chess.htm | title=Mr. Blackburne's Games at Chess | access-date=4 May 2008 | archive-url=https://web.archive.org/web/20080413114731/http://www.chesscentral.com/pickard/blackburne_chess.htm | archive-date=13 April 2008 | url-status=dead }}</ref>
+
+Blackburne wrote two articles on chess for ''The Strand Magazine,'' in December 1906 and December 1907, and annotated numerous games for chess magazines, but he was never a chess correspondent for any publication.
+
+===Final years===
+In 1914, at the age of 72, Blackburne won a Special Brilliancy Prize for his win over [[Aron Nimzowitsch]] at the great St. Petersburg 1914 tournament, but failed to qualify for the final stage.<ref name="St.Petersburg1914pp.2,4">''The Grand International Masters' Chess Tournament at St. Petersburg, 1914'', David McKay, c. 1915, pp. 2, 4.</ref> That same year he tied for first place in the British championship with [[Frederick Yates (chess player)|Frederick Yates]], but ill health prevented him from contesting the play-off for the title. This was Blackburne's last major tournament. However, in 1921 Blackburne was still giving simultaneous exhibitions.
+
+In 1922 his wife died. Blackburne died of a [[myocardial infarction|heart attack]] on 1 September 1924 at the age of 82. He is buried in the [[Brockley and Ladywell Cemeteries]] in Lewisham.
+
+==Legacy==
+[[File:JHBlackburne c1890.jpg|right|thumb|Blackburne circa 1890]]
+Blackburne is an icon of [[Romantic chess]] because of his wide-open and highly tactical style of play. His large black beard and aggressive style earned him the nickname of "der Schwarze Tod" ("the [[Black Death]]", based on the plague of the same name) after his performance in the 1873 Vienna tournament. According to [[Chessmetrics]], he was ranked second in the world at various times between 1873 and 1889.<ref name="ChessmetricsPlayerProfileBlackburne" /> He was especially strong at endgames and had a great [[combination (chess)|combinative]] ability which enabled him to win many brilliancy prizes. He was also widely known for his popular simultaneous and blindfold displays.
+
+''Mr. Blackburne's Games at Chess'', which he published in 1899, has been recently reprinted by Moravian Chess. It contains over 400 of his games, around 20 problems composed by him, and a short biography.
+
+A new book about him was published by McFarland in August 2015. It contains over a thousand of his games and more than 50 problems with a detailed account of his life, family, and career.<ref>Tim Harding, Joseph Henry Blackburne: A Chess Biography (McFarland 2015) {{ISBN|978-0-7864-7473-8}}</ref>
+
+==Notable games==
+*[http://www.chessgames.com/perl/chessgame?gid=1029022 Joseph Henry Blackburne vs. Jacques Schwarz, DSB Kongress, Berlin 1881] [[Wilhelm Steinitz]], who was no friend of Blackburne, wrote, "White's design ...belongs to the finest efforts of chess genius ..."<ref name="Fine1952WorldsGreatChessGames" />
+*[http://www.chessgames.com/perl/chessgame?gid=1002151 Joseph Henry Blackburne vs. Samuel Lipschutz, New York 1889] A series of sacrifices demolishes the Black defenses.
+*[http://www.chessgames.com/perl/chessgame?gid=1029418 Emanuel Lasker vs. Joseph Henry Blackburne, London (England) 1899] Blackburne, 58 years old and playing with the [[First-move advantage in chess|black pieces]], beat the reigning world champion.<ref name="Fine1952WorldsGreatChessGames" />
+
+==Tournament results==
+Sources:<ref name="endgameNLBaden1870" /><ref name="sympatico19thCentMatchesTournaments">{{cite web|url=http://www3.sympatico.ca/g.giffen/19thcent.htm |title=Major Chess Matches and Tournaments of the 19th century |url-status=dead |archiveurl=https://web.archive.org/web/20070926221345/http://www3.sympatico.ca/g.giffen/19thcent.htm |archivedate=26 September 2007 }}</ref><ref name="endgameNLStPetersburg1909And1914">{{cite web | url=http://www.endgame.nl/stpeter.htm | title=St. Petersburg 1909 and 1914 | url-status=dead | archiveurl=https://web.archive.org/web/20080618072117/http://www.endgame.nl/stpeter.htm | archivedate=18 June 2008 }}</ref>
+{| class="wikitable sortable" style="text-align:center; margin:1em auto 1em auto;"
+! Date !! Location !! Place !! class="unsortable"|Notes
+|-
+| 1862 || align=left| London International Tournament || 9= || align=left | [[Adolf Anderssen]] won; Blackburne shared last place.
+|-
+| 1867 || align=left| [[Dundee]] International Tournament || 5 || align=left | Behind [[Gustav Neumann]], [[Wilhelm Steinitz]], [[George Alcock MacDonnell]] and [[Cecil Valentine De Vere]]
+|-
+| 1869|| align=left|2nd [[British Chess Championship]] || 1 || align=left | Beat De Vere in a play-off following tie. (Tournament began in late 1868.)
+|-
+| 1870 || align=left| [[Baden-Baden]] || 3= || align=left | Tied with Neumann; behind [[Adolf Anderssen]] and Steinitz; but ahead of [[Louis Paulsen]], De Vere, [[Szymon Winawer]], [[Samuel Rosenthal]] and [[Johannes von Minckwitz]]
+|-
+| 1872 || align=left| London || 2 || align=left | Behind Steinitz; ahead of Zukertort, MacDonnell and De Vere 
+|-
+| 1873 || align=left| [[Vienna]] || 1= || align=left | Tied with Steinitz, who won both games of the playoff match<br />This is where Blackburne was nicknamed "the [[Black Death]]".
+|-
+| 1876 || align=left| London || 1 || align=left | Ahead of [[Johannes Zukertort]]; Blackburne scored 10/11; this was just a month after Steinitz had whitewashed Blackburne 7–0 in a match.
+|-
+| 1878 || align=left| Paris || 3 || align=left | Behind Winawer and Zukertort
+|-
+| 1880 || align=left| Berlin || 1= || align=left | Tied with [[Berthold Englisch]] and [[Adolf Schwarz]]
+|-
+| 1881 || align=left| Berlin || 1 || align=left | 3 points ahead of Zukertort (2nd)
+|-
+| 1882 || align=left| Vienna || 6 || align=left | Behind Steinitz, Winawer, [[James Mason (chess player)|James Mason]], Zukertort and [[George Henry Mackenzie]]
+|-
+| 1883 || align=left| London|| 3 || align=left | Behind Zukertort and Steinitz; ahead of [[Mikhail Chigorin]], Englisch, Mackenzie, Mason, Rosenthal, Winawer and [[Henry Edward Bird]]
+|-
+| 1885 || align=left| [[Hamburg]] || 2= || align=left | With [[Siegbert Tarrasch]], Mason, Englisch and [[Max Weiss (chess player)|Max Weiss]]; behind [[Isidor Gunsberg]]; ahead of Mackenzie and 5 others.
+|-
+| 1887 || align=left| [[Frankfurt]] || 2= || align=left | With Weiss; behind Mackenzie; ahead of [[Curt von Bardeleben]], Tarrasch and several others; Zukertort could only finish 14=.
+|-
+| 1889 || align=left| [[Breslau]] || 8= || align=left | With Mason; behind Tarrasch, [[Amos Burn]], [[Jacques Mieses]], von Bardeleben, [[Johann Hermann Bauer|Johann Bauer]], Gunsberg, and Louis Paulsen. Ahead of [[Johann Berger]], [[Emil Schallopp]], [[Johannes Metger]], [[Alexander Fritz]], von Minckwitz, [[Semyon Alapin]], [[Max Harmonist]], [[Emanuel Schiffers]] and [[George H. D. Gossip]].<ref>Gino Di Felice, ''Chess Results, 1747&ndash;1900'', McFarland, 2004, p. 118. {{ISBN|0-7864-2041-3}}.</ref>
+|-
+| 1889 || align=left| [[New York City]] || 4 || align=left | Behind Chigorin, Weiss and Gunsberg; ahead of Burn and 15 others. This tournament was extremely strong, as it was designed to select a challenger for Steinitz' title.<ref name="endgameNLNewYork1889And1924">{{cite web|url=http://www.endgame.nl/newyork.htm |title=New York 1889 and 1924 |url-status=dead |archiveurl=https://web.archive.org/web/20080619023938/http://www.endgame.nl/newyork.htm |archivedate=19 June 2008 }}</ref>
+|-
+| 1890 || align=left| [[Manchester]] || 2 || align=left | Behind Tarrasch; ahead of Mackenzie, Bird and Mason
+|-
+| 1892|| align=left| [[Belfast]] International Tournament || 1= || align=left | equal first with Mason
+|-
+| 1894 || align=left| [[Leipzig]] || 4 || align=left | Behind Tarrasch, [[Paul Lipke]] and [[Richard Teichmann]]; ahead of [[Carl August Walbrodt]], [[Dawid Janowski]], [[Georg Marco]], Mieses and [[Carl Schlechter]]
+|-
+| 1895 || align=left| [[Hastings International Chess Congress|Hastings]] || 10 || align=left | Behind [[Harry Nelson Pillsbury]], Chigorin, [[Emanuel Lasker]], Tarrasch, Steinitz, [[Emanuel Schiffers]], von Bardeleben, Teichmann and Schlechter; ahead of Walbrodt, Burn, Janowski, Mason, Bird, Gunsberg, Adolf Albin, Marco, [[William Pollock (chess player)|William Pollock]], Mieses, [[Samuel Tinsley]] and [[Beniamino Vergani]].
+|-
+| 1896 || align=left| [[Nuremberg]] || 11 || align=left | Behind Em. Lasker, [[Géza Maróczy]], Pillsbury, Tarrasch, Janowski, Steinitz, Walbrodt, Schiffers and Chigorin; ahead of [[Rudolf Charousek]], Marco, Albin, Winawer, [[Jackson Showalter]], [[Moritz Porges]], Schallopp and Teichmann.
+|-
+| 1897 || align=left| Berlin || 3 || align=left | Behind Charousek and Walbrodt; ahead of Janowski, Burn, Alapin, Marco, Schlechter, Caro, Chigorin, Schiffers, Metger, Winawer, [[Wilhelm Cohn]], [[Hugo Suechting]], Teichmann, Englisch, Adolf Zinkl, Albin and von Bardeleben.<ref>Di Felice 2004, p. 175.</ref>
+|-
+| 1898 || align=left| Vienna || 11 || align=left | Behind Tarrasch, Pillsbury, Janowski, Steinitz, Schlechter, Chigorin, Burn, Lipke, Maroczy and [[Simon Alapin]]; ahead of Schiffers, Marco, Showalter, Walbrodt, Halprin, [[Horatio Caro]], [[David Graham Baird]] and Trenchard.
+|-
+| 1899 || align=left| London|| 6 || align=left | Behind Em. Lasker, Janowski, Maroczy, Pillsbury and Schlechter; ahead of Chigorin, Showalter, Mason, W. Cohn, Steinitz, Lee, Bird, Tinsley and Teichmann (who withdrew after 4 games due to illness). Blackburne, as Black, beat Lasker; this was the first time a British player had defeated a reigning world champion.
+|-
+| 1904 || align=left| Hastings (British Championship) || 3 || align=left | &nbsp;
+|-
+| 1907 || align=left| (British Championship) || 2= || align=left | &nbsp;
+|-
+| 1910 || align=left| (British Championship) || 2= || align=left | &nbsp;
+|-
+| 1913 || align=left| (British Championship) || 3 || align=left | &nbsp;
+|-
+| 1914 || align=left| [[St. Petersburg]] || --- || align=left | Blackburne did not qualify for the 5-player final stage, in which the placings were: 1 Em. Lasker; 2 [[José Raúl Capablanca]]; 3 [[Alexander Alekhine]]; 4 Tarrasch; 5 [[Frank Marshall (chess player)|Frank Marshall]]. At 3.5/10, Blackburne had the 4th-5th best score of the 6 players who did not qualify for the finals – behind [[Ossip Bernstein]], [[Akiba Rubinstein]], and [[Aron Nimzowitsch]]; tied with Janowski; and ahead of Gunsberg. Won a Special Brilliancy Prize for his win over Nimzowitsch.<ref name="St.Petersburg1914pp.2,4"/> 
+|-
+| 1914 || align=left| (British Championship) || 1= || align=left | Tied with [[Frederick Yates (chess player)|Frederick Yates]]; this was Blackburne's last international tournament; he was 72.
+|}
+
+==Match results==
+Here are Blackburne's results in matches:<ref name="sympatico19thCentMatchesTournaments" /><ref name="ChessmetricsProfileGunsberg" />
+* Under score, + games won, = games drawn, − games lost
+
+{| class="wikitable sortable" style="text-align:center; margin:1em auto 1em auto;"
+! Date !! Opponent !! Result !! class="unsortable" | Location !! class="unsortable" colspan="2"|Score !! class="unsortable"|Notes
+|-
+| 1862-63 || [[Wilhelm Steinitz]] || Lost || London || 2/10 || +1−7=2 || align=left | Only two years after Blackburne started playing chess.
+|-
+| 1876 || Wilhelm Steinitz || Lost || London || 0/7 || +0−7=0 || align=left | &nbsp;
+|-
+| 1881 || [[Johannes Zukertort]] || Lost || London|| 4½/14 || +2−7=5 || &nbsp;
+|-
+| 1881 || [[Isidor Gunsberg]] || Won ||London|| 8½/14 || +7−4=3 || &nbsp;
+|-
+| 1887 || Zukertort || Won || London|| 9½/5½ || +5−1=7 || align=left | Zukertort's health and play declined rapidly after he lost the [[World Chess Championship 1886|1886 World Championship]] match to Steinitz.
+|-
+| 1887 || Gunsberg || Lost ||Bradford|| ½/5 || +0−4=1 || align=left | In 1890 Gunsberg gave Steinitz a good fight in a world title match (Steinitz won by +6−4=9).
+|-
+| 1891 || [[Celso Golmayo Zúpide]] || Won || [[Havana]] || 6/10 || +5−3=2 || align=left | &nbsp;
+|-
+| 1891 || Vasquez || Won || [[Havana]] || 5½/6 || +5−0=1 || align=left | &nbsp;
+|-
+| 1892 || [[Emanuel Lasker]] || Lost || ?? || 2/10 || +0−6=4 || align=left | &nbsp;
+|-
+| 1895 || [[Curt von Bardeleben]] || Drew|| London || 4½/9 || +3−3=3 || &nbsp;
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Commons category|Joseph Henry Blackburne}}
+* [https://www.chesshistory.com/winter/extra/blackburne.html Joseph Henry Blackburne], Edward Winter
+*{{chessgames player|id=10429}}
+* [https://web.archive.org/web/20060630173539/http://supreme-chess.com/famous-chess-players/joseph-h-blackburn.html Joseph H Blackburne] download 117 of his games in pgn format.
+*{{usurped|1=[https://web.archive.org/web/20120425233614/http://chess.indiavoice.info/chess/chess-games-of-joseph-henry-blackburne-aka-the-black-death-2011092305187/ Download all games (900+) of Joseph Henry blackburne]}}
+{{Authority control}}
+
+{{DEFAULTSORT:Blackburne, Joseph}}
+[[Category:1841 births]]
+[[Category:1924 deaths]]
+[[Category:English chess players]]
+[[Category:Game players from Greater Manchester]]
+[[Category:19th-century British chess players]]
+[[Category:19th-century British sportsmen]]
+[[Category:Burials at Brockley and Ladywell Cemeteries]]

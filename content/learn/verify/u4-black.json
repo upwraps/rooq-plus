@@ -1,0 +1,1136 @@
+{
+ "lesson": "u4-black",
+ "title": "Your first repertoire as Black",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u4-1nq646",
+   "t": "line",
+   "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "needs centre,pawn: e5 d5"
+   ],
+   "claim": [
+    "e7e5"
+   ],
+   "lines": [
+    {
+     "move": "e5",
+     "score": {
+      "cp": -27
+     },
+     "ep": 0.475,
+     "depth": 21
+    },
+    {
+     "move": "c5",
+     "score": {
+      "cp": -30
+     },
+     "ep": 0.472,
+     "depth": 21
+    },
+    {
+     "move": "e6",
+     "score": {
+      "cp": -43
+     },
+     "ep": 0.461,
+     "depth": 21
+    },
+    {
+     "move": "d6",
+     "score": {
+      "cp": -46
+     },
+     "ep": 0.458,
+     "depth": 21
+    },
+    {
+     "move": "c6",
+     "score": {
+      "cp": -48
+     },
+     "ep": 0.456,
+     "depth": 21
+    },
+    {
+     "move": "Nc6",
+     "score": {
+      "cp": -48
+     },
+     "ep": 0.456,
+     "depth": 21
+    },
+    {
+     "move": "g6",
+     "score": {
+      "cp": -61
+     },
+     "ep": 0.444,
+     "depth": 21
+    },
+    {
+     "move": "a6",
+     "score": {
+      "cp": -61
+     },
+     "ep": 0.444,
+     "depth": 21
+    },
+    {
+     "move": "Nf6",
+     "score": {
+      "cp": -65
+     },
+     "ep": 0.44,
+     "depth": 21
+    },
+    {
+     "move": "h6",
+     "score": {
+      "cp": -68
+     },
+     "ep": 0.438,
+     "depth": 21
+    },
+    {
+     "move": "d5",
+     "score": {
+      "cp": -68
+     },
+     "ep": 0.438,
+     "depth": 21
+    },
+    {
+     "move": "a5",
+     "score": {
+      "cp": -91
+     },
+     "ep": 0.417,
+     "depth": 21
+    },
+    {
+     "move": "b6",
+     "score": {
+      "cp": -92
+     },
+     "ep": 0.416,
+     "depth": 21
+    },
+    {
+     "move": "Na6",
+     "score": {
+      "cp": -114
+     },
+     "ep": 0.397,
+     "depth": 21
+    },
+    {
+     "move": "h5",
+     "score": {
+      "cp": -114
+     },
+     "ep": 0.397,
+     "depth": 21
+    },
+    {
+     "move": "Nh6",
+     "score": {
+      "cp": -118
+     },
+     "ep": 0.393,
+     "depth": 21
+    }
+   ],
+   "accepted": [
+    [
+     "e7e5",
+     "d7d5"
+    ]
+   ]
+  },
+  {
+   "id": "u4-1ojz86",
+   "t": "line",
+   "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+   "verdict": "ok",
+   "notes": [
+    "needs guard:e5: Nc6 d6 Qe7"
+   ],
+   "claim": [
+    "b8c6"
+   ],
+   "lines": [
+    {
+     "move": "Nc6",
+     "score": {
+      "cp": -40
+     },
+     "ep": 0.463,
+     "depth": 21
+    },
+    {
+     "move": "Nf6",
+     "score": {
+      "cp": -44
+     },
+     "ep": 0.46,
+     "depth": 21
+    },
+    {
+     "move": "d6",
+     "score": {
+      "cp": -59
+     },
+     "ep": 0.446,
+     "depth": 21
+    },
+    {
+     "move": "d5",
+     "score": {
+      "cp": -94
+     },
+     "ep": 0.414,
+     "depth": 20
+    },
+    {
+     "move": "Qe7",
+     "score": {
+      "cp": -100
+     },
+     "ep": 0.409,
+     "depth": 20
+    },
+    {
+     "move": "Bd6",
+     "score": {
+      "cp": -108
+     },
+     "ep": 0.402,
+     "depth": 20
+    },
+    {
+     "move": "c6",
+     "score": {
+      "cp": -122
+     },
+     "ep": 0.39,
+     "depth": 20
+    },
+    {
+     "move": "Be7",
+     "score": {
+      "cp": -131
+     },
+     "ep": 0.382,
+     "depth": 20
+    }
+   ],
+   "accepted": [
+    [
+     "b8c6",
+     "d7d6",
+     "d8e7"
+    ]
+   ]
+  },
+  {
+   "id": "u4-bkrl5k",
+   "t": "line",
+   "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+   "verdict": "ok",
+   "notes": [
+    "needs develop,role:b: Bc5 Be7 Bd6"
+   ],
+   "claim": [
+    "f8c5"
+   ],
+   "lines": [
+    {
+     "move": "Nf6",
+     "score": {
+      "cp": -21
+     },
+     "ep": 0.481,
+     "depth": 19
+    },
+    {
+     "move": "Bc5",
+     "score": {
+      "cp": -23
+     },
+     "ep": 0.479,
+     "depth": 19
+    },
+    {
+     "move": "Be7",
+     "score": {
+      "cp": -42
+     },
+     "ep": 0.461,
+     "depth": 19
+    },
+    {
+     "move": "d6",
+     "score": {
+      "cp": -43
+     },
+     "ep": 0.461,
+     "depth": 19
+    },
+    {
+     "move": "a5",
+     "score": {
+      "cp": -62
+     },
+     "ep": 0.443,
+     "depth": 19
+    },
+    {
+     "move": "h6",
+     "score": {
+      "cp": -65
+     },
+     "ep": 0.44,
+     "depth": 19
+    },
+    {
+     "move": "g6",
+     "score": {
+      "cp": -72
+     },
+     "ep": 0.434,
+     "depth": 19
+    },
+    {
+     "move": "a6",
+     "score": {
+      "cp": -72
+     },
+     "ep": 0.434,
+     "depth": 19
+    },
+    {
+     "move": "Na5",
+     "score": {
+      "cp": -82
+     },
+     "ep": 0.425,
+     "depth": 19
+    },
+    {
+     "move": "Bd6",
+     "score": {
+      "cp": -83
+     },
+     "ep": 0.424,
+     "depth": 19
+    },
+    {
+     "move": "Rb8",
+     "score": {
+      "cp": -106
+     },
+     "ep": 0.404,
+     "depth": 19
+    },
+    {
+     "move": "Nge7",
+     "score": {
+      "cp": -108
+     },
+     "ep": 0.402,
+     "depth": 19
+    },
+    {
+     "move": "Qe7",
+     "score": {
+      "cp": -112
+     },
+     "ep": 0.398,
+     "depth": 19
+    },
+    {
+     "move": "h5",
+     "score": {
+      "cp": -113
+     },
+     "ep": 0.397,
+     "depth": 18
+    },
+    {
+     "move": "Nh6",
+     "score": {
+      "cp": -114
+     },
+     "ep": 0.397,
+     "depth": 18
+    },
+    {
+     "move": "d5",
+     "score": {
+      "cp": -120
+     },
+     "ep": 0.391,
+     "depth": 18
+    }
+   ],
+   "accepted": [
+    [
+     "f8c5",
+     "f8e7",
+     "f8d6"
+    ]
+   ]
+  },
+  {
+   "id": "u4-18v14r",
+   "t": "line",
+   "fen": "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+   "verdict": "ok",
+   "notes": [
+    "needs pawn,hit:bishop: a6"
+   ],
+   "claim": [
+    "a7a6"
+   ],
+   "lines": [
+    {
+     "move": "a6",
+     "score": {
+      "cp": -31
+     },
+     "ep": 0.471,
+     "depth": 20
+    },
+    {
+     "move": "Nf6",
+     "score": {
+      "cp": -33
+     },
+     "ep": 0.47,
+     "depth": 20
+    },
+    {
+     "move": "Be7",
+     "score": {
+      "cp": -35
+     },
+     "ep": 0.468,
+     "depth": 19
+    },
+    {
+     "move": "Nge7",
+     "score": {
+      "cp": -43
+     },
+     "ep": 0.461,
+     "depth": 19
+    },
+    {
+     "move": "Nd4",
+     "score": {
+      "cp": -49
+     },
+     "ep": 0.455,
+     "depth": 19
+    },
+    {
+     "move": "g6",
+     "score": {
+      "cp": -55
+     },
+     "ep": 0.45,
+     "depth": 19
+    },
+    {
+     "move": "Bc5",
+     "score": {
+      "cp": -57
+     },
+     "ep": 0.448,
+     "depth": 19
+    },
+    {
+     "move": "d6",
+     "score": {
+      "cp": -62
+     },
+     "ep": 0.443,
+     "depth": 19
+    },
+    {
+     "move": "f5",
+     "score": {
+      "cp": -62
+     },
+     "ep": 0.443,
+     "depth": 19
+    },
+    {
+     "move": "Bd6",
+     "score": {
+      "cp": -76
+     },
+     "ep": 0.43,
+     "depth": 19
+    },
+    {
+     "move": "a5",
+     "score": {
+      "cp": -79
+     },
+     "ep": 0.428,
+     "depth": 19
+    },
+    {
+     "move": "Rb8",
+     "score": {
+      "cp": -80
+     },
+     "ep": 0.427,
+     "depth": 19
+    },
+    {
+     "move": "h6",
+     "score": {
+      "cp": -81
+     },
+     "ep": 0.426,
+     "depth": 19
+    },
+    {
+     "move": "b6",
+     "score": {
+      "cp": -87
+     },
+     "ep": 0.421,
+     "depth": 19
+    },
+    {
+     "move": "Qf6",
+     "score": {
+      "cp": -94
+     },
+     "ep": 0.414,
+     "depth": 19
+    },
+    {
+     "move": "Na5",
+     "score": {
+      "cp": -106
+     },
+     "ep": 0.404,
+     "depth": 19
+    }
+   ],
+   "accepted": [
+    [
+     "a7a6"
+    ]
+   ]
+  },
+  {
+   "id": "u4-1mfagh",
+   "t": "line",
+   "fen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "needs centre,pawn: d5"
+   ],
+   "claim": [
+    "d7d5"
+   ],
+   "lines": [
+    {
+     "move": "Nf6",
+     "score": {
+      "cp": -24
+     },
+     "ep": 0.478,
+     "depth": 20
+    },
+    {
+     "move": "d5",
+     "score": {
+      "cp": -27
+     },
+     "ep": 0.475,
+     "depth": 20
+    },
+    {
+     "move": "c6",
+     "score": {
+      "cp": -41
+     },
+     "ep": 0.462,
+     "depth": 20
+    },
+    {
+     "move": "e6",
+     "score": {
+      "cp": -43
+     },
+     "ep": 0.461,
+     "depth": 20
+    },
+    {
+     "move": "f5",
+     "score": {
+      "cp": -56
+     },
+     "ep": 0.449,
+     "depth": 20
+    },
+    {
+     "move": "d6",
+     "score": {
+      "cp": -58
+     },
+     "ep": 0.447,
+     "depth": 20
+    },
+    {
+     "move": "a6",
+     "score": {
+      "cp": -60
+     },
+     "ep": 0.445,
+     "depth": 20
+    },
+    {
+     "move": "g6",
+     "score": {
+      "cp": -62
+     },
+     "ep": 0.443,
+     "depth": 20
+    },
+    {
+     "move": "h6",
+     "score": {
+      "cp": -70
+     },
+     "ep": 0.436,
+     "depth": 20
+    },
+    {
+     "move": "c5",
+     "score": {
+      "cp": -75
+     },
+     "ep": 0.431,
+     "depth": 20
+    },
+    {
+     "move": "Nc6",
+     "score": {
+      "cp": -87
+     },
+     "ep": 0.421,
+     "depth": 20
+    },
+    {
+     "move": "a5",
+     "score": {
+      "cp": -88
+     },
+     "ep": 0.42,
+     "depth": 20
+    },
+    {
+     "move": "b6",
+     "score": {
+      "cp": -92
+     },
+     "ep": 0.416,
+     "depth": 20
+    },
+    {
+     "move": "Na6",
+     "score": {
+      "cp": -101
+     },
+     "ep": 0.408,
+     "depth": 20
+    },
+    {
+     "move": "b5",
+     "score": {
+      "cp": -108
+     },
+     "ep": 0.402,
+     "depth": 19
+    },
+    {
+     "move": "Nh6",
+     "score": {
+      "cp": -114
+     },
+     "ep": 0.397,
+     "depth": 19
+    }
+   ],
+   "accepted": [
+    [
+     "d7d5"
+    ]
+   ]
+  },
+  {
+   "id": "u4-6uw1h9",
+   "t": "line",
+   "fen": "rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2",
+   "verdict": "ok",
+   "notes": [
+    "needs guard:d5: e6 c6 Nf6"
+   ],
+   "claim": [
+    "e7e6"
+   ],
+   "lines": [
+    {
+     "move": "e6",
+     "score": {
+      "cp": -25
+     },
+     "ep": 0.477,
+     "depth": 21
+    },
+    {
+     "move": "c6",
+     "score": {
+      "cp": -33
+     },
+     "ep": 0.47,
+     "depth": 20
+    },
+    {
+     "move": "dxc4",
+     "score": {
+      "cp": -35
+     },
+     "ep": 0.468,
+     "depth": 20
+    },
+    {
+     "move": "c5",
+     "score": {
+      "cp": -42
+     },
+     "ep": 0.461,
+     "depth": 20
+    },
+    {
+     "move": "Nc6",
+     "score": {
+      "cp": -51
+     },
+     "ep": 0.453,
+     "depth": 20
+    },
+    {
+     "move": "e5",
+     "score": {
+      "cp": -57
+     },
+     "ep": 0.448,
+     "depth": 20
+    },
+    {
+     "move": "Nf6",
+     "score": {
+      "cp": -65
+     },
+     "ep": 0.44,
+     "depth": 20
+    },
+    {
+     "move": "g6",
+     "score": {
+      "cp": -65
+     },
+     "ep": 0.44,
+     "depth": 20
+    },
+    {
+     "move": "a6",
+     "score": {
+      "cp": -91
+     },
+     "ep": 0.417,
+     "depth": 20
+    },
+    {
+     "move": "Bf5",
+     "score": {
+      "cp": -95
+     },
+     "ep": 0.413,
+     "depth": 20
+    },
+    {
+     "move": "h6",
+     "score": {
+      "cp": -112
+     },
+     "ep": 0.398,
+     "depth": 20
+    },
+    {
+     "move": "Be6",
+     "score": {
+      "cp": -122
+     },
+     "ep": 0.39,
+     "depth": 20
+    },
+    {
+     "move": "b5",
+     "score": {
+      "cp": -128
+     },
+     "ep": 0.384,
+     "depth": 20
+    },
+    {
+     "move": "Qd6",
+     "score": {
+      "cp": -129
+     },
+     "ep": 0.383,
+     "depth": 20
+    },
+    {
+     "move": "a5",
+     "score": {
+      "cp": -134
+     },
+     "ep": 0.379,
+     "depth": 20
+    },
+    {
+     "move": "b6",
+     "score": {
+      "cp": -134
+     },
+     "ep": 0.379,
+     "depth": 20
+    }
+   ],
+   "accepted": [
+    [
+     "e7e6",
+     "c7c6",
+     "g8f6"
+    ]
+   ]
+  },
+  {
+   "id": "u4-al0u7l",
+   "t": "line",
+   "fen": "rnbqkbnr/ppp1pppp/8/3p4/3P1B2/8/PPP1PPPP/RN1QKBNR b KQkq - 1 2",
+   "verdict": "ok",
+   "notes": [
+    "needs develop: Nf6 Bf5 Bd7 Nd7 Nc6 Be6 Bg4"
+   ],
+   "claim": [
+    "g8f6"
+   ],
+   "lines": [
+    {
+     "move": "c5",
+     "score": {
+      "cp": -13
+     },
+     "ep": 0.488,
+     "depth": 20
+    },
+    {
+     "move": "Nf6",
+     "score": {
+      "cp": -13
+     },
+     "ep": 0.488,
+     "depth": 20
+    },
+    {
+     "move": "e6",
+     "score": {
+      "cp": -14
+     },
+     "ep": 0.487,
+     "depth": 20
+    },
+    {
+     "move": "Bf5",
+     "score": {
+      "cp": -19
+     },
+     "ep": 0.483,
+     "depth": 20
+    },
+    {
+     "move": "g6",
+     "score": {
+      "cp": -24
+     },
+     "ep": 0.478,
+     "depth": 20
+    },
+    {
+     "move": "c6",
+     "score": {
+      "cp": -30
+     },
+     "ep": 0.472,
+     "depth": 20
+    },
+    {
+     "move": "Bd7",
+     "score": {
+      "cp": -30
+     },
+     "ep": 0.472,
+     "depth": 20
+    },
+    {
+     "move": "Nd7",
+     "score": {
+      "cp": -31
+     },
+     "ep": 0.471,
+     "depth": 20
+    },
+    {
+     "move": "a6",
+     "score": {
+      "cp": -33
+     },
+     "ep": 0.47,
+     "depth": 20
+    },
+    {
+     "move": "Nc6",
+     "score": {
+      "cp": -41
+     },
+     "ep": 0.462,
+     "depth": 20
+    },
+    {
+     "move": "h6",
+     "score": {
+      "cp": -41
+     },
+     "ep": 0.462,
+     "depth": 20
+    },
+    {
+     "move": "Be6",
+     "score": {
+      "cp": -50
+     },
+     "ep": 0.454,
+     "depth": 20
+    },
+    {
+     "move": "a5",
+     "score": {
+      "cp": -51
+     },
+     "ep": 0.453,
+     "depth": 20
+    },
+    {
+     "move": "b6",
+     "score": {
+      "cp": -57
+     },
+     "ep": 0.448,
+     "depth": 20
+    },
+    {
+     "move": "Bg4",
+     "score": {
+      "cp": -61
+     },
+     "ep": 0.444,
+     "depth": 19
+    },
+    {
+     "move": "h5",
+     "score": {
+      "cp": -73
+     },
+     "ep": 0.433,
+     "depth": 19
+    }
+   ],
+   "accepted": [
+    [
+     "g8f6",
+     "c8f5",
+     "c8d7",
+     "b8d7",
+     "b8c6",
+     "c8e6",
+     "c8g4"
+    ]
+   ]
+  },
+  {
+   "id": "u4-y1z1ap",
+   "t": "line",
+   "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/3P1B2/4P3/PPP2PPP/RN1QKBNR b KQkq - 0 3",
+   "verdict": "ok",
+   "notes": [
+    "needs pawn,attack:d4: c5"
+   ],
+   "claim": [
+    "c7c5"
+   ],
+   "lines": [
+    {
+     "move": "Bf5",
+     "score": {
+      "cp": -15
+     },
+     "ep": 0.486,
+     "depth": 20
+    },
+    {
+     "move": "Bg4",
+     "score": {
+      "cp": -17
+     },
+     "ep": 0.484,
+     "depth": 20
+    },
+    {
+     "move": "c5",
+     "score": {
+      "cp": -17
+     },
+     "ep": 0.484,
+     "depth": 20
+    },
+    {
+     "move": "e6",
+     "score": {
+      "cp": -18
+     },
+     "ep": 0.483,
+     "depth": 20
+    },
+    {
+     "move": "Bd7",
+     "score": {
+      "cp": -24
+     },
+     "ep": 0.478,
+     "depth": 20
+    },
+    {
+     "move": "a6",
+     "score": {
+      "cp": -30
+     },
+     "ep": 0.472,
+     "depth": 20
+    },
+    {
+     "move": "g6",
+     "score": {
+      "cp": -33
+     },
+     "ep": 0.47,
+     "depth": 20
+    },
+    {
+     "move": "Nbd7",
+     "score": {
+      "cp": -35
+     },
+     "ep": 0.468,
+     "depth": 20
+    },
+    {
+     "move": "h6",
+     "score": {
+      "cp": -37
+     },
+     "ep": 0.466,
+     "depth": 20
+    },
+    {
+     "move": "Nc6",
+     "score": {
+      "cp": -38
+     },
+     "ep": 0.465,
+     "depth": 20
+    },
+    {
+     "move": "Nc6",
+     "score": {
+      "cp": -38
+     },
+     "ep": 0.465,
+     "depth": 19
+    },
+    {
+     "move": "Be6",
+     "score": {
+      "cp": -45
+     },
+     "ep": 0.459,
+     "depth": 19
+    },
+    {
+     "move": "b6",
+     "score": {
+      "cp": -49
+     },
+     "ep": 0.455,
+     "depth": 19
+    },
+    {
+     "move": "a5",
+     "score": {
+      "cp": -53
+     },
+     "ep": 0.451,
+     "depth": 19
+    },
+    {
+     "move": "h5",
+     "score": {
+      "cp": -62
+     },
+     "ep": 0.443,
+     "depth": 19
+    },
+    {
+     "move": "Ne4",
+     "score": {
+      "cp": -79
+     },
+     "ep": 0.428,
+     "depth": 19
+    }
+   ],
+   "accepted": [
+    [
+     "c7c5"
+    ]
+   ]
+  }
+ ]
+}

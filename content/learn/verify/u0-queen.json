@@ -1,0 +1,56 @@
+{
+ "lesson": "u0-queen",
+ "title": "The queen",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u0-19wb7k",
+   "t": "dests",
+   "fen": "6k1/8/1p1n1b2/8/2PQ1r2/2PPN3/8/K7 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "rules: d4 reaches b6 c5 d5 d6 e4 e5 f4 f6"
+   ]
+  },
+  {
+   "id": "u0-1b1w2v",
+   "t": "rule",
+   "fen": "6k1/8/8/8/1r1Q4/8/8/K7 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal capture:b4: Qxb4",
+    "Qxb4: tablebase win before, loss for the other side after"
+   ],
+   "claim": [
+    "d4b4"
+   ],
+   "accepted": [
+    [
+     "d4b4"
+    ]
+   ]
+  },
+  {
+   "id": "u0-gmx3yt",
+   "t": "rule",
+   "fen": "6k1/n7/8/8/3Q4/8/8/K7 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal capture:a7: Qxa7",
+    "Qxa7: tablebase win before, loss for the other side after"
+   ],
+   "claim": [
+    "d4a7"
+   ],
+   "accepted": [
+    [
+     "d4a7"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@rooq/online",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./protocol": "./src/protocol.ts",
+    "./sandbox": "./src/sandbox.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@rooq/rules": "*"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251101.0"
+  },
+  "license": "GPL-3.0-or-later"
+}

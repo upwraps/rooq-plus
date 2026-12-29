@@ -1,0 +1,256 @@
+{
+ "lesson": "u4-develop",
+ "title": "Develop your pieces",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u4-rblsh1",
+   "t": "line",
+   "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+   "verdict": "ok",
+   "notes": [
+    "needs guard:e5,develop: Nc6"
+   ],
+   "claim": [
+    "b8c6"
+   ],
+   "lines": [
+    {
+     "move": "Nc6",
+     "score": {
+      "cp": -40
+     },
+     "ep": 0.463,
+     "depth": 21
+    },
+    {
+     "move": "Nf6",
+     "score": {
+      "cp": -44
+     },
+     "ep": 0.46,
+     "depth": 21
+    },
+    {
+     "move": "d6",
+     "score": {
+      "cp": -59
+     },
+     "ep": 0.446,
+     "depth": 21
+    },
+    {
+     "move": "d5",
+     "score": {
+      "cp": -94
+     },
+     "ep": 0.414,
+     "depth": 20
+    },
+    {
+     "move": "Qe7",
+     "score": {
+      "cp": -100
+     },
+     "ep": 0.409,
+     "depth": 20
+    },
+    {
+     "move": "Bd6",
+     "score": {
+      "cp": -108
+     },
+     "ep": 0.402,
+     "depth": 20
+    },
+    {
+     "move": "c6",
+     "score": {
+      "cp": -122
+     },
+     "ep": 0.39,
+     "depth": 20
+    },
+    {
+     "move": "Be7",
+     "score": {
+      "cp": -131
+     },
+     "ep": 0.382,
+     "depth": 20
+    }
+   ],
+   "accepted": [
+    [
+     "b8c6"
+    ]
+   ]
+  },
+  {
+   "id": "u4-1r73u9",
+   "t": "line",
+   "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+   "verdict": "ok",
+   "notes": [
+    "needs develop: Bb5 Bc4 Nc3 Be2 Bd3"
+   ],
+   "claim": [
+    "f1c4"
+   ],
+   "lines": [
+    {
+     "move": "Bb5",
+     "score": {
+      "cp": 27
+     },
+     "ep": 0.525,
+     "depth": 19
+    },
+    {
+     "move": "Bc4",
+     "score": {
+      "cp": 18
+     },
+     "ep": 0.517,
+     "depth": 19
+    },
+    {
+     "move": "d4",
+     "score": {
+      "cp": 18
+     },
+     "ep": 0.517,
+     "depth": 19
+    },
+    {
+     "move": "Nc3",
+     "score": {
+      "cp": 11
+     },
+     "ep": 0.51,
+     "depth": 19
+    },
+    {
+     "move": "h3",
+     "score": {
+      "cp": 7
+     },
+     "ep": 0.506,
+     "depth": 19
+    },
+    {
+     "move": "a4",
+     "score": {
+      "cp": 4
+     },
+     "ep": 0.504,
+     "depth": 19
+    },
+    {
+     "move": "Be2",
+     "score": {
+      "cp": -2
+     },
+     "ep": 0.498,
+     "depth": 19
+    },
+    {
+     "move": "a3",
+     "score": {
+      "cp": -8
+     },
+     "ep": 0.493,
+     "depth": 19
+    },
+    {
+     "move": "g3",
+     "score": {
+      "cp": -11
+     },
+     "ep": 0.49,
+     "depth": 19
+    },
+    {
+     "move": "Bd3",
+     "score": {
+      "cp": -13
+     },
+     "ep": 0.488,
+     "depth": 19
+    },
+    {
+     "move": "d3",
+     "score": {
+      "cp": -17
+     },
+     "ep": 0.484,
+     "depth": 18
+    },
+    {
+     "move": "c3",
+     "score": {
+      "cp": -27
+     },
+     "ep": 0.475,
+     "depth": 18
+    },
+    {
+     "move": "c4",
+     "score": {
+      "cp": -30
+     },
+     "ep": 0.472,
+     "depth": 18
+    },
+    {
+     "move": "Qe2",
+     "score": {
+      "cp": -36
+     },
+     "ep": 0.467,
+     "depth": 18
+    },
+    {
+     "move": "h4",
+     "score": {
+      "cp": -39
+     },
+     "ep": 0.464,
+     "depth": 18
+    },
+    {
+     "move": "b3",
+     "score": {
+      "cp": -42
+     },
+     "ep": 0.461,
+     "depth": 18
+    }
+   ],
+   "accepted": [
+    [
+     "f1b5",
+     "f1c4",
+     "b1c3",
+     "f1e2",
+     "f1d3"
+    ]
+   ]
+  },
+  {
+   "id": "u4-1d3oby",
+   "t": "choose",
+   "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+   "verdict": "ok",
+   "notes": [
+    "d3: 0.518 EP, 20 cp",
+    "Nxe5: 0.224 EP, -337 cp",
+    "Bxf7+: 0.200 EP, -376 cp"
+   ]
+  }
+ ]
+}

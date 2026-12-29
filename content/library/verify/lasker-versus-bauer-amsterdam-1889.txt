@@ -1,0 +1,70 @@
+{{Short description|Chess match}}
+[[File:Lasker vs Bauer, 1889.gif|thumb|upright=1.2|Animation of the game (Lasker white; Bauer black)]]
+The [[chess]] game between [[Emanuel Lasker]] and [[Johann Hermann Bauer|Johann Bauer]] played in [[Amsterdam]] in 1889 is one of the most famous on account of Lasker's [[sacrifice (chess)|sacrifice]] of both [[bishop (chess)|bishop]]s to eliminate the [[pawn (chess)|pawn]] cover around his opponent's [[king (chess)|king]], winning [[material (chess)|material]] and the game.<ref>{{cite web |url=http://www.chessgames.com/perl/chessgame?gid=1026352 |title=Lasker vs. Bauer, 1889 |website=[[Chessgames.com]] }}</ref>
+
+The same sacrificial pattern was echoed in a number of later games, notably [[Aron Nimzowitsch|Nimzowitsch]]&ndash;[[Siegbert Tarrasch|Tarrasch]], St Petersburg 1914; [[Tony Miles|Miles]]&ndash;[[Walter Browne|Browne]], Lucerne 1982; and [[Judit Polgár|Polgar]]&ndash;[[Anatoly Karpov|Karpov]], Seventh Essent 2003.
+
+The game against Bauer was played at the beginning of Lasker's career in the first round of the 1889 Amsterdam tournament, Lasker's first high-level closed event. Lasker finished second with a 6/8 score, a point behind the winner [[Amos Burn]], and ahead of [[James Mason (chess player)|James Mason]] and [[Isidor Gunsberg]], among others. Bauer finished sixth of the nine participants with a score of 3½/8.
+
+A similar sacrifice occurred earlier in Burn–Owen, 1884,<ref>{{cite web |url=http://www.chessgames.com/perl/chessgame?gid=1272117 |title=Burn vs. Owen, 1884 |website=[[Chessgames.com]] }}</ref> but in this case the sacrifice by [[John Owen (chess player)|John Owen]] was not correct and he lost the game. Nevertheless, it may have been an inspiration for Lasker.
+{{AN chess|pos=toc}}
+
+==The game==
+White: Emanuel Lasker {{pad|2}} Black: Johann Bauer {{pad|2}} [[Chess opening|Opening]]: [[Bird's Opening]] (''[[Encyclopedia of Chess Openings|ECO]]'' A03)
+
+{{Chess diagram
+ |floatright
+ | 
+ |rd|  |  |  |  |rd|kd|  
+ |  |bd|  |  |bd|pd|pd|pd
+ |pd|pd|qd|  |pd|  |  |  
+ |  |  |pd|pd|bl|  |  |nd
+ |  |  |  |  |  |pl|  |  
+ |  |pl|  |bl|pl|  |  |  
+ |pl|  |pl|pl|ql|  |pl|pl
+ |rl|  |  |  |  |rl|kl|  
+ |Position after 14...Nxh5
+}}
+'''1. f4 d5 2. e3 Nf6 3. b3 e6 4. Bb2 Be7 5. Bd3 b6 6. Nc3 Bb7 7. Nf3 Nbd7 8. 0-0 0-0 9. Ne2 c5 10. Ng3 Qc7 11. Ne5 Nxe5 12. Bxe5 Qc6 13. Qe2 a6{{chesspunc|??}} 14. Nh5 Nxh5''' (diagram)
+
+:13...a6 is a fatal error. 13...g6 would give Black solid {{chessgloss|equality}}. Instead, this blunder hands Lasker his double-bishop [[Sacrifice (chess)|sacrifice]], which eventually wins {{chessgloss|material}} and the game by force.
+
+'''15. Bxh7+ Kxh7 16. Qxh5+ Kg8 17. Bxg7 Kxg7'''
+:Refusing the second bishop does not save Black: 17...f5 loses to 18.Be5 Rf6 19.Rf3 with Rg3 to follow, and 17...f6 loses to 18.Bh6.
+
+'''18. Qg4+ Kh7 19. Rf3'''
+:Black must give up his queen to avoid mate.
+
+'''19... e5 20. Rh3+ Qh6 21. Rxh6+ Kxh6 22. Qd7'''
+:Were it not for this move, [[fork (chess)|fork]]ing the two bishops, Black would have adequate [[Compensation (chess)|compensation]] for his queen, but now Lasker has a decisive material advantage. Now Lasker converts this advantage into the win.
+
+'''22... Bf6 23. Qxb7 Kg7 24. Rf1 Rab8 25. Qd7 Rfd8 26. Qg4+ Kf8 27. fxe5 Bg7 28. e6 Rb7 29. Qg6 f6 30. Rxf6+ Bxf6 31. Qxf6+ Ke8 32. Qh8+ Ke7 33. Qg7+ Kxe6 34. Qxb7 Rd6 35. Qxa6 d4 36. exd4 cxd4 37. h4 d3 38. Qxd3 {{chessAN|1–0}}''' 
+:Black [[resign (chess)|resigned]].<ref>{{cite book |last1=Hooper |first1=David |authorlink1=David Vincent Hooper |last2=Whyld |first2=Kenneth |authorlink2=Kenneth Whyld |title=[[The Oxford Companion to Chess]] |publisher=[[Oxford University Press]] |edition=2nd |year=1996 |orig-date=First pub. 1992 |contribution=Bauer |pages=32–33 |isbn=0-19-280049-3 }}</ref>
+{{Chess diagram
+ |floatleft
+ | 
+ |  |  |  |  |  |  |  |  
+ |  |  |  |  |  |  |  |  
+ |  |pd|  |rd|kd|  |  |  
+ |  |  |  |  |  |  |  |  
+ |  |  |  |  |  |  |  |pl  
+ |  |pl|  |ql|  |  |  |  
+ |pl|  |pl|pl|  |  |pl|  
+ |  |  |  |  |  |  |kl|  
+ |Final position after 38.Qxd3
+}}
+{{clear left}}
+
+== See also ==
+* [[List of chess games]]
+
+== References ==
+{{reflist}}
+
+[[Category:Chess games]]
+[[Category:Chess in the Netherlands]]
+[[Category:1889 in chess]]
+[[Category:1889 in the Netherlands]]
+[[Category:19th century in Amsterdam]]
+[[Category:August 1889 in Europe]]
+[[Category:1889 in Dutch sport]]

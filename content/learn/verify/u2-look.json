@@ -1,0 +1,227 @@
+{
+ "lesson": "u2-look",
+ "title": "Look before you move",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "b-pgYoj",
+   "t": "blunder",
+   "fen": "2r1r1k1/2R1Bppp/p3p3/1pQp4/2nP4/8/PPq2PPP/3R2K1 w - - 10 24",
+   "verdict": "ok",
+   "notes": [
+    "lichess pgYoj (the position before the puzzle)",
+    "best Rf1 0.466; Rxc8 0.000; Ra7 0.000"
+   ],
+   "lines": [
+    {
+     "move": "Rf1",
+     "score": {
+      "cp": -37
+     },
+     "ep": 0.466,
+     "depth": 25
+    },
+    {
+     "move": "Re1",
+     "score": {
+      "cp": -170
+     },
+     "ep": 0.348,
+     "depth": 24
+    },
+    {
+     "move": "Ra1",
+     "score": {
+      "cp": -324
+     },
+     "ep": 0.233,
+     "depth": 24
+    }
+   ]
+  },
+  {
+   "id": "b-IuRJ9",
+   "t": "blunder",
+   "fen": "r3br1k/1pB1q2p/p3pb1Q/3p4/7P/4P1R1/PPPN1PP1/2KR4 b - - 2 18",
+   "verdict": "ok",
+   "notes": [
+    "lichess IuRJ9 (the position before the puzzle)",
+    "best Rc8 0.500; Qxc7 0.000; Qa3 0.044"
+   ],
+   "lines": [
+    {
+     "move": "Rc8",
+     "score": {
+      "cp": 0
+     },
+     "ep": 0.5,
+     "depth": 26
+    },
+    {
+     "move": "Ba4",
+     "score": {
+      "cp": -39
+     },
+     "ep": 0.464,
+     "depth": 26
+    },
+    {
+     "move": "Rf7",
+     "score": {
+      "cp": -76
+     },
+     "ep": 0.43,
+     "depth": 25
+    }
+   ]
+  },
+  {
+   "id": "b-3sE51",
+   "t": "blunder",
+   "fen": "r1bq1r1k/pp4pp/8/2Npp3/3n4/6P1/PPP3KP/R2Q1R2 b - - 1 18",
+   "verdict": "ok",
+   "notes": [
+    "lichess 3sE51 (the position before the puzzle)",
+    "best Rxf1 0.934; Qb6 0.000; Qa5 0.000"
+   ],
+   "lines": [
+    {
+     "move": "Rxf1",
+     "score": {
+      "cp": 719
+     },
+     "ep": 0.934,
+     "depth": 22
+    },
+    {
+     "move": "Bf5",
+     "score": {
+      "cp": 671
+     },
+     "ep": 0.922,
+     "depth": 22
+    },
+    {
+     "move": "Bh3+",
+     "score": {
+      "cp": 669
+     },
+     "ep": 0.922,
+     "depth": 22
+    }
+   ]
+  },
+  {
+   "id": "b-5J7zH",
+   "t": "blunder",
+   "fen": "3r1r1k/pp2bPpp/2p2n1q/8/6R1/1B6/PPPB2PP/RN1Q3K w - - 7 21",
+   "verdict": "ok",
+   "notes": [
+    "lichess 5J7zH (the position before the puzzle)",
+    "best Rc4 0.823; Bxh6 0.000; Ba4 0.183"
+   ],
+   "lines": [
+    {
+     "move": "Rc4",
+     "score": {
+      "cp": 417
+     },
+     "ep": 0.823,
+     "depth": 22
+    },
+    {
+     "move": "Ra4",
+     "score": {
+      "cp": 412
+     },
+     "ep": 0.82,
+     "depth": 22
+    },
+    {
+     "move": "Qe2",
+     "score": {
+      "cp": 293
+     },
+     "ep": 0.746,
+     "depth": 22
+    }
+   ]
+  },
+  {
+   "id": "b-AQHBf",
+   "t": "blunder",
+   "fen": "r3r1k1/p1q2ppp/5n2/2Q5/8/P1N2b2/1PP2PPP/R1B1R1K1 w - - 0 17",
+   "verdict": "ok",
+   "notes": [
+    "lichess AQHBf (the position before the puzzle)",
+    "best Be3 0.794; Qxc7 0.000; Qxa7 0.000"
+   ],
+   "lines": [
+    {
+     "move": "Be3",
+     "score": {
+      "cp": 366
+     },
+     "ep": 0.794,
+     "depth": 23
+    },
+    {
+     "move": "Rxe8+",
+     "score": {
+      "cp": 312
+     },
+     "ep": 0.759,
+     "depth": 23
+    },
+    {
+     "move": "Qe3",
+     "score": {
+      "cp": -515
+     },
+     "ep": 0.131,
+     "depth": 22
+    }
+   ]
+  },
+  {
+   "id": "b-CKqMi",
+   "t": "blunder",
+   "fen": "r4rk1/1p3ppp/2pp1n2/p3p3/2P1P3/PQNP3R/1P2N1R1/5q1K w - - 1 21",
+   "verdict": "ok",
+   "notes": [
+    "lichess CKqMi (the position before the puzzle)",
+    "best Ng1 0.765; Rg1 0.000; Kh2 0.500"
+   ],
+   "lines": [
+    {
+     "move": "Ng1",
+     "score": {
+      "cp": 320
+     },
+     "ep": 0.765,
+     "depth": 27
+    },
+    {
+     "move": "Kh2",
+     "score": {
+      "cp": 17
+     },
+     "ep": 0.516,
+     "depth": 27
+    },
+    {
+     "move": "Rg1",
+     "score": {
+      "mate": -1
+     },
+     "ep": 0,
+     "depth": 27
+    }
+   ]
+  }
+ ]
+}

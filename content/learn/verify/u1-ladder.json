@@ -1,0 +1,39 @@
+{
+ "lesson": "u1-ladder",
+ "title": "The ladder mate",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u1-roof96",
+   "t": "rule",
+   "fen": "6k1/R7/8/8/8/8/8/1R4K1 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal mate: Rb8#",
+    "Rb8#: tablebase win before, loss for the other side after"
+   ],
+   "claim": [
+    "b1b8"
+   ],
+   "accepted": [
+    [
+     "b1b8"
+    ]
+   ]
+  },
+  {
+   "id": "u1-gc32zy",
+   "t": "play",
+   "fen": "8/8/8/4k3/8/8/8/R5RK w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "tablebase: win, dtz 8, dtm 11",
+    "best play reaches the goal in 6 moves; limit 14"
+   ]
+  }
+ ]
+}

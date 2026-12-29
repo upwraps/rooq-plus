@@ -1,0 +1,91 @@
+{
+ "lesson": "u0-check",
+ "title": "Check",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u0-1c60ni",
+   "t": "rule",
+   "fen": "4k3/8/8/8/8/8/8/R5K1 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal check: Re1+ Ra8+",
+    "Re1+: tablebase win before, loss for the other side after",
+    "Ra8+: tablebase win before, loss for the other side after"
+   ],
+   "claim": [
+    "a1e1"
+   ],
+   "accepted": [
+    [
+     "a1e1",
+     "a1a8"
+    ]
+   ]
+  },
+  {
+   "id": "u0-15i7qb",
+   "t": "rule",
+   "fen": "4k3/8/8/8/8/8/8/4R1K1 b - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal king: Kf8 Kd8 Kd7 Kf7",
+    "Kf8: tablebase loss before, win for the other side after",
+    "Kd8: tablebase loss before, win for the other side after",
+    "Kd7: tablebase loss before, win for the other side after",
+    "Kf7: tablebase loss before, win for the other side after"
+   ],
+   "claim": [
+    "e8f8"
+   ],
+   "accepted": [
+    [
+     "e8f8",
+     "e8d8",
+     "e8d7",
+     "e8f7"
+    ]
+   ]
+  },
+  {
+   "id": "u0-plazby",
+   "t": "rule",
+   "fen": "4k3/8/8/8/8/b7/8/4R1K1 b - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal to:e7: Be7",
+    "Be7: tablebase draw before, draw for the other side after"
+   ],
+   "claim": [
+    "a3e7"
+   ],
+   "accepted": [
+    [
+     "a3e7"
+    ]
+   ]
+  },
+  {
+   "id": "u0-rd8kzn",
+   "t": "rule",
+   "fen": "4k3/8/8/8/8/3n4/8/4R1K1 b - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal capture:e1: Nxe1",
+    "Nxe1: tablebase draw before, draw for the other side after"
+   ],
+   "claim": [
+    "d3e1"
+   ],
+   "accepted": [
+    [
+     "d3e1"
+    ]
+   ]
+  }
+ ]
+}

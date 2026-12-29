@@ -1,0 +1,423 @@
+{
+ "lesson": "u1-back",
+ "title": "The back rank",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u1-11d6km",
+   "t": "rule",
+   "fen": "1k6/ppp5/8/8/8/8/5PPP/4R1K1 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal mate: Re8#",
+    "Re8# 1.000 (best Re8# 1.000)"
+   ],
+   "lines": [
+    {
+     "move": "Re8#",
+     "score": {
+      "mate": 1
+     },
+     "ep": 1,
+     "depth": 245
+    }
+   ],
+   "claim": [
+    "e1e8"
+   ],
+   "accepted": [
+    [
+     "e1e8"
+    ]
+   ]
+  },
+  {
+   "id": "vC8rM",
+   "t": "pick",
+   "fen": "3rk1nr/pp3ppp/2n1p3/4P3/1bB5/1QN5/2b1NPPP/R1Bq1K1R w k - 8 16",
+   "verdict": "ok",
+   "notes": [
+    "lichess vC8rM, rated 976, backRankMate mate mateIn1 oneMove opening"
+   ],
+   "claim": [
+    "d8d1"
+   ],
+   "accepted": [
+    [
+     "d8d1"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "3rk1nr/pp3ppp/2n1p3/4P3/1bB5/1Q6/2b1NPPP/R1BN1K1R b k - 0 16",
+     "lines": [
+      {
+       "move": "Rxd1#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 18
+      },
+      {
+       "move": "Bxb3",
+       "score": {
+        "cp": -170
+       },
+       "ep": 0.348,
+       "depth": 17
+      },
+      {
+       "move": "Bxd1",
+       "score": {
+        "cp": -255
+       },
+       "ep": 0.281,
+       "depth": 17
+      },
+      {
+       "move": "Be4",
+       "score": {
+        "cp": -380
+       },
+       "ep": 0.198,
+       "depth": 17
+      },
+      {
+       "move": "Bf5",
+       "score": {
+        "cp": -399
+       },
+       "ep": 0.187,
+       "depth": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KITdO",
+   "t": "pick",
+   "fen": "r2q1rk1/1R2b1pp/p2Np3/2Q1p3/P3N3/3P4/R1P3PP/7K w - - 0 28",
+   "verdict": "ok",
+   "notes": [
+    "lichess KITdO, rated 970, backRankMate mate mateIn1 middlegame oneMove"
+   ],
+   "claim": [
+    "f8f1"
+   ],
+   "accepted": [
+    [
+     "f8f1"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r2q1rk1/1R2b1pp/p2Np3/4Q3/P3N3/3P4/R1P3PP/7K b - - 0 28",
+     "lines": [
+      {
+       "move": "Rf1#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 19
+      },
+      {
+       "move": "Qxd6",
+       "score": {
+        "cp": -31
+       },
+       "ep": 0.471,
+       "depth": 18
+      },
+      {
+       "move": "Rb8",
+       "score": {
+        "cp": -450
+       },
+       "ep": 0.16,
+       "depth": 18
+      },
+      {
+       "move": "Ra7",
+       "score": {
+        "cp": -468
+       },
+       "ep": 0.151,
+       "depth": 18
+      },
+      {
+       "move": "h6",
+       "score": {
+        "cp": -519
+       },
+       "ep": 0.129,
+       "depth": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uCbHm",
+   "t": "pick",
+   "fen": "4Qr2/pb5k/3p1qR1/8/3P4/2r5/PP3P2/K7 w - - 1 32",
+   "verdict": "ok",
+   "notes": [
+    "lichess uCbHm, rated 1100, backRankMate endgame master mate mateIn1 oneMove"
+   ],
+   "claim": [
+    "c3c1"
+   ],
+   "accepted": [
+    [
+     "c3c1"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "4Qr2/pb5k/3p1R2/8/3P4/2r5/PP3P2/K7 b - - 0 32",
+     "lines": [
+      {
+       "move": "Rc1#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 19
+      },
+      {
+       "move": "Rxe8",
+       "score": {
+        "cp": 23
+       },
+       "ep": 0.521,
+       "depth": 19
+      },
+      {
+       "move": "Rxf6",
+       "score": {
+        "cp": -447
+       },
+       "ep": 0.162,
+       "depth": 18
+      },
+      {
+       "move": "Rg3",
+       "score": {
+        "cp": -694
+       },
+       "ep": 0.072,
+       "depth": 18
+      },
+      {
+       "move": "Be4",
+       "score": {
+        "mate": -3
+       },
+       "ep": 0,
+       "depth": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3BMz",
+   "t": "pick",
+   "fen": "2r1r1k1/2q2ppp/p2p4/1p3Q2/5B2/1P6/P2b1PPP/2RN2K1 w - - 2 26",
+   "verdict": "ok",
+   "notes": [
+    "lichess l3BMz, rated 968, backRankMate mate mateIn1 middlegame oneMove"
+   ],
+   "claim": [
+    "e8e1"
+   ],
+   "accepted": [
+    [
+     "e8e1"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "2r1r1k1/2R2ppp/p2p4/1p3Q2/5B2/1P6/P2b1PPP/3N2K1 b - - 0 26",
+     "lines": [
+      {
+       "move": "Re1#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 19
+      },
+      {
+       "move": "Rxc7",
+       "score": {
+        "cp": -418
+       },
+       "ep": 0.177,
+       "depth": 18
+      },
+      {
+       "move": "Rf8",
+       "score": {
+        "cp": -775
+       },
+       "ep": 0.054,
+       "depth": 18
+      },
+      {
+       "move": "f6",
+       "score": {
+        "mate": -8
+       },
+       "ep": 0,
+       "depth": 18
+      },
+      {
+       "move": "Bc3",
+       "score": {
+        "mate": -4
+       },
+       "ep": 0,
+       "depth": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7lpcJ",
+   "t": "pick",
+   "fen": "r1b2r1k/p1pq2pp/1pnb4/3QN1B1/P1B1P3/8/1PP3PP/R4RK1 b - - 0 15",
+   "verdict": "ok",
+   "notes": [
+    "lichess 7lpcJ, rated 1033, backRankMate hangingPiece mate mateIn1 middlegame oneMove"
+   ],
+   "claim": [
+    "f1f8"
+   ],
+   "accepted": [
+    [
+     "f1f8"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r1b2r1k/p1pq2pp/1pn5/3Qb1B1/P1B1P3/8/1PP3PP/R4RK1 w - - 0 16",
+     "lines": [
+      {
+       "move": "Rxf8#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 18
+      },
+      {
+       "move": "Bb5",
+       "score": {
+        "cp": 132
+       },
+       "ep": 0.619,
+       "depth": 18
+      },
+      {
+       "move": "Qxe5",
+       "score": {
+        "cp": 124
+       },
+       "ep": 0.612,
+       "depth": 18
+      },
+      {
+       "move": "h3",
+       "score": {
+        "cp": 0
+       },
+       "ep": 0.5,
+       "depth": 18
+      },
+      {
+       "move": "Rf3",
+       "score": {
+        "cp": 4
+       },
+       "ep": 0.504,
+       "depth": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zQICa",
+   "t": "pick",
+   "fen": "r3r3/p1p2pp1/b2k3p/8/3N4/2n5/P1P2PPP/R1BR2K1 w - - 0 17",
+   "verdict": "ok",
+   "notes": [
+    "lichess zQICa, rated 1043, backRankMate mate mateIn1 middlegame oneMove"
+   ],
+   "claim": [
+    "e8e1"
+   ],
+   "accepted": [
+    [
+     "e8e1"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r3r3/p1p2pp1/b2k3p/8/3N4/2n5/P1PR1PPP/R1B3K1 b - - 1 17",
+     "lines": [
+      {
+       "move": "Re1#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 17
+      },
+      {
+       "move": "Ne4",
+       "score": {
+        "cp": -8
+       },
+       "ep": 0.493,
+       "depth": 17
+      },
+      {
+       "move": "c5",
+       "score": {
+        "cp": -17
+       },
+       "ep": 0.484,
+       "depth": 16
+      },
+      {
+       "move": "Na4",
+       "score": {
+        "cp": -31
+       },
+       "ep": 0.471,
+       "depth": 16
+      },
+      {
+       "move": "Kd7",
+       "score": {
+        "cp": -33
+       },
+       "ep": 0.47,
+       "depth": 16
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

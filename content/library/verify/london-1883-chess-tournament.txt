@@ -1,0 +1,90 @@
+{{Short description|none}}
+{{Use dmy dates|date=April 2022}}
+[[File:Zukertort, Johannes Hermann "-1" - DPLA - 178f6bd2074f2347becb2e4ebeabd45b (cropped).jpg|right|thumb|Johannes Zukertort, winner of the tournament]]
+[[File:London 1883 chess tournament.jpg|thumb|The London 1883 chess tournament, The Illustrated London News, 5 May 1883]]
+The '''London 1883 chess tournament''' was a strong [[chess]] tournament among most of the leading players of the day. It was won convincingly by [[Johannes Zukertort]] (22 points out of 26) ahead of [[Wilhelm Steinitz]] (with 19 points). Remarkably, Zukertort was already assured of victory with three rounds to go, having scored an astonishing 22/23. He then lost his last three games against relatively weak players, probably due to exhaustion. The tournament established Zukertort as rivalling Steinitz to claim to be the best player in the world,<ref>{{ cite web | title=Early Uses of ‘World Chess Champion’ | url=http://www.chesshistory.com/winter/extra/champion.html | author=[[Edward Winter (chess historian)]]}}</ref> and led to the [[World Chess Championship 1886]] match between the two (the first official [[World Chess Championship]] match).  The event was a double [[round-robin tournament]].  [[Marmaduke Wyvill (chess player)|Marmaduke Wyvill]] contributed to organizing the tournament.
+
+==Introduction of the chess clock==
+The tournament was also notable for the first use of the double-sided [[game clock|chess clock]], invented and manufactured by [[Thomas Bright Wilson]] of [[Manchester]] Chess Club.
+
+==Claims to being the best chess player==
+A common story relates to an incident that occurred at the tournament banquet, when the St. George Chess Club President proposed a toast to the best chess player in the world and both Steinitz and Zukertort stood up at the same time to thank him. Research by [[Edward Winter (chess historian)|Edward Winter]] suggests that this story has been embellished.<ref>[http://www.chesshistory.com/winter/winter22.html#4360._Both_stood_up Chess Notes 4360], by [[Edward Winter (chess historian)|Edward Winter]], 13 May 2006</ref> 
+==Irregularities==
+A game between Mason and Winawer was played, adjourned and resumed, but upon resumption the black knight on e7 was mistakenly placed on d7. Neither player noticed at the time and Winawer played the illegal, but powerful, Nc5! setting up a Ne4+ and eventually winning the match, with the mistake not being spotted until after the game concluded. It was not until days later that the mistake was noticed.
+==Patronage==
+The tournament book was dedicated to [[Prince Leopold, Duke of Albany]], for his patronage of the tournament.<ref>{{citation|url=http://www.chesshistory.com/winter/winter17.html#4044._Prince_Leopold_Duke_of_Albany|title=4044. Prince Leopold, Duke of Albany|work=Chess Notes|first=Edward|last=Winter|authorlink=Edward Winter (chess historian)|date=4 December 2005|accessdate=13 August 2012}}</ref>
+{{clear}}
+
+==Crosstable==
+
+The results and standings:<ref>[[Charles Ranken|C.E. Ranken]] (editor), [https://babel.hathitrust.org/cgi/pt?id=nyp.33433066639372&view=1up&seq=32 ''The International Tournament of 1883''], ''[[Chess Player's Chronicle]]'', 27 June 1883, p. 26</ref>
+
+{|class="wikitable"
+|  style="background:#f0f0f0;"|'''#'''
+|  style="background:#f0f0f0;"|'''Player'''
+|  style="background:#f0f0f0;"|'''1'''
+|  style="background:#f0f0f0;"|'''2'''
+|  style="background:#f0f0f0;"|'''3'''
+|  style="background:#f0f0f0;"|'''4'''
+|  style="background:#f0f0f0;"|'''5'''
+|  style="background:#f0f0f0;"|'''6'''
+|  style="background:#f0f0f0;"|'''7'''
+|  style="background:#f0f0f0;"|'''8'''
+|  style="background:#f0f0f0;"|'''9'''
+|  style="background:#f0f0f0;"|'''10'''
+|  style="background:#f0f0f0;"|'''11'''
+|  style="background:#f0f0f0;"|'''12'''
+|  style="background:#f0f0f0;"|'''13'''
+|  style="background:#f0f0f0;"|'''14'''
+|  style="background:#f0f0f0;"|'''Total'''
+|-
+|1 || {{flagathlete|[[Johannes Zukertort]]|United Kingdom}} ||{{CNone}} ||01 ||d11 ||1d1 ||1d0 ||dd11 ||11 ||11 ||d1d1 ||11 ||11 ||10 ||10 ||1+ || 22
+|-
+|2 || {{flagathlete|[[Wilhelm Steinitz]]|Austria-Hungary}} ||10 ||{{CNone}} ||01 ||00 ||11 ||0dd1 ||1d1 ||d0d0 ||11 ||11 ||1d1 ||11 ||1d1 ||1+ || 19 
+|-
+|3 || {{flagathlete|[[Joseph Henry Blackburne]]|United Kingdom}} ||d00 ||10 ||{{CNone}} ||01 ||d00 ||1d0 ||1d1 ||d1d- ||dd½dd1 ||0d1 ||1d1 ||d11 ||11 ||11 || 16½
+|-
+|4 || {{flagathlete|[[Mikhail Chigorin]]|Russian Empire}} ||0d0 ||11 ||10 ||{{CNone}} ||11 ||0d1 ||d01 ||0dd1 ||10 ||10 ||d10 ||1d1 ||10 ||1+ || 16
+|-
+|5 || {{flagathlete|[[George Henry Mackenzie]]|United States}} ||0d1 ||00 ||d11 ||00 ||{{CNone}} ||dd½dd½ ||0d1 ||d0d1 ||01 ||0d1 ||1d1 ||dd½d1 ||d11 ||1+ || 15½
+|-
+|6 || {{flagathlete|[[Berthold Englisch]]|Austria-Hungary}} ||dd00 ||1dd0 ||0dd1 ||1d0 ||dd½dd½ ||{{CNone}} ||dd00 ||dd½dd1 ||01 ||d01 ||11 ||d11 ||11 ||1+ || 15½ 
+|-
+|7 || {{flagathlete|[[James Mason (chess player)|James Mason]]|United Kingdom}} ||00 ||0d0 ||0d0 ||d10 ||1d0 ||dd11 ||{{CNone}} ||d10 ||d10 ||11 ||dd½1 ||1dd1 ||d11 ||1+ || 15½ 
+|-
+|8 || {{flagathlete|[[Samuel Rosenthal]]|France}} ||00 ||d1d1 ||d0d- ||1dd0 ||d1d0 ||dd½dd0 ||d01 ||{{CNone}} ||dd½dd1 ||d10 ||01 ||d01 ||11 ||d1+ || 14
+|-
+|9 || {{flagathlete|[[Szymon Winawer]]|Russian Empire}} ||d0d0 ||00 ||dd½dd0 ||01 ||10 ||10 ||d01 ||dd½dd0 ||{{CNone}} ||d01 ||dd10 ||1d1 ||11 ||1+ || 13 
+|-
+|10 || {{flagathlete|[[Henry Edward Bird]]|United Kingdom}} ||00 ||00 ||1d0 ||01 ||1d0 ||d10 ||00 ||d01 ||d10 ||{{CNone}} ||00 ||11 ||d11 ||d1+ || 12 
+|-
+|11 || {{flagathlete|[[Josef Noa]]|Austria-Hungary}} ||00 ||0d0 ||0d0 ||d01 ||0d0 ||00 ||dd½0 ||10 ||dd01 ||11 ||{{CNone}} ||01 ||11 ||0+ || 9½
+|-
+|12 || {{flagathlete|[[Alexander Sellman]]|United States}} ||01 ||00 ||d00 ||0d0 ||dd½d0 ||d00 ||0dd0 ||d10 ||0d0 ||00 ||10 ||{{CNone}} ||11 ||0+ || 6½ 
+|-
+|13 || {{flagathlete|[[James Mortimer (chess player)|James Mortimer]]|United Kingdom}} ||01 ||0d0 ||00 ||01 ||d00 ||00 ||d00 ||00 ||00 ||d00 ||00 ||00 ||{{CNone}} ||01 || 3 
+|-
+|14 || {{flagathlete|[[Arthur Skipworth]]|United Kingdom}} ||0- ||0- ||00 ||0- ||0- ||0- ||0- ||d0- ||0- ||d0- ||1- ||1- ||10 ||{{CNone}} || 3 
+|}
+
+In this tournament a game ending in a draw was replayed at least twice. The third game after two draws would count, whatever the result. In the table, "+" indicates win by default, "-" indicates loss by default or unplayed game, "d" indicates a drawn game that was replayed and not counted towards the final score.
+
+Skipworth withdrew from the tournament two games after the half way point; the remainder of his games were scored as losses. The final game between Rosenthal and Blackburne was not replayed as by that point it was clear that it would have had no impact on the final result of the tournament.
+
+==References==
+{{reflist}}
+
+==External links==
+* [http://www.mark-weeks.com/chess/y3lon-ix.htm 1883 London Tournament], Mark Weeks' Chess Pages
+
+{{Chess|state=collapsed}}
+
+[[Category:Invitational chess tournaments]]
+[[Category:Chess in London]]
+[[Category:1883 in chess]]
+[[Category:1883 in London]]
+[[Category:1883 in English sport]]
+[[Category:April 1883 in the United Kingdom]]
+[[Category:May 1883 in the United Kingdom]]
+[[Category:June 1883 in the United Kingdom]]
+[[Category:Prince Leopold, Duke of Albany]]

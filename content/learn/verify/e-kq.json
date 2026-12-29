@@ -1,0 +1,21 @@
+{
+ "lesson": "e-kq",
+ "title": "King and queen against king",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "e-3rhp9p",
+   "t": "play",
+   "fen": "8/8/8/3k4/8/8/8/K5Q1 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "tablebase: win, dtz 17, dtm 17",
+    "best play reaches the goal in 9 moves; limit 17"
+   ]
+  }
+ ]
+}

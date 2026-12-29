@@ -1,0 +1,33 @@
+{
+ "lesson": "e-qp",
+ "title": "Queen against a centre or knight pawn",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "e-luxjt0",
+   "t": "play",
+   "fen": "K7/8/8/8/8/8/3pk3/7Q w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "tablebase: win, dtz 42, dtm 47",
+    "best play reaches the goal in 22 moves; limit 36"
+   ]
+  },
+  {
+   "id": "e-17y0a1",
+   "t": "choose",
+   "fen": "K7/8/8/8/8/8/pk6/7Q w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "tablebase: draw (dtz 0, dtm 0)",
+    "Yes: rule tb:win is false",
+    "tablebase: draw (dtz 0, dtm 0)",
+    "No: rule tb:draw is true"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "lesson": "u0-bishop",
+ "title": "The bishop",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u0-eftmg5",
+   "t": "dests",
+   "fen": "8/7k/1p6/8/3B4/4P3/8/K7 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "rules: d4 reaches b2 b6 c3 c5 e5 f6 g7 h8"
+   ]
+  },
+  {
+   "id": "u0-3yjgxh",
+   "t": "choose",
+   "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "Yes: rule same:c1e4 is false",
+    "No: rule differ:c1e4 is true"
+   ]
+  },
+  {
+   "id": "u0-1t28yy",
+   "t": "rule",
+   "fen": "8/7k/8/5r2/8/8/2B5/K7 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal capture:f5: Bxf5+",
+    "Bxf5+: tablebase draw before, draw for the other side after"
+   ],
+   "claim": [
+    "c2f5"
+   ],
+   "accepted": [
+    [
+     "c2f5"
+    ]
+   ]
+  }
+ ]
+}

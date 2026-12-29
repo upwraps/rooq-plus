@@ -1,0 +1,332 @@
+{
+ "lesson": "u1-smother",
+ "title": "Smothered mate",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "5mr3v",
+   "t": "pick",
+   "fen": "r3k3/pp3pp1/3p2N1/q3p2r/1b1nn3/3B2QP/PPPB1P2/1NKR3R w q - 0 21",
+   "verdict": "ok",
+   "notes": [
+    "lichess 5mr3v, rated 1384, mate mateIn1 middlegame oneMove smotheredMate"
+   ],
+   "claim": [
+    "d4e2"
+   ],
+   "accepted": [
+    [
+     "d4e2"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r3k3/pp3pp1/3p2N1/q3p2r/1b1nB3/6QP/PPPB1P2/1NKR3R b q - 0 21",
+     "lines": [
+      {
+       "move": "Ne2#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 16
+      },
+      {
+       "move": "Qxa2",
+       "score": {
+        "cp": -379
+       },
+       "ep": 0.199,
+       "depth": 16
+      },
+      {
+       "move": "d5",
+       "score": {
+        "cp": -386
+       },
+       "ep": 0.194,
+       "depth": 15
+      },
+      {
+       "move": "Rg5",
+       "score": {
+        "cp": -398
+       },
+       "ep": 0.188,
+       "depth": 15
+      },
+      {
+       "move": "a6",
+       "score": {
+        "cp": -401
+       },
+       "ep": 0.186,
+       "depth": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "FIix2",
+   "t": "pick",
+   "fen": "r2qkb1r/pp1bpp1p/2n3p1/3N4/2nP4/P4N2/1P2Q1PP/R1B2RK1 b kq - 1 14",
+   "verdict": "ok",
+   "notes": [
+    "lichess FIix2, rated 1212, mate mateIn1 oneMove opening pin smotheredMate"
+   ],
+   "claim": [
+    "d5f6"
+   ],
+   "accepted": [
+    [
+     "d5f6"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r2qkb1r/pp1bpp1p/2nn2p1/3N4/3P4/P4N2/1P2Q1PP/R1B2RK1 w kq - 2 15",
+     "lines": [
+      {
+       "move": "Nf6#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 17
+      },
+      {
+       "move": "Bg5",
+       "score": {
+        "cp": -278
+       },
+       "ep": 0.264,
+       "depth": 17
+      },
+      {
+       "move": "Bf4",
+       "score": {
+        "cp": -293
+       },
+       "ep": 0.254,
+       "depth": 17
+      },
+      {
+       "move": "Ne5",
+       "score": {
+        "cp": -299
+       },
+       "ep": 0.25,
+       "depth": 16
+      },
+      {
+       "move": "Ng5",
+       "score": {
+        "cp": -345
+       },
+       "ep": 0.219,
+       "depth": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E5TAb",
+   "t": "pick",
+   "fen": "2rqkb1r/pp1bpp1p/2np3p/1N1N4/4n3/8/PPP1QPPP/R3KB1R b KQk - 1 10",
+   "verdict": "ok",
+   "notes": [
+    "lichess E5TAb, rated 1187, mate mateIn1 oneMove opening pin smotheredMate"
+   ],
+   "claim": [
+    "b5d6"
+   ],
+   "accepted": [
+    [
+     "b5d6",
+     "d5f6"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "2rqkb1r/pp1bpp1p/2np3p/1NnN4/8/8/PPP1QPPP/R3KB1R w KQk - 2 11",
+     "lines": [
+      {
+       "move": "Nxd6#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 16
+      },
+      {
+       "move": "Nf6#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 16
+      },
+      {
+       "move": "Ndc7+",
+       "score": {
+        "cp": -254
+       },
+       "ep": 0.282,
+       "depth": 15
+      },
+      {
+       "move": "Nbc7+",
+       "score": {
+        "cp": -265
+       },
+       "ep": 0.274,
+       "depth": 15
+      },
+      {
+       "move": "g3",
+       "score": {
+        "cp": -359
+       },
+       "ep": 0.211,
+       "depth": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "UpzI0",
+   "t": "pick",
+   "fen": "r2qr1k1/pp3pbp/5np1/4n3/2PQp3/1P2B1P1/P4PNP/R4RKB w - - 1 17",
+   "verdict": "ok",
+   "notes": [
+    "lichess UpzI0, rated 1347, master mate mateIn1 middlegame oneMove smotheredMate"
+   ],
+   "claim": [
+    "e5f3"
+   ],
+   "accepted": [
+    [
+     "e5f3"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r2Qr1k1/pp3pbp/5np1/4n3/2P1p3/1P2B1P1/P4PNP/R4RKB b - - 0 17",
+     "lines": [
+      {
+       "move": "Nf3#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 17
+      },
+      {
+       "move": "Raxd8",
+       "score": {
+        "cp": 96
+       },
+       "ep": 0.587,
+       "depth": 17
+      },
+      {
+       "move": "Rexd8",
+       "score": {
+        "cp": 3
+       },
+       "ep": 0.503,
+       "depth": 17
+      },
+      {
+       "move": "b5",
+       "score": {
+        "cp": -414
+       },
+       "ep": 0.179,
+       "depth": 16
+      },
+      {
+       "move": "h5",
+       "score": {
+        "cp": -427
+       },
+       "ep": 0.172,
+       "depth": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yqQoP",
+   "t": "pick",
+   "fen": "r2qr1k1/ppp3pp/8/5p2/1b1p1n2/3P3P/PP2NPP1/R1BQKB1R w KQ - 2 16",
+   "verdict": "ok",
+   "notes": [
+    "lichess yqQoP, rated 1264, mate mateIn1 oneMove opening smotheredMate"
+   ],
+   "claim": [
+    "f4d3"
+   ],
+   "accepted": [
+    [
+     "f4d3"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r2qr1k1/ppp3pp/8/5p2/1b1p1n2/3P3P/PP1BNPP1/R2QKB1R b KQ - 3 16",
+     "lines": [
+      {
+       "move": "Nxd3#",
+       "score": {
+        "mate": 1
+       },
+       "ep": 1,
+       "depth": 15
+      },
+      {
+       "move": "a5",
+       "score": {
+        "cp": -91
+       },
+       "ep": 0.417,
+       "depth": 15
+      },
+      {
+       "move": "c5",
+       "score": {
+        "cp": -154
+       },
+       "ep": 0.362,
+       "depth": 15
+      },
+      {
+       "move": "Bc3",
+       "score": {
+        "cp": -94
+       },
+       "ep": 0.414,
+       "depth": 14
+      },
+      {
+       "move": "Qd5",
+       "score": {
+        "cp": -198
+       },
+       "ep": 0.325,
+       "depth": 14
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

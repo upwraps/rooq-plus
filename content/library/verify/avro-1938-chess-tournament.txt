@@ -1,0 +1,126 @@
+{{Short description|Chess tournament in the Netherlands}}
+[[File:KeresFine1938.jpg|thumb|Final round game [[Paul Keres]] vs. [[Reuben Fine]] ]]
+The '''AVRO tournament''' was a famous [[chess]] tournament held in the [[Netherlands]] in 1938, sponsored by the Dutch broadcasting company [[Algemene Vereniging Radio Omroep|AVRO]]. The event was a double [[round-robin tournament]] between the eight strongest players in the world.
+
+According to the unofficial [[Chessmetrics]] ratings, the tournament was (as of March 2005) one of only six tournaments in history that had the top eight players in the world playing, and the only one to have only the top eight players playing.<ref>[http://chessmetrics.com/cm/CM2/Formulas.asp "Formulas"] [[Chessmetrics.com]]. Retrieved on 2026-07-13.</ref>
+
+[[Paul Keres]] and [[Reuben Fine]] tied for first place, with Keres winning on tiebreak by virtue of his 1½-½ score in their individual games.{{fact|date=March 2026}}
+
+The tournament was presented as one to provide a challenger to World Champion [[Alexander Alekhine]], though it had no official status. In any event, [[World War II]] dashed any hopes of a championship match for years to come. However, when [[Fédération Internationale des Échecs|FIDE]] organised its [[World Chess Championship 1948|1948 match tournament for the world title]] after Alekhine's death in 1946, it invited the six surviving AVRO participants (Capablanca had also died), except Flohr who was replaced by [[Vasily Smyslov]].
+
+==Schedule==
+
+The AVRO tournament was played from November 6 to November 27, 1938.  The players travelled from one city to another in the following order:<ref>AVRO tournament game collection on [[ChessGames.com]]. [http://www.chessgames.com/perl/chesscollection?cid=1006941]</ref>
+
+{| class="wikitable"
+|-
+! Round
+! Place
+! Date
+|-
+| 1
+| [[Amsterdam]]
+| Nov. 6
+|-
+| 2
+| [[The Hague]]
+| Nov. 8
+|-
+| 3
+| [[Rotterdam]]
+| Nov. 10
+|-
+| 4
+| [[Groningen (city)|Groningen]]
+| Nov. 12
+|-
+| 5
+| [[Zwolle]]
+| Nov. 13
+|-
+| 6
+| [[Haarlem]]
+| Nov. 14
+|-
+| 7
+| Amsterdam
+| Nov. 15
+|-
+| 8
+| [[Utrecht (city)|Utrecht]]
+| Nov. 17
+|-
+| 9
+| [[Arnhem]]
+| Nov. 19
+|-
+| 10
+| [[Breda]]
+| Nov. 20
+|-
+| 11
+| Rotterdam
+| Nov. 22
+|-
+| 12
+| The Hague
+| Nov. 24
+|-
+| 13
+| [[Leiden]]
+| Nov. 25
+|-
+| 14
+| Amsterdam
+| Nov. 27
+|}
+
+==Crosstable==
+
+{| class="wikitable" style="text-align:center"
+! No. !!  style="text-align:left" | Name !!  State !!  colspan=2|Keres!! colspan=2|Fine !! colspan=2|Botv. !! colspan=2|Euwe !! colspan=2|Resh. !! colspan=2|Alekh. !! colspan=2|Capa. !! colspan=2|Flohr!!  Total  
+|-
+| 1 || align=left|[[Paul Keres]] || align=left|{{flag|Estonia}} || bgcolor=grey colspan=2| || 1||½ || ½||½ || ½||½ || 1||½ || ½||½ || 1||½ || ½||½ || 8½ 
+|-
+| 2 || align=left|[[Reuben Fine]] || align=left|{{flag|United States|1912}} || 0||½ || bgcolor=grey colspan=2| || 1||½ || 1||0 || 1||0 || 1||1 || ½||½ || 1||½ || 8½  
+|-
+| 3 || align=left|[[Mikhail Botvinnik]] || align=left|{{flag|Soviet Union|1936}} || ½||½ || 0||½ || bgcolor=grey colspan=2| || ½||0 || 1||½ || 1||½ || ½||1 || ½||½  ||7½ 
+|-
+| 4 || align=left|[[Max Euwe]] || align=left|{{flag|Netherlands}} || ½||½ || 0||1 || ½||1 || bgcolor=grey colspan=2| || 0||½ || 0||½ || 0||1 || 1||½ || 7  
+|-
+| 5 || align=left|[[Samuel Reshevsky]] || align=left|{{flag|United States|1912}} || 0||½ || 0||1 || 0||½ || 1||½ || bgcolor=grey colspan=2| || ½||½ || ½||½ || 1||½ || 7
+|- 
+| 6 || align=left|[[Alexander Alekhine]] || align=left|{{flag|France|1830}} || ½||½ || 0||0 || 0||½ || 1||½ || ½||½ || bgcolor=grey colspan=2| || ½||1 || ½||1 || 7  
+|-
+| 7 || align=left|[[José Raúl Capablanca]] || align=left|{{flag|Cuba|1902}} || 0||½ || ½||½ || ½||0 || 1||0 ||½||½ || ½||0 || bgcolor=grey colspan=2| || ½||1 || 6
+|-
+| 8 || align=left|[[Salo Flohr]] || align=left|{{flag|Czechoslovakia}} || ½||½ || 0||½ || ½||½ || 0||½ || 0||½ || ½||0 || ½||0 || bgcolor=grey colspan=2| || 4½
+|}
+
+The longest game was a 68-move win of Fine over Alekhine.  The shortest game was a 19-move [[draw (chess)|draw]] between Flohr and Fine. Of the 56 games played: White won seventeen, Black won seven, and thirty-two were drawn. 
+
+The tournament was supposed to select a challenger to Alekhine's crown, but due to the advent of World War II, no match could be held. GM [[Larry Kaufman]] wrote in 2023 that Fine "was a clear favorite" had he played against Alekhine in 1939 or 1940, whereas for Keres "it's not so clear whether he would have defeated Alekhine in 1940" (as Keres' peak play was in the 1950s).<ref name=kaufman>{{cite web |url=https://www.chess.com/article/view/chess-accuracy-ratings-goat |title=Accuracy, Ratings, and GOATs |last=Kaufman |first=Larry |date=4 September 2023 |website=Chess.com |publisher= |access-date=7 September 2023}}</ref>
+
+==Capablanca's health==
+
+Capablanca's play was satisfactory in the first half of the event (50%), but collapsed in the second half, when he lost three games. He had only lost 26 tournament games in 29 years. Hooper and Whyld say "he suffered a slight [[stroke]]".<ref>Hooper D. and Whyld K. 1992. ''The Oxford companion to chess''. 2nd ed, Oxford University Press.</ref> His wife Olga recalled that his high blood pressure nearly cost him his life: "A doctor screamed at me, 'How could you let him play?'" (at AVRO 1938).<ref>Winter, Edward 1989. ''Capablanca''. McFarland. p300/1.</ref> In a 1939 interview Capablanca attributed his performance to "very high blood pressure and related circulatory disorders".<ref>[http://www.chesshistory.com/winter/extra/capablanca11.html Capablanca Interviewed in 1939], [[Edward Winter (chess historian)|Edward Winter]], ''chesshistory.com''</ref> His doctor wrote that he had dangerously high blood pressure while he was treating him from 1940 until his death in 1942, and believed that it contributed to his death.<ref>[http://www.chesshistory.com/winter/extra/capablanca13.html Capablanca's Death], Edward Winter, ''chesshistory.com''.</ref> The Cuban had been suffering from ''[[angina pectoris]]'' going into the tournament and it was the only tournament during his life in which he lost more games than he won.<ref>{{cite book |last1=Burgess |first1=Graham |last2=Emms |first2=John |last3=Nunn |first3=Dr. John |title=The Mammoth Book of the World's Greatest Chess Games |date=2010 |publisher=Constable & Robinson Ltd |location=London |isbn=978-1-84901-368-0 |page=164}}</ref>
+
+==See also==
+*[[Botvinnik versus Capablanca, AVRO 1938]], a famous game from the 11th round.
+*[[Nottingham 1936 chess tournament]]
+*[[World chess championship]]
+
+==References==
+{{Reflist}}
+
+==Sources==
+*АВРО-турнир: Состязание сильнейших гроссмейстеров мира. Голландия, 1938 год / [Авт.-сост. Г. Г. Торадзе]. Москва: Галерия, 2006. 295 с {{ISBN|5-8137-0159-1}}.
+
+==External links==
+*[https://web.archive.org/web/20081020142455/http://www.endgame.nl/AVRO1938.htm AVRO 1938]
+*[http://www.chessgames.com/perl/chesscollection?cid=1006941 AVRO 1938 game collection] on [[Chessgames.com]]
+
+[[Category:Invitational chess tournaments]]
+[[Category:Chess in the Netherlands]]
+[[Category:1938 in chess]]
+[[Category:1938 in Dutch sport]]

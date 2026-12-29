@@ -1,0 +1,1593 @@
+{
+ "lesson": "u4-white",
+ "title": "Your first repertoire as White",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u4-1hd286",
+   "t": "line",
+   "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "needs only: e4"
+   ],
+   "claim": [
+    "e2e4"
+   ],
+   "lines": [
+    {
+     "move": "e4",
+     "score": {
+      "cp": 41
+     },
+     "ep": 0.538,
+     "depth": 21
+    },
+    {
+     "move": "Nf3",
+     "score": {
+      "cp": 30
+     },
+     "ep": 0.528,
+     "depth": 21
+    },
+    {
+     "move": "c4",
+     "score": {
+      "cp": 29
+     },
+     "ep": 0.527,
+     "depth": 21
+    },
+    {
+     "move": "d4",
+     "score": {
+      "cp": 26
+     },
+     "ep": 0.524,
+     "depth": 21
+    },
+    {
+     "move": "g3",
+     "score": {
+      "cp": 20
+     },
+     "ep": 0.518,
+     "depth": 21
+    },
+    {
+     "move": "e3",
+     "score": {
+      "cp": 15
+     },
+     "ep": 0.514,
+     "depth": 21
+    },
+    {
+     "move": "c3",
+     "score": {
+      "cp": 13
+     },
+     "ep": 0.512,
+     "depth": 21
+    },
+    {
+     "move": "Nc3",
+     "score": {
+      "cp": 7
+     },
+     "ep": 0.506,
+     "depth": 21
+    },
+    {
+     "move": "a3",
+     "score": {
+      "cp": 1
+     },
+     "ep": 0.501,
+     "depth": 21
+    },
+    {
+     "move": "d3",
+     "score": {
+      "cp": -7
+     },
+     "ep": 0.494,
+     "depth": 21
+    },
+    {
+     "move": "a4",
+     "score": {
+      "cp": -10
+     },
+     "ep": 0.491,
+     "depth": 21
+    },
+    {
+     "move": "b3",
+     "score": {
+      "cp": -12
+     },
+     "ep": 0.489,
+     "depth": 20
+    },
+    {
+     "move": "h3",
+     "score": {
+      "cp": -13
+     },
+     "ep": 0.488,
+     "depth": 20
+    },
+    {
+     "move": "f4",
+     "score": {
+      "cp": -20
+     },
+     "ep": 0.482,
+     "depth": 20
+    },
+    {
+     "move": "b4",
+     "score": {
+      "cp": -34
+     },
+     "ep": 0.469,
+     "depth": 20
+    },
+    {
+     "move": "h4",
+     "score": {
+      "cp": -35
+     },
+     "ep": 0.468,
+     "depth": 20
+    }
+   ],
+   "accepted": [
+    [
+     "e2e4"
+    ]
+   ]
+  },
+  {
+   "id": "u4-od1ivm",
+   "t": "line",
+   "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+   "verdict": "ok",
+   "notes": [
+    "needs only: Nf3"
+   ],
+   "claim": [
+    "g1f3"
+   ],
+   "lines": [
+    {
+     "move": "Nf3",
+     "score": {
+      "cp": 32
+     },
+     "ep": 0.529,
+     "depth": 21
+    },
+    {
+     "move": "Bc4",
+     "score": {
+      "cp": 15
+     },
+     "ep": 0.514,
+     "depth": 21
+    },
+    {
+     "move": "Nc3",
+     "score": {
+      "cp": 13
+     },
+     "ep": 0.512,
+     "depth": 21
+    },
+    {
+     "move": "Ne2",
+     "score": {
+      "cp": 6
+     },
+     "ep": 0.506,
+     "depth": 20
+    },
+    {
+     "move": "Be2",
+     "score": {
+      "cp": 4
+     },
+     "ep": 0.504,
+     "depth": 20
+    },
+    {
+     "move": "d4",
+     "score": {
+      "cp": 1
+     },
+     "ep": 0.501,
+     "depth": 20
+    },
+    {
+     "move": "a4",
+     "score": {
+      "cp": -4
+     },
+     "ep": 0.496,
+     "depth": 20
+    },
+    {
+     "move": "a3",
+     "score": {
+      "cp": -6
+     },
+     "ep": 0.494,
+     "depth": 20
+    },
+    {
+     "move": "h3",
+     "score": {
+      "cp": -12
+     },
+     "ep": 0.489,
+     "depth": 20
+    },
+    {
+     "move": "Bd3",
+     "score": {
+      "cp": -16
+     },
+     "ep": 0.485,
+     "depth": 20
+    },
+    {
+     "move": "d3",
+     "score": {
+      "cp": -17
+     },
+     "ep": 0.484,
+     "depth": 20
+    },
+    {
+     "move": "c3",
+     "score": {
+      "cp": -17
+     },
+     "ep": 0.484,
+     "depth": 20
+    },
+    {
+     "move": "Bb5",
+     "score": {
+      "cp": -20
+     },
+     "ep": 0.482,
+     "depth": 20
+    },
+    {
+     "move": "c4",
+     "score": {
+      "cp": -31
+     },
+     "ep": 0.471,
+     "depth": 20
+    },
+    {
+     "move": "Qf3",
+     "score": {
+      "cp": -36
+     },
+     "ep": 0.467,
+     "depth": 20
+    },
+    {
+     "move": "Qh5",
+     "score": {
+      "cp": -39
+     },
+     "ep": 0.464,
+     "depth": 20
+    }
+   ],
+   "accepted": [
+    [
+     "g1f3"
+    ]
+   ]
+  },
+  {
+   "id": "u4-1jszgf",
+   "t": "line",
+   "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+   "verdict": "ok",
+   "notes": [
+    "needs only: Bc4"
+   ],
+   "claim": [
+    "f1c4"
+   ],
+   "lines": [
+    {
+     "move": "Bb5",
+     "score": {
+      "cp": 27
+     },
+     "ep": 0.525,
+     "depth": 19
+    },
+    {
+     "move": "Bc4",
+     "score": {
+      "cp": 18
+     },
+     "ep": 0.517,
+     "depth": 19
+    },
+    {
+     "move": "d4",
+     "score": {
+      "cp": 18
+     },
+     "ep": 0.517,
+     "depth": 19
+    },
+    {
+     "move": "Nc3",
+     "score": {
+      "cp": 11
+     },
+     "ep": 0.51,
+     "depth": 19
+    },
+    {
+     "move": "h3",
+     "score": {
+      "cp": 7
+     },
+     "ep": 0.506,
+     "depth": 19
+    },
+    {
+     "move": "a4",
+     "score": {
+      "cp": 4
+     },
+     "ep": 0.504,
+     "depth": 19
+    },
+    {
+     "move": "Be2",
+     "score": {
+      "cp": -2
+     },
+     "ep": 0.498,
+     "depth": 19
+    },
+    {
+     "move": "a3",
+     "score": {
+      "cp": -8
+     },
+     "ep": 0.493,
+     "depth": 19
+    },
+    {
+     "move": "g3",
+     "score": {
+      "cp": -11
+     },
+     "ep": 0.49,
+     "depth": 19
+    },
+    {
+     "move": "Bd3",
+     "score": {
+      "cp": -13
+     },
+     "ep": 0.488,
+     "depth": 19
+    },
+    {
+     "move": "d3",
+     "score": {
+      "cp": -17
+     },
+     "ep": 0.484,
+     "depth": 18
+    },
+    {
+     "move": "c3",
+     "score": {
+      "cp": -27
+     },
+     "ep": 0.475,
+     "depth": 18
+    },
+    {
+     "move": "c4",
+     "score": {
+      "cp": -30
+     },
+     "ep": 0.472,
+     "depth": 18
+    },
+    {
+     "move": "Qe2",
+     "score": {
+      "cp": -36
+     },
+     "ep": 0.467,
+     "depth": 18
+    },
+    {
+     "move": "h4",
+     "score": {
+      "cp": -39
+     },
+     "ep": 0.464,
+     "depth": 18
+    },
+    {
+     "move": "b3",
+     "score": {
+      "cp": -42
+     },
+     "ep": 0.461,
+     "depth": 18
+    }
+   ],
+   "accepted": [
+    [
+     "f1c4"
+    ]
+   ]
+  },
+  {
+   "id": "u4-cra3kg",
+   "t": "line",
+   "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+   "verdict": "ok",
+   "notes": [
+    "needs only: c3"
+   ],
+   "claim": [
+    "c2c3"
+   ],
+   "lines": [
+    {
+     "move": "O-O",
+     "score": {
+      "cp": 19
+     },
+     "ep": 0.517,
+     "depth": 20
+    },
+    {
+     "move": "c3",
+     "score": {
+      "cp": 18
+     },
+     "ep": 0.517,
+     "depth": 20
+    },
+    {
+     "move": "h3",
+     "score": {
+      "cp": 18
+     },
+     "ep": 0.517,
+     "depth": 20
+    },
+    {
+     "move": "d3",
+     "score": {
+      "cp": 18
+     },
+     "ep": 0.517,
+     "depth": 20
+    },
+    {
+     "move": "a4",
+     "score": {
+      "cp": 17
+     },
+     "ep": 0.516,
+     "depth": 20
+    },
+    {
+     "move": "Nc3",
+     "score": {
+      "cp": 16
+     },
+     "ep": 0.515,
+     "depth": 20
+    },
+    {
+     "move": "a3",
+     "score": {
+      "cp": 12
+     },
+     "ep": 0.511,
+     "depth": 20
+    },
+    {
+     "move": "Bb3",
+     "score": {
+      "cp": 5
+     },
+     "ep": 0.505,
+     "depth": 20
+    },
+    {
+     "move": "b4",
+     "score": {
+      "cp": 3
+     },
+     "ep": 0.503,
+     "depth": 20
+    },
+    {
+     "move": "Qe2",
+     "score": {
+      "cp": -12
+     },
+     "ep": 0.489,
+     "depth": 20
+    },
+    {
+     "move": "d4",
+     "score": {
+      "cp": -20
+     },
+     "ep": 0.482,
+     "depth": 20
+    },
+    {
+     "move": "Bd5",
+     "score": {
+      "cp": -23
+     },
+     "ep": 0.479,
+     "depth": 20
+    },
+    {
+     "move": "Bb5",
+     "score": {
+      "cp": -24
+     },
+     "ep": 0.478,
+     "depth": 20
+    },
+    {
+     "move": "Be2",
+     "score": {
+      "cp": -30
+     },
+     "ep": 0.472,
+     "depth": 20
+    },
+    {
+     "move": "b3",
+     "score": {
+      "cp": -47
+     },
+     "ep": 0.457,
+     "depth": 20
+    },
+    {
+     "move": "Na3",
+     "score": {
+      "cp": -48
+     },
+     "ep": 0.456,
+     "depth": 19
+    }
+   ],
+   "accepted": [
+    [
+     "c2c3"
+    ]
+   ]
+  },
+  {
+   "id": "u4-4n28ff",
+   "t": "line",
+   "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+   "verdict": "ok",
+   "notes": [
+    "needs guard:e4: d3 Ng5 Nc3 Qe2"
+   ],
+   "claim": [
+    "d2d3"
+   ],
+   "lines": [
+    {
+     "move": "d3",
+     "score": {
+      "cp": 21
+     },
+     "ep": 0.519,
+     "depth": 23
+    },
+    {
+     "move": "Ng5",
+     "score": {
+      "cp": 15
+     },
+     "ep": 0.514,
+     "depth": 23
+    },
+    {
+     "move": "d4",
+     "score": {
+      "cp": 12
+     },
+     "ep": 0.511,
+     "depth": 23
+    },
+    {
+     "move": "Nc3",
+     "score": {
+      "cp": -2
+     },
+     "ep": 0.498,
+     "depth": 23
+    },
+    {
+     "move": "Qe2",
+     "score": {
+      "cp": -19
+     },
+     "ep": 0.483,
+     "depth": 22
+    },
+    {
+     "move": "O-O",
+     "score": {
+      "cp": -31
+     },
+     "ep": 0.471,
+     "depth": 22
+    },
+    {
+     "move": "Bb5",
+     "score": {
+      "cp": -34
+     },
+     "ep": 0.469,
+     "depth": 22
+    },
+    {
+     "move": "Bd5",
+     "score": {
+      "cp": -48
+     },
+     "ep": 0.456,
+     "depth": 22
+    }
+   ],
+   "accepted": [
+    [
+     "d2d3",
+     "f3g5",
+     "b1c3",
+     "d1e2"
+    ]
+   ]
+  },
+  {
+   "id": "u4-60q7k0",
+   "t": "line",
+   "fen": "rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+   "verdict": "ok",
+   "notes": [
+    "needs capture: exd5"
+   ],
+   "claim": [
+    "e4d5"
+   ],
+   "lines": [
+    {
+     "move": "exd5",
+     "score": {
+      "cp": 65
+     },
+     "ep": 0.56,
+     "depth": 22
+    },
+    {
+     "move": "e5",
+     "score": {
+      "cp": 6
+     },
+     "ep": 0.506,
+     "depth": 22
+    },
+    {
+     "move": "d3",
+     "score": {
+      "cp": -10
+     },
+     "ep": 0.491,
+     "depth": 22
+    },
+    {
+     "move": "Nc3",
+     "score": {
+      "cp": -34
+     },
+     "ep": 0.469,
+     "depth": 21
+    },
+    {
+     "move": "Nc3",
+     "score": {
+      "cp": -34
+     },
+     "ep": 0.469,
+     "depth": 21
+    },
+    {
+     "move": "d4",
+     "score": {
+      "cp": -41
+     },
+     "ep": 0.462,
+     "depth": 21
+    },
+    {
+     "move": "Bb5+",
+     "score": {
+      "cp": -67
+     },
+     "ep": 0.439,
+     "depth": 21
+    },
+    {
+     "move": "f3",
+     "score": {
+      "cp": -67
+     },
+     "ep": 0.439,
+     "depth": 21
+    }
+   ],
+   "accepted": [
+    [
+     "e4d5"
+    ]
+   ]
+  },
+  {
+   "id": "u4-1dq773",
+   "t": "line",
+   "fen": "rnb1kbnr/ppp1pppp/8/3q4/8/8/PPPP1PPP/RNBQKBNR w KQkq - 0 3",
+   "verdict": "ok",
+   "notes": [
+    "needs develop,hit:queen: Nc3"
+   ],
+   "claim": [
+    "b1c3"
+   ],
+   "lines": [
+    {
+     "move": "Nc3",
+     "score": {
+      "cp": 74
+     },
+     "ep": 0.568,
+     "depth": 21
+    },
+    {
+     "move": "d4",
+     "score": {
+      "cp": 27
+     },
+     "ep": 0.525,
+     "depth": 21
+    },
+    {
+     "move": "Nf3",
+     "score": {
+      "cp": 24
+     },
+     "ep": 0.522,
+     "depth": 21
+    },
+    {
+     "move": "h3",
+     "score": {
+      "cp": 27
+     },
+     "ep": 0.525,
+     "depth": 20
+    },
+    {
+     "move": "Ne2",
+     "score": {
+      "cp": 10
+     },
+     "ep": 0.509,
+     "depth": 20
+    },
+    {
+     "move": "a3",
+     "score": {
+      "cp": 8
+     },
+     "ep": 0.507,
+     "depth": 20
+    },
+    {
+     "move": "a4",
+     "score": {
+      "cp": 0
+     },
+     "ep": 0.5,
+     "depth": 20
+    },
+    {
+     "move": "d3",
+     "score": {
+      "cp": 0
+     },
+     "ep": 0.5,
+     "depth": 20
+    }
+   ],
+   "accepted": [
+    [
+     "b1c3"
+    ]
+   ]
+  },
+  {
+   "id": "u4-63xod0",
+   "t": "line",
+   "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+   "verdict": "ok",
+   "notes": [
+    "needs develop: Nf3 Nc3 Ne2 Be2 Bc4 Na3 Bb5"
+   ],
+   "claim": [
+    "g1f3"
+   ],
+   "lines": [
+    {
+     "move": "Nf3",
+     "score": {
+      "cp": 35
+     },
+     "ep": 0.532,
+     "depth": 20
+    },
+    {
+     "move": "Nc3",
+     "score": {
+      "cp": 31
+     },
+     "ep": 0.529,
+     "depth": 20
+    },
+    {
+     "move": "Ne2",
+     "score": {
+      "cp": 27
+     },
+     "ep": 0.525,
+     "depth": 20
+    },
+    {
+     "move": "c3",
+     "score": {
+      "cp": 25
+     },
+     "ep": 0.523,
+     "depth": 20
+    },
+    {
+     "move": "d4",
+     "score": {
+      "cp": 21
+     },
+     "ep": 0.519,
+     "depth": 20
+    },
+    {
+     "move": "Be2",
+     "score": {
+      "cp": 13
+     },
+     "ep": 0.512,
+     "depth": 20
+    },
+    {
+     "move": "c4",
+     "score": {
+      "cp": 13
+     },
+     "ep": 0.512,
+     "depth": 20
+    },
+    {
+     "move": "h3",
+     "score": {
+      "cp": 13
+     },
+     "ep": 0.512,
+     "depth": 20
+    },
+    {
+     "move": "a4",
+     "score": {
+      "cp": 3
+     },
+     "ep": 0.503,
+     "depth": 20
+    },
+    {
+     "move": "g3",
+     "score": {
+      "cp": 0
+     },
+     "ep": 0.5,
+     "depth": 20
+    },
+    {
+     "move": "d3",
+     "score": {
+      "cp": 0
+     },
+     "ep": 0.5,
+     "depth": 20
+    },
+    {
+     "move": "Bc4",
+     "score": {
+      "cp": -1
+     },
+     "ep": 0.499,
+     "depth": 20
+    },
+    {
+     "move": "Na3",
+     "score": {
+      "cp": -4
+     },
+     "ep": 0.496,
+     "depth": 20
+    },
+    {
+     "move": "f4",
+     "score": {
+      "cp": -6
+     },
+     "ep": 0.494,
+     "depth": 19
+    },
+    {
+     "move": "b3",
+     "score": {
+      "cp": -7
+     },
+     "ep": 0.494,
+     "depth": 19
+    },
+    {
+     "move": "Bb5",
+     "score": {
+      "cp": -12
+     },
+     "ep": 0.489,
+     "depth": 19
+    }
+   ],
+   "accepted": [
+    [
+     "g1f3",
+     "b1c3",
+     "g1e2",
+     "f1e2",
+     "f1c4",
+     "b1a3",
+     "f1b5"
+    ]
+   ]
+  },
+  {
+   "id": "u4-1qmae1",
+   "t": "line",
+   "fen": "rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+   "verdict": "ok",
+   "notes": [
+    "needs centre: d4"
+   ],
+   "claim": [
+    "d2d4"
+   ],
+   "lines": [
+    {
+     "move": "d4",
+     "score": {
+      "cp": 35
+     },
+     "ep": 0.532,
+     "depth": 20
+    },
+    {
+     "move": "Nc3",
+     "score": {
+      "cp": 29
+     },
+     "ep": 0.527,
+     "depth": 20
+    },
+    {
+     "move": "Nf3",
+     "score": {
+      "cp": 20
+     },
+     "ep": 0.518,
+     "depth": 20
+    },
+    {
+     "move": "c3",
+     "score": {
+      "cp": 14
+     },
+     "ep": 0.513,
+     "depth": 20
+    },
+    {
+     "move": "h3",
+     "score": {
+      "cp": 12
+     },
+     "ep": 0.511,
+     "depth": 20
+    },
+    {
+     "move": "c4",
+     "score": {
+      "cp": 0
+     },
+     "ep": 0.5,
+     "depth": 20
+    },
+    {
+     "move": "Be2",
+     "score": {
+      "cp": 0
+     },
+     "ep": 0.5,
+     "depth": 20
+    },
+    {
+     "move": "d3",
+     "score": {
+      "cp": -1
+     },
+     "ep": 0.499,
+     "depth": 20
+    },
+    {
+     "move": "g3",
+     "score": {
+      "cp": -3
+     },
+     "ep": 0.497,
+     "depth": 20
+    },
+    {
+     "move": "a3",
+     "score": {
+      "cp": -4
+     },
+     "ep": 0.496,
+     "depth": 20
+    },
+    {
+     "move": "Qe2",
+     "score": {
+      "cp": -7
+     },
+     "ep": 0.494,
+     "depth": 20
+    },
+    {
+     "move": "Bb5",
+     "score": {
+      "cp": -17
+     },
+     "ep": 0.484,
+     "depth": 20
+    },
+    {
+     "move": "Bb5",
+     "score": {
+      "cp": -19
+     },
+     "ep": 0.483,
+     "depth": 19
+    },
+    {
+     "move": "h4",
+     "score": {
+      "cp": -19
+     },
+     "ep": 0.483,
+     "depth": 19
+    },
+    {
+     "move": "Bd3",
+     "score": {
+      "cp": -20
+     },
+     "ep": 0.482,
+     "depth": 19
+    },
+    {
+     "move": "b3",
+     "score": {
+      "cp": -22
+     },
+     "ep": 0.48,
+     "depth": 19
+    }
+   ],
+   "accepted": [
+    [
+     "d2d4"
+    ]
+   ]
+  },
+  {
+   "id": "u4-z3kzq4",
+   "t": "line",
+   "fen": "rnbqkbnr/pp1ppppp/2p5/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+   "verdict": "ok",
+   "notes": [
+    "needs centre: d4 e5"
+   ],
+   "claim": [
+    "d2d4"
+   ],
+   "lines": [
+    {
+     "move": "d4",
+     "score": {
+      "cp": 44
+     },
+     "ep": 0.54,
+     "depth": 20
+    },
+    {
+     "move": "Nc3",
+     "score": {
+      "cp": 30
+     },
+     "ep": 0.528,
+     "depth": 20
+    },
+    {
+     "move": "Nf3",
+     "score": {
+      "cp": 29
+     },
+     "ep": 0.527,
+     "depth": 20
+    },
+    {
+     "move": "c3",
+     "score": {
+      "cp": 24
+     },
+     "ep": 0.522,
+     "depth": 20
+    },
+    {
+     "move": "c4",
+     "score": {
+      "cp": 21
+     },
+     "ep": 0.519,
+     "depth": 19
+    },
+    {
+     "move": "f3",
+     "score": {
+      "cp": 21
+     },
+     "ep": 0.519,
+     "depth": 19
+    },
+    {
+     "move": "d3",
+     "score": {
+      "cp": 21
+     },
+     "ep": 0.519,
+     "depth": 19
+    },
+    {
+     "move": "Be2",
+     "score": {
+      "cp": 17
+     },
+     "ep": 0.516,
+     "depth": 19
+    },
+    {
+     "move": "h3",
+     "score": {
+      "cp": 16
+     },
+     "ep": 0.515,
+     "depth": 19
+    },
+    {
+     "move": "a3",
+     "score": {
+      "cp": 15
+     },
+     "ep": 0.514,
+     "depth": 19
+    },
+    {
+     "move": "f4",
+     "score": {
+      "cp": 10
+     },
+     "ep": 0.509,
+     "depth": 19
+    },
+    {
+     "move": "e5",
+     "score": {
+      "cp": 0
+     },
+     "ep": 0.5,
+     "depth": 19
+    },
+    {
+     "move": "h4",
+     "score": {
+      "cp": -1
+     },
+     "ep": 0.499,
+     "depth": 19
+    },
+    {
+     "move": "Na3",
+     "score": {
+      "cp": -2
+     },
+     "ep": 0.498,
+     "depth": 19
+    },
+    {
+     "move": "Ne2",
+     "score": {
+      "cp": -3
+     },
+     "ep": 0.497,
+     "depth": 19
+    },
+    {
+     "move": "Qe2",
+     "score": {
+      "cp": -10
+     },
+     "ep": 0.491,
+     "depth": 19
+    }
+   ],
+   "accepted": [
+    [
+     "d2d4",
+     "e4e5"
+    ]
+   ]
+  },
+  {
+   "id": "u4-pawli0",
+   "t": "line",
+   "fen": "rnbqkbnr/ppp2ppp/3p4/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3",
+   "verdict": "ok",
+   "notes": [
+    "needs centre: d4"
+   ],
+   "claim": [
+    "d2d4"
+   ],
+   "lines": [
+    {
+     "move": "d4",
+     "score": {
+      "cp": 56
+     },
+     "ep": 0.551,
+     "depth": 21
+    },
+    {
+     "move": "Bc4",
+     "score": {
+      "cp": 36
+     },
+     "ep": 0.533,
+     "depth": 21
+    },
+    {
+     "move": "a4",
+     "score": {
+      "cp": 27
+     },
+     "ep": 0.525,
+     "depth": 21
+    },
+    {
+     "move": "h3",
+     "score": {
+      "cp": 26
+     },
+     "ep": 0.524,
+     "depth": 21
+    },
+    {
+     "move": "Nc3",
+     "score": {
+      "cp": 25
+     },
+     "ep": 0.523,
+     "depth": 21
+    },
+    {
+     "move": "c3",
+     "score": {
+      "cp": 24
+     },
+     "ep": 0.522,
+     "depth": 21
+    },
+    {
+     "move": "a3",
+     "score": {
+      "cp": 21
+     },
+     "ep": 0.519,
+     "depth": 21
+    },
+    {
+     "move": "Be2",
+     "score": {
+      "cp": 16
+     },
+     "ep": 0.515,
+     "depth": 21
+    },
+    {
+     "move": "Bd3",
+     "score": {
+      "cp": 14
+     },
+     "ep": 0.513,
+     "depth": 21
+    },
+    {
+     "move": "Bb5+",
+     "score": {
+      "cp": 14
+     },
+     "ep": 0.513,
+     "depth": 21
+    },
+    {
+     "move": "c4",
+     "score": {
+      "cp": 10
+     },
+     "ep": 0.509,
+     "depth": 21
+    },
+    {
+     "move": "d3",
+     "score": {
+      "cp": 8
+     },
+     "ep": 0.507,
+     "depth": 21
+    },
+    {
+     "move": "g3",
+     "score": {
+      "cp": 7
+     },
+     "ep": 0.506,
+     "depth": 21
+    },
+    {
+     "move": "h4",
+     "score": {
+      "cp": -20
+     },
+     "ep": 0.482,
+     "depth": 21
+    },
+    {
+     "move": "b3",
+     "score": {
+      "cp": -22
+     },
+     "ep": 0.48,
+     "depth": 21
+    },
+    {
+     "move": "Na3",
+     "score": {
+      "cp": -25
+     },
+     "ep": 0.477,
+     "depth": 21
+    }
+   ],
+   "accepted": [
+    [
+     "d2d4"
+    ]
+   ]
+  },
+  {
+   "id": "u4-1r8ufj",
+   "t": "line",
+   "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+   "verdict": "ok",
+   "notes": [
+    "needs guard:e4,piece: Nc3"
+   ],
+   "claim": [
+    "b1c3"
+   ],
+   "lines": [
+    {
+     "move": "Nxe5",
+     "score": {
+      "cp": 43
+     },
+     "ep": 0.539,
+     "depth": 20
+    },
+    {
+     "move": "d4",
+     "score": {
+      "cp": 25
+     },
+     "ep": 0.523,
+     "depth": 20
+    },
+    {
+     "move": "Nc3",
+     "score": {
+      "cp": 12
+     },
+     "ep": 0.511,
+     "depth": 20
+    },
+    {
+     "move": "Be2",
+     "score": {
+      "cp": -2
+     },
+     "ep": 0.498,
+     "depth": 20
+    },
+    {
+     "move": "d3",
+     "score": {
+      "cp": -11
+     },
+     "ep": 0.49,
+     "depth": 20
+    },
+    {
+     "move": "g3",
+     "score": {
+      "cp": -12
+     },
+     "ep": 0.489,
+     "depth": 20
+    },
+    {
+     "move": "h3",
+     "score": {
+      "cp": -17
+     },
+     "ep": 0.484,
+     "depth": 20
+    },
+    {
+     "move": "c3",
+     "score": {
+      "cp": -18
+     },
+     "ep": 0.483,
+     "depth": 20
+    },
+    {
+     "move": "a3",
+     "score": {
+      "cp": -23
+     },
+     "ep": 0.479,
+     "depth": 20
+    },
+    {
+     "move": "a4",
+     "score": {
+      "cp": -35
+     },
+     "ep": 0.468,
+     "depth": 20
+    },
+    {
+     "move": "Bc4",
+     "score": {
+      "cp": -41
+     },
+     "ep": 0.462,
+     "depth": 20
+    },
+    {
+     "move": "h4",
+     "score": {
+      "cp": -45
+     },
+     "ep": 0.459,
+     "depth": 19
+    },
+    {
+     "move": "h4",
+     "score": {
+      "cp": -45
+     },
+     "ep": 0.459,
+     "depth": 19
+    },
+    {
+     "move": "Qe2",
+     "score": {
+      "cp": -45
+     },
+     "ep": 0.459,
+     "depth": 19
+    },
+    {
+     "move": "c4",
+     "score": {
+      "cp": -55
+     },
+     "ep": 0.45,
+     "depth": 19
+    },
+    {
+     "move": "Bd3",
+     "score": {
+      "cp": -61
+     },
+     "ep": 0.444,
+     "depth": 19
+    }
+   ],
+   "accepted": [
+    [
+     "b1c3"
+    ]
+   ]
+  }
+ ]
+}

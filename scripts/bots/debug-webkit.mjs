@@ -1,0 +1,18 @@
+import { webkit, chromium } from '@playwright/test';
+const type = process.argv[2] === 'chromium' ? chromium : webkit;
+const b = await type.launch();
+const p = await (await b.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
+p.on('console', (m) => console.log('console', m.type(), m.text().slice(0, 300)));
+p.on('pageerror', (e) => console.log('pageerror', String(e).slice(0, 300)));
+p.on('requestfailed', (r) => console.log('reqfail', r.url(), r.failure()?.errorText));
+await p.goto('http://127.0.0.1:4173/play');
+await p.evaluate(() => localStorage.clear());
+await p.reload();
+await p.getByTestId('bot-nell').click();
+await p.getByTestId('side-black').click();
+await p.getByTestId('tc-none').click();
+await p.getByTestId('play-start').click();
+await p.waitForTimeout(25000);
+console.log('moves', await p.locator('[data-testid=play-moves] .mv').count());
+console.log('err', await p.locator('.err').allTextContents(), await p.locator('.loading').allTextContents());
+await b.close();

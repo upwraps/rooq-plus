@@ -1,0 +1,21 @@
+{
+ "lesson": "e-philidor",
+ "title": "The Philidor position",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "e-r78oil",
+   "t": "play",
+   "fen": "4k3/R7/7r/3KP3/8/8/8/8 b - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "tablebase: draw, dtz 0, dtm 0",
+    "moves that lose: Rh5 Rh8 Ra6 Rc6 Re6 Rh7 Rd6+ Rf6; holding moves: Rh1 Rh2 Rh3 Rh4 Rb6 Rg6 Kd8 Kf8"
+   ]
+  }
+ ]
+}

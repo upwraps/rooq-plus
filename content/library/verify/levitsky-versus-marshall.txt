@@ -1,0 +1,112 @@
+{{Short description|Famous chess game played in 1912}}
+[[File:Levitsky vs Marshall, 1912.gif|thumb|upright=1.3|Game animation]]
+'''Levitsky versus Marshall'''<ref name="chesshistory">{{Harvnb|Winter|2012}}</ref><ref name="ChessGames">{{Harvnb|ChessGames|1912}}</ref>, also known as the '''Gold Coins Game''', is a [[Chess|chess game]] that was played in Breslau (now [[Wrocław]]) on July 20, 1912, during the master's tournament of the [[DSB Congress]], between the Russian master [[Stepan Levitsky]] and the leading American player of the time, [[Frank Marshall (chess player)|Frank Marshall]]. It is famous for Marshall's remarkable winning move 23...Qg3!!, placing the queen ''{{chessgloss|en prise}}'' three different ways but leaving White with no defence. Levitsky resigned in response to this move. According to legend, after Marshall's winning move, gold coins were tossed onto the board by spectators,<ref name="Schiller1">{{Harvnb|Schiller|2006|p=237}}</ref><ref name="CL4K1">{{Harvnb|Tamburro|2008|p=10}}</ref> although this has been contested by other accounts, including by Marshall's wife who was present at the time. 
+
+==Game summary==
+After the game started with the [[French Defence]] with the addition of Marshall’s own variation to the opening (known as the French Defence, Marshall Variation), Levitsky made some suboptimal moves, and then a big mistake allowing Marshall to win a {{chessgloss|piece}}. Levitsky tried to counterattack with Rc5,<ref name="CL4K2">{{Harvnb|Tamburro|2008|p=11}}</ref> but Marshall's winning move put his [[Queen (chess)|queen]]—his most valuable piece—on a square where it could be captured by three of Levitsky's pieces. Legend says that this move immediately triggered a shower of gold.<ref name="Schiller1" />
+
+===The "shower of gold"===
+It is unclear whether the legend that the winning queen move triggered a shower of gold coins is true. Marshall insisted that "the spectators ... threw gold pieces on [his] board at the conclusion of [his] brilliant win over Levitsky",<ref name="chesshistory" /> but [[Israel Horowitz]] reported that "Marshall's wife, Caroline, disclaims even a shower of pennies."<ref>{{Harvnb|Horowitz|1971|pp=62–63}}</ref><ref name="Chess for Dummies">{{Harvnb|Eade|2005|pp=17–32}}</ref> [[Eric Schiller]] wrote, "others say they were just paying off their wagers."<ref name="Schiller1" />
+
+==The game==
+{{AN chess|pos=section}}
+White: Stepan Levitsky {{pad|2}} Black: Frank Marshall {{pad|2}} [[Chess opening|Opening]]: French Defence (''[[Encyclopedia of Chess Openings|ECO]]'' C10) <br />
+Tournament: DSB Congress XVIII 1912<ref name="CL4K1"/>
+
+'''1. d4 e6 2. e4 d5 3. Nc3 c5{{chesspunc|?!}}'''
+:A theoretically suspect line, favored by Marshall at the time but now largely abandoned. White should play 4.exd5 exd5 5.dxc5 d4 6.Ne4, and Black will struggle to regain the pawn.<ref>''Nunn's Chess Openings'', p.272 (1999)</ref> But Levitsky's 4.Nf3 is reasonable.
+
+'''4. Nf3 Nc6 5. exd5 exd5 6. Be2 Nf6 7. 0-0 Be7'''
+:Levitsky's idea is to make the black bishop move again.<ref name="CL4K1" />
+
+'''8. Bg5 0-0 9. dxc5 Be6 10. Nd4 Bxc5 11. Nxe6'''
+:Pete Tamburro is highly critical of this move, which exchanges the knight for the bishop, saying, "Marshall has an open line for his king rook, and he will threaten e5 with a beautiful {{chessgloss|center}}."<ref name="CL4K1" />
+
+'''11... fxe6 12. Bg4 Qd6 13. Bh3 Rae8 14. Qd2 Bb4'''
+:Black [[Pin (chess)|pins]] the knight to White's queen.
+
+'''15. Bxf6 Rxf6 16. Rad1 Qc5'''
+:Increasing the pressure on c3. Levitsky "figures that Black's threatened 17...Bxc3 18.Qxc3 Qxc3 would give him a lost [[endgame (chess)|endgame]] because of the [[Doubled pawn|doubled]] c-pawns, so he decides to make his queen more active [with 17.Qe2]."<ref name="CL4K2" />
+
+'''17. Qe2 Bxc3 18. bxc3 Qxc3'''
+:Black wins a pawn.
+
+'''19. Rxd5'''
+:White regains his pawn, because of the pin on the e-pawn by White's queen (if 19...exd5{{chesspunc|??}} then mate follows: 20.Qxe8+ Rf8 21.Be6+ Kh8 22.Qxf8{{chessAN|#}}).
+
+'''19... Nd4 20. Qh5{{chesspunc|?}}'''
+:A better choice would have been 20.Qe4 Rf4 21.Qe5 h6.<ref name="CL4K2" />
+
+'''20... Ref8'''
+:Marshall doubles his rooks on the f-{{chessgloss|file}}, and, because he has removed the pin on his pawn, threatens 21...exd5. He also threatens 21...Rxf2 because 22.Rxf2?? would allow 22...Qe1+ 23.Rf1 Qxf1#.
+
+'''21. Re5'''
+:Levitsky moves his rook to a safe square and defends e1, but Tamburro notes that 21...Rxf2 was still possible because 22.Rxf2 loses to 22...Qa1+. Marshall, however, "has a greater treat in store".<ref name="CL4K2" />
+
+'''21... Rh6 22. Qg5'''
+:The placement of the queen means White's g2-pawn is [[Overloading (chess)|overloaded]] with preventing the knight [[Fork (chess)|fork]] 22...Nf3+ and defending the bishop, so Marshall wins a piece with his next move.
+
+{{Chess diagram
+ |floatright
+ | 
+ |  |  |  |  |  |rd|kd|  
+ |pd|pd| | | | |pd|pd
+ |  |  |  |  |pd|  |  |  
+ |  |  |rl|  |  |  |ql|  
+ |  |  |  |nd|  |  |  |  
+ |  |  |  |  |  |  |qd|rd
+ |pl|  |pl|  |  |pl|pl|pl
+ |  |  |  |  |  |rl|kl| 
+ |Position after 23....Qg3!!
+}}
+'''22... Rxh3{{chesspunc|!}} 23. Rc5 Qg3{{chesspunc|!!}}''' (diagram)
+:Black moves his queen where it may be captured three ways. Some annotators have given this move three exclamation marks ("!!!").<ref name="CL4K3">{{Harvnb|Tamburro|2008|p=31}}</ref> [[Tim Krabbé]] considers it the third-most stunning move of all time.<ref>{{Harvnb|Krabbé|1998|p=11}}</ref> 
+
+:In his book ''The Joys of Chess'', German writer Christian Hesse took an iconoclastic view, describing 23...Qg3 as "the most... overrated move in the whole history of chess". He pointed out that while 23...Qg3 was indeed the strongest move on the board, a normal queen move such as 23...Qb4 would also leave Black a piece up with an easily winning position, since White cannot capture the rook without losing the queen to ...Nf3+. The main advantage of 23...Qg3 over other queen moves is that it forces an immediate queen exchange. He also noted that once he had thought of it, 23...Qg3 did not require any particularly deep calculation on Marshall's part since the tactics involved are fairly simple, and that similar moves had been seen in earlier games such as Tietz-Maader, Karlsbad 1896, N.N.-Caro, Berlin 1898 and Fox-Bauer, Antwerp 1901.<ref>{{cite web |last=Hesse |first=Christian |date=13 September 2013 |title=Joys of Chess – the most over-rated move (excerpt from Hesse's 2011 book ''The Joys of Chess'') |url=https://en.chessbase.com/post/joys-of-chess-the-most-over-rated-move |website=chessbase.com |location=Germany |publisher=ChessBase |access-date=6 June 2026}}</ref>
+
+:Black threatens ...Qxh2#. All three ways of capturing the queen lose, and other escape attempts fail as well:
+:*24.hxg3 Ne2#
+:*24.fxg3 Ne2+ 25.Kh1 Rxf1# (a [[Back-rank checkmate|back-rank mate]])
+:*any move by White's rook on f1 loses to 24...Qxh2+ 25.Kf1 Qh1#
+:*24.f4 (or 24.f3) Ne2+ 25.Kh1 Qxh2#
+:*24.Qe5 Nf3+ 25.Kh1 Rxh2#
+:*24.Qxg3 (relatively best) Ne2+ 25.Kh1 Nxg3+ 26.Kg1 (if 26.fxg3 Rxf1#) Nxf1 27.gxh3 Nd2 with an easily won endgame, or 26...Ne2+ 27.Kh1 followed by moving the rook on h3 away.
+ 
+'''0–1'''
+:Levitsky [[Rules of chess#Resigning|resigned]].
+{{clear}}
+
+==See also==
+*[[List of chess games]]
+
+==References==
+{{Reflist|30em}}
+
+'''Bibliography'''
+*{{citation|last=Eade|first=James|title=Chess For Dummies|publisher=Wiley Publishing, inc.|isbn=978-1-118-01695-4|url=https://books.google.com/books?id=DRvtjAQ2jCEC|year=2005|access-date=January 2, 2012}}
+*{{Citation
+|last=Horowitz|first=I. A.|authorlink=I. A. Horowitz
+|year=1971
+|title=All About Chess
+|publisher=Collier Books
+|isbn=978-0-02-554110-8
+}}
+*{{Citation
+|last=Schiller|first=Eric|authorlink=Eric Schiller
+|year=2006
+|title=The Big Book of Chess
+|publisher=[[Cardoza Publishing]]
+|isbn=1-58042-133-4
+}}
+*{{citation|last=Tamburro|first=Pete|title=At the Movies|magazine=Chess Life For Kids|publisher=[[United States Chess Federation]]|date=June 2008|access-date=January 2, 2012|url=http://main.uschess.org/content/view/8624/491}}
+*{{cite web |url=http://www.chessgames.com/perl/chessgame?gid=1094915 |title=Stefan Levitsky vs. Frank James Marshall, Breslau (1912) |website=[[Chessgames.com]] |access-date=January 2, 2012 |ref={{Harvid|ChessGames|1912}} }}
+*{{cite web|url=http://www.chesshistory.com/winter/extra/marshall1.html|last=Winter|first=Edward|title=Marshall's 'Gold Coins' Game by Edward Winter|date=January 1, 2012|access-date=January 2, 2012}}
+*{{cite web|url=http://timkr.home.xs4all.nl/chess/fant100.htm#3 |title=The 110 Most Fantastic Moves Ever Played, part 11: The top ten. |last=Krabbé |first=Tim |authorlink=Tim Krabbé |date=November 20, 1998 |access-date=January 2, 2012 }}
+
+
+<!--- Categories --->
+[[Category:Chess games]]
+[[Category:1912 in chess]]
+[[Category:1912 in Poland]]
+[[Category:History of Wrocław]]
+[[Category:July 1912 sports events in Europe]]

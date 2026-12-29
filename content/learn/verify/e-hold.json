@@ -1,0 +1,21 @@
+{
+ "lesson": "e-hold",
+ "title": "King against king and pawn",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "e-1v7ikg",
+   "t": "play",
+   "fen": "4k3/8/8/4K3/4P3/8/8/8 b - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "tablebase: draw, dtz 0, dtm 0",
+    "moves that lose: Kd7 Kf7 Kf8 Kd8; holding moves: Ke7"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+/* Rooq tokens: Black + gold (docs/handoffs/2026-11-18-studio.md). Desktop only.
+   Every colour token here is Black + gold's value of a token in src/lib/theme.ts; other themes and accents set all of
+   them on the root element (test/theme.test.ts keeps the two the same). */
+:root {
+  /* surfaces */
+  --c0: #0c0b0a;
+  --c1: #1a1816;
+  --c2: #24211d;
+  --c3: #312d28;
+  --hov: #201d1a;
+  /* hover on the page itself (sidebar, top bar): the panel colour */
+  --hov0: #1a1816;
+  --hl: #2e2a26;
+  --hl2: #45403a;
+  /* text (warm, never neutral grey) */
+  --t1: #f5efe6;
+  --t2: #ebe3d6;
+  --t3: #ddd2c2;
+  /* placeholders: clearly not typed text, still warm */
+  --ph: color-mix(in srgb, var(--t1) 62%, var(--c1));
+  /* accent */
+  --acc: #cfa84e;
+  --accH: #d9b664;
+  --accP: #b8923a;
+  --accT: rgba(207, 168, 78, 0.14);
+  --accR: rgba(207, 168, 78, 0.5);
+  --accOn: #17120a;
+  --acc-halo: rgba(224, 182, 74, 0.25);
+  --wine: #b5485c;
+  --wineT: rgba(181, 72, 92, 0.16);
+  /* focus ring and the one selected style: a fill in the accent tint, no ring, no border */
+  --ring: rgba(245, 239, 230, 0.6);
+  --sel-bg: #ece4d6;
+  --sel-fg: #15110c;
+  --sel-ring: 0 0 0 0 transparent;
+  /* the eval graph's field, its dots' edge and middle line; other players' avatars; scrollbar thumbs; overlays */
+  --graph: #12100e;
+  --graph-ring: #151312;
+  --graph-mid: rgba(207, 168, 78, 0.55);
+  --av: #3a342d;
+  --thumb: rgba(245, 239, 230, 0.14);
+  --thumb2: rgba(245, 239, 230, 0.16);
+  --wash: rgba(245, 239, 230, 0.1);
+  --dim: rgba(8, 7, 6, 0.6);
+  --veil: rgba(12, 11, 10, 0.45);
+  /* one control height everywhere: buttons, groups, segmented controls, chips, inputs */
+  --ctl: 40px;
+  /* one shape rule: groups get one rounded outer border and thin dividers inside */
+  --div: var(--hl2);
+  --shadow: none;
+  /* radii */
+  --r: 12px;
+  --rc: 8px;
+  /* shell */
+  --sb: 232px;
+  --top: 60px;
+  /* the board on Home's play and daily puzzle panels and on the puzzle hub: one size, from the window height */
+  --hb: min(clamp(260px, calc((100vh - var(--top)) * 0.42), 380px), calc((min(100vw - var(--sb) - 48px, 1600px) - 20px) / 2 - 280px));
+}
+/* the board inside is the panel less its two border lines: a whole number of pixels per square */
+@supports (width: round(down, 10px, 8px)) {
+  :root { --hb: calc(round(down, min(clamp(260px, calc((100vh - var(--top)) * 0.42), 380px), calc((min(100vw - var(--sb) - 48px, 1600px) - 20px) / 2 - 280px)), 8px) + 2px); }
+}
+:root {
+
+  /* names older components use */
+  --page: var(--c0);
+  --surface: var(--c1);
+  --surface-2: var(--c2);
+  --surface-3: var(--c3);
+  --menu: #11100e;
+  --hairline: var(--hl);
+  --hairline-strong: var(--hl2);
+  --text: var(--t1);
+  --accent: var(--acc);
+  --accent-soft: var(--accT);
+  --glow: 0 0 0 1px var(--hl2);
+  --good: #79a85e;
+  --interesting: #c9b28a;
+  --dubious: #e3914a;
+  --mistake: #d97767;
+  --blunder: #c9424f;
+  --radius-panel: var(--r);
+  --radius-control: var(--rc);
+  --nav-h: 0px;
+  --font: 'Instrument Sans Variable', 'Instrument Sans', system-ui, sans-serif;
+  --mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+  --safe-top: 0px;
+  --safe-bottom: 0px;
+  --safe-left: 0px;
+  --safe-right: 0px;
+  color-scheme: dark;
+}
+@media (max-width: 1360px) { :root { --sb: 208px; } }
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--c0);
+  color: var(--t1);
+  font: 450 14px/1.45 var(--font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overscroll-behavior: none;
+  min-width: 1100px;
+}
+body {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  overflow: hidden;
+}
+input, textarea, .selectable { user-select: text; -webkit-user-select: text; }
+input::placeholder, textarea::placeholder { color: var(--ph) !important; opacity: 1; }
+input:focus-visible, textarea:focus-visible { outline: none; }
+button { font: inherit; color: inherit; }
+a { color: inherit; }
+/* the tight tracking closed up the word space in titles ("Theboard"): the space gets its width back */
+h1, h2, h3, h4 { font-weight: 600; letter-spacing: -0.01em; word-spacing: 0.08em; margin: 0; }
+p { margin: 0; }
+.tabular { font-variant-numeric: tabular-nums; }
+.mono-num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.squircle { border-radius: var(--r); }
+
+/* panels */
+.panel { background: var(--c1); border: 1px solid var(--hl); border-radius: var(--r); box-shadow: var(--shadow); }
+/* Board in a panel, one pattern for every board that sits flush in a panel (Home, Learn hero, Puzzles hub, every
+   game column): the panel's own rounded corner clips the board (.bip-panel: overflow hidden), the board's corners are
+   square (--board-r: 0), no line beside it, and no panel background shows: the board's box (.bip) is a whole multiple
+   of 8 px, so its squares fill it at DPR 1 and 2. */
+.bip-panel, .gs-col { overflow: hidden; --board-r: 0px; }
+.bip { flex: none; height: 100%; aspect-ratio: 1; overflow: hidden; border: 0; --board-r: 0px; }
+.ph { display: flex; align-items: center; gap: 10px; height: 52px; padding: 0 16px; border-bottom: 1px solid var(--hl); flex: none; }
+.ph h2 { font-size: 16.5px; font-weight: 650; letter-spacing: -0.01em; }
+.ph .more { margin-left: auto; color: var(--t2); font-size: 13px; font-weight: 500; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; background: none; border: 0; cursor: pointer; padding: 6px 0; }
+.ph .more:hover { color: var(--t1); }
+.ph .more svg { width: 15px; height: 15px; }
+
+/* buttons */
+.btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: var(--ctl);
+  padding: 0 15px;
+  border-radius: var(--rc);
+  font-weight: 600;
+  font-size: 14px;
+  border: 1px solid var(--hl2);
+  background: var(--c2);
+  color: var(--t1);
+  cursor: pointer;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: opacity 120ms ease;
+}
+.btn:hover { background: var(--c3); }
+.btn:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+.btn.primary { background: var(--acc); border-color: var(--acc); color: var(--accOn); }
+.btn.primary:hover { background: var(--accH); border-color: var(--accH); }
+.btn.primary:active { background: var(--accP); }
+.btn.ghost { background: transparent; border-color: transparent; color: var(--t2); }
+.btn.ghost:hover { background: var(--c2); color: var(--t1); }
+/* one control height everywhere: .lg is kept as a name only */
+.btn.lg { height: var(--ctl); font-size: 14px; }
+.btn.small { height: 30px; padding: 0 11px; font-size: 13px; }
+/* disabled: no fill and a hairline, the text stays readable (never grey, never olive gold) */
+.btn:disabled, .btn.primary:disabled { opacity: 1; cursor: default; background: transparent; border-color: var(--hl2); color: var(--t1); font-weight: 500; }
+.btn:disabled svg { opacity: 1; }
+.btn svg { width: 17px; height: 17px; flex: none; }
+
+.icon-btn {
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--rc);
+  display: inline-grid;
+  place-items: center;
+  cursor: pointer;
+  color: var(--t2);
+  flex: none;
+}
+.icon-btn:hover { background: var(--c2); color: var(--t1); }
+.icon-btn:focus-visible { outline: 2px solid var(--ring); outline-offset: 1px; }
+.icon-btn:disabled { opacity: 0.3; cursor: default; background: transparent; }
+.icon-btn svg { width: 19px; height: 19px; }
+
+/*
+ * One shape: a group of related buttons (segmented control, button group, chips) is one container with one rounded
+ * outer border and thin dividers between the items. Items have no border of their own; hover and selected only change the fill.
+ */
+.seg, .group { display: flex; background: var(--c2); border: 1px solid var(--div); border-radius: var(--rc); padding: 0; gap: 0; overflow: hidden; }
+.seg button, .group > button, .group > a { appearance: none; border: 0; border-left: 1px solid var(--div); border-radius: 0; background: transparent; flex: 1; height: calc(var(--ctl) - 2px); padding: 0 12px; font-size: 14px; font-weight: 600; color: var(--t1); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; white-space: nowrap; text-decoration: none; }
+.group > button, .group > a { height: calc(var(--ctl) - 2px); font-size: 14px; padding: 0 16px; }
+.seg button:first-child, .group > :first-child { border-left: 0; }
+.seg button:hover, .group > button:hover, .group > a:hover { background: var(--c3); }
+.seg button.on, .group > button.on { background: var(--sel-bg); color: var(--sel-fg); }
+.seg button:focus-visible, .group > button:focus-visible { outline: 2px solid var(--ring); outline-offset: -2px; }
+.group > button svg, .seg button svg { width: 17px; height: 17px; flex: none; }
+.group > button:disabled { opacity: 1; cursor: default; background: transparent; font-weight: 500; }
+.group > button:disabled svg { opacity: 1; }
+
+/* chips: a grid of one-of-many picks, same rule (the dividers are the 1px gaps over the divider colour) */
+.chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--div); border: 1px solid var(--div); border-radius: var(--rc); overflow: hidden; }
+.chips button { appearance: none; height: calc(var(--ctl) - 2px); border-radius: 0; background: var(--c2); border: 0; font-weight: 600; font-size: 13.5px; color: var(--t1); cursor: pointer; font-variant-numeric: tabular-nums; }
+.chips button:hover { background: var(--c3); }
+.chips button.on { background: var(--sel-bg); color: var(--sel-fg); }
+.chips button:focus-visible { outline: 2px solid var(--ring); outline-offset: -2px; }
+
+/* one selected style for cards and list rows too */
+.is-on { background: var(--sel-bg) !important; color: var(--sel-fg) !important; box-shadow: none !important; }
+
+/* empty states */
+.empty-state { display: grid; justify-items: center; align-content: center; text-align: center; gap: 8px; padding: 28px 20px; }
+.empty-state .ei { display: grid; place-items: center; color: var(--t2); }
+.empty-state .ei svg { width: 24px; height: 24px; }
+.empty-state b { font-weight: 650; font-size: 15px; }
+.empty-state p { color: var(--t2); font-size: 13.5px; max-width: 34ch; }
+.empty-state .acts { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; justify-content: center; }
+
+/* small caps tag */
+.tag { font-size: 12px; font-weight: 600; padding: 4px 7px; border-radius: 5px; background: var(--c3); color: var(--t1); line-height: 1; }
+
+kbd { font: 600 12px/1 var(--font); border: 0; border-radius: 5px; padding: 4px 7px; background: var(--c3); color: var(--t1); }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+/* scrollbars stay out of sight until the pointer is over the thing that scrolls */
+::-webkit-scrollbar-thumb { background: transparent; border-radius: 10px; border: 3px solid transparent; background-clip: padding-box; }
+:hover::-webkit-scrollbar-thumb { background-color: var(--thumb); }
+::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent; }
+/* no arrow buttons at either end, anywhere */
+::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+/* Chromium ignores the ::-webkit-scrollbar rules (and draws arrow buttons) once scrollbar-color/-width are set, so the standard properties are for other browsers only */
+@supports not selector(::-webkit-scrollbar) {
+  * { scrollbar-width: thin; scrollbar-color: transparent transparent; }
+  *:hover { scrollbar-color: var(--thumb2) transparent; }
+}
+
+/* board: highlights from the accent, no blue */
+.board-host .rq-wrap {
+  /* opaque: the from and to squares are one colour on light and dark squares */
+  --rq-last: #cfa955;
+  --rq-selected: rgba(224, 182, 74, 0.2);
+  --rq-dest: rgba(10, 8, 6, 0.36);
+  --rq-dest-hover: rgba(250, 238, 205, 0.38);
+  --rq-premove: rgba(150, 112, 70, 0.6);
+  --rq-premove-dest: rgba(20, 14, 8, 0.26);
+  --rq-check: #b3364a;
+  --rq-focus: var(--t1);
+}
+/* no frame: on game screens the board is flush inside the one panel with the player bars */
+.board-host .rq-wrap { border-radius: 0; box-shadow: none; }
+/* the picked-up piece's square is a gold ring, so it never reads as the last move's fill */
+.board-host .rq-mark.selected, .board-host .rq-mark.last.selected { box-shadow: inset 0 0 0 calc(var(--rq-sq, 64px) * 0.06) rgba(224, 182, 74, 0.95); }
+
+
+/* game screens (play, review, analysis): board column + side panel */
+.gs {
+  --side: clamp(360px, 26vw, 480px);
+  --rows: 114px;
+  --eb: 0px;
+  /* the eval bar's width is kept free on every board screen, so play, review and analysis boards are one size */
+  --b: min(calc(100vh - var(--top) - 40px - var(--rows)), calc(100vw - var(--sb) - var(--side) - 100px), 1040px);
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+  padding: 16px 24px 24px;
+  min-height: 0;
+}
+/* a whole number of pixels per square, so the board fills its column to the pixel (no step beside the player bars) */
+@supports (width: round(down, 10px, 8px)) {
+  /* the panel on a whole even number of pixels too, so the centred board and panel sit on whole pixels (no soft seam) */
+  .gs { --side: round(down, clamp(360px, 26vw, 480px), 2px); --b: round(down, min(calc(100vh - var(--top) - 40px - var(--rows)), calc(100vw - var(--sb) - var(--side) - 100px), 1040px), 8px); }
+}
+/* board column and panel sit together, centred as one group; without an eval bar the group moves right by half its
+   width, so the board stays put when a screen gains or loses the bar */
+.gs.with-eval { --eb: 28px; }
+.gs:not(.with-eval) { padding-left: 52px; }
+/* focus mode: nothing else on screen, so the group is centred exactly */
+.gs.focused:not(.with-eval) { padding-left: 24px; }
+/* one shape: player bar, board (with the eval bar flush at its left) and player bar; no lines beside the board */
+/* focus mode with the panel hidden: the board and clocks alone, centred, as large as the screen allows */
+.gs.bare { --side: 0px; gap: 0; padding-left: 24px; }
+.gs .showp { position: fixed; top: 16px; right: 16px; z-index: 30; }
+.gs-col { width: calc(var(--b) + var(--eb) + 2px); display: flex; flex-direction: column; gap: 0; flex: none; background: var(--c1); border: 1px solid var(--hl); border-radius: var(--r); overflow: hidden; box-shadow: var(--shadow); }
+.gs-col { --pl-h: 56px; }
+.gs-col > .pl { position: relative; z-index: 2; padding: 0 0 0 12px; background: transparent; }
+/* clocks are the right end of the player bar: full height, flush to the edge, divided by one line */
+.gs-col > .pl .clock { height: 100%; font-size: 24px; border-radius: 0; border-left: 1px solid var(--hl); background: transparent; color: var(--t1); min-width: 132px; padding: 0 18px; }
+.gs-col > .pl .clock.on { background: var(--t1); color: var(--c0); }
+.gs-col > .pl .clock.on.low { background: var(--wine); color: #fff; }
+.gs-boardrow { display: flex; gap: 0; }
+.gs-board { width: var(--b); height: var(--b); position: relative; flex: none; }
+.gs-eval { width: var(--eb); flex: none; }
+.gs-side { width: var(--side); height: calc(var(--b) + var(--rows)); display: flex; flex-direction: column; overflow: hidden; flex: none; }
+.gs-nav { display: flex; padding: 12px 12px 8px; border-top: 1px solid var(--hl); flex: none; }
+.gs-nav .btn { height: var(--ctl); padding: 0; flex: 1; }
+.gs-acts { display: flex; gap: 8px; padding: 0 12px 12px; flex: none; }
+.gs-acts .btn, .gs-acts.group > button { flex: 1; padding: 0 8px; }
+/* buttons sized to their words where one label is longer (analysis: "Copy, paste, new") so none is clipped */
+.gs-acts.group.fit > button { flex: 1 1 auto; white-space: nowrap; }
+.clock { margin-left: auto; font: 650 24px/1 var(--font); letter-spacing: 0; height: 44px; min-width: 116px; padding: 0 14px; border-radius: var(--rc); display: flex; align-items: center; justify-content: flex-end; background: var(--c2); border: 0; color: var(--t2); font-variant-numeric: tabular-nums; }
+.clock.on { background: var(--t1); color: var(--c0); border-color: var(--t1); }
+.clock.on.low { background: var(--wine); border-color: var(--wine); color: #fff; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; }
+}
+
+/* a result or state on a row (Won, Lost, Missed, New): words with a coloured dot, never a box that looks like a button */
+.status { display: inline-flex; align-items: center; justify-content: flex-end; gap: 8px; font-size: 14px; font-weight: 650; color: var(--t1); white-space: nowrap; flex: none; min-width: 72px; }
+.status::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--hl2); flex: none; }
+.status.good::before { background: #8fb86a; }
+.status.bad::before { background: #e0707f; }
+.status.new::before { background: var(--acc); }

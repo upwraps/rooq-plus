@@ -1,0 +1,29 @@
+{
+ "lesson": "u0-king",
+ "title": "The king",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u0-sqy5dz",
+   "t": "dests",
+   "fen": "8/8/8/2r5/3K4/8/8/7k w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "rules: d4 reaches c5 d3 e3 e4"
+   ]
+  },
+  {
+   "id": "u0-11pf7y",
+   "t": "dests",
+   "fen": "8/8/8/3k4/8/3K4/8/8 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "rules: d3 reaches c2 c3 d2 e2 e3"
+   ]
+  }
+ ]
+}

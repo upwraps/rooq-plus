@@ -1,0 +1,74 @@
+{
+ "lesson": "u0-knight",
+ "title": "The knight",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u0-1hyot6",
+   "t": "dests",
+   "fen": "7k/8/8/8/3N4/8/8/K7 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "rules: d4 reaches b3 b5 c2 c6 e2 e6 f3 f5"
+   ]
+  },
+  {
+   "id": "u0-1nngyg",
+   "t": "dests",
+   "fen": "k7/8/8/8/8/8/8/K6N w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "rules: h1 reaches f2 g3"
+   ]
+  },
+  {
+   "id": "u0-1r98tg",
+   "t": "dests",
+   "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "rules: g1 reaches f3 h3"
+   ]
+  },
+  {
+   "id": "u0-11u4di",
+   "t": "rule",
+   "fen": "6k1/8/2r5/8/3N4/8/8/K7 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal capture:c6: Nxc6",
+    "Nxc6: tablebase draw before, draw for the other side after"
+   ],
+   "claim": [
+    "d4c6"
+   ],
+   "accepted": [
+    [
+     "d4c6"
+    ]
+   ]
+  },
+  {
+   "id": "u0-19twz8",
+   "t": "rule",
+   "fen": "6k1/8/8/2q5/8/1N6/8/K7 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal capture:c5: Nxc5",
+    "Nxc5: tablebase draw before, draw for the other side after"
+   ],
+   "claim": [
+    "b3c5"
+   ],
+   "accepted": [
+    [
+     "b3c5"
+    ]
+   ]
+  }
+ ]
+}

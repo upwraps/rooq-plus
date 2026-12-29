@@ -1,0 +1,30 @@
+{
+  "name": "rooq",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm -w @rooq/web run dev",
+    "build": "npm -w @rooq/web run build",
+    "test": "vitest run",
+    "test:slow": "SLOW=1 vitest run",
+    "e2e": "playwright test",
+    "check": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0",
+    "@playwright/test": "1.62.1",
+    "jsdom": "^26.0.0",
+    "@types/node": "^22.0.0"
+  },
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PointOfPressure/rooq.git"
+  },
+  "homepage": "https://rooq.sayer.dev"
+}

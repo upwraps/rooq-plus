@@ -1,0 +1,66 @@
+{
+ "lesson": "u0-board",
+ "title": "The board",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u0-1emoz0",
+   "t": "tap",
+   "fen": "4k3/8/8/8/8/8/8/4K3 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "named squares: e4"
+   ]
+  },
+  {
+   "id": "u0-19jvhi",
+   "t": "tap",
+   "fen": "4k3/8/8/8/8/8/8/4K3 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "named squares: c6"
+   ]
+  },
+  {
+   "id": "u0-4egryb",
+   "t": "tap",
+   "fen": "4k3/8/8/8/8/8/8/4K3 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "named squares: h1"
+   ]
+  },
+  {
+   "id": "u0-1xiuil",
+   "t": "tap",
+   "fen": "4k3/8/8/8/8/8/8/4K3 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "named squares: f3"
+   ]
+  },
+  {
+   "id": "u0-o1ec0p",
+   "t": "tap",
+   "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "named squares: e8"
+   ]
+  },
+  {
+   "id": "u0-n148hx",
+   "t": "choose",
+   "fen": "4k3/8/8/8/8/8/8/4K3 w - - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "Light: rule light:a1 is false",
+    "Dark: rule dark:a1 is true"
+   ]
+  }
+ ]
+}

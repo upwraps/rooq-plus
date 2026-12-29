@@ -1,0 +1,14 @@
+{
+  "name": "@rooq/review",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./board": "./src/board.ts"
+  },
+  "dependencies": {
+    "@rooq/rules": "*"
+  },
+  "license": "GPL-3.0-or-later"
+}

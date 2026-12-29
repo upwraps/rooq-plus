@@ -1,0 +1,2225 @@
+{
+ "engine": "Stockfish 17.1",
+ "steps": [
+  {
+   "id": "m-nVdHh",
+   "t": "sprint",
+   "fen": "6k1/p5p1/3ppr1p/4p3/4P2q/2PQ3P/P4PK1/4R2R b - - 0 25",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxf2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-tbo4y",
+   "t": "sprint",
+   "fen": "r3kr2/pp4Q1/6n1/1p2p3/4b1P1/q1P5/P4P1P/3R1RK1 w q - 1 19",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qd7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-EnwM2",
+   "t": "sprint",
+   "fen": "rn3rk1/pb4pp/1p6/6N1/3p1Bq1/2PQ4/PP4PP/R5K1 w - - 0 19",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxh7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-0Jtd7",
+   "t": "sprint",
+   "fen": "r1k4r/pp3Q1p/2b1p3/5p2/2p5/P3P1B1/4q2P/b4RK1 w - - 4 27",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qc7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-eLwgB",
+   "t": "sprint",
+   "fen": "2Q5/p5p1/5kp1/3p4/4p3/1BKn2P1/PP3q1P/2R5 b - - 6 33",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxb2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-i6ml4",
+   "t": "sprint",
+   "fen": "8/1Q6/3B2kp/2P2pnq/3b4/1P4P1/P5K1/4R3 b - - 8 38",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qh3#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-GxLbq",
+   "t": "sprint",
+   "fen": "r1b1k2r/pppp1ppp/2n5/4p3/1bP1P2q/1P6/PB2KPPP/RN1Q1BNR b kq - 0 7",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxe4#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-v8sBd",
+   "t": "sprint",
+   "fen": "r5k1/pp4p1/3p2Q1/2pP4/2P1r2b/1PB1q2P/P5B1/R6K w - - 0 27",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-zvgCL",
+   "t": "sprint",
+   "fen": "3q3k/p4R1p/6p1/8/8/1Q2B3/P3n1PK/b7 b - - 1 27",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qh4#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-LjzEh",
+   "t": "sprint",
+   "fen": "3r1rk1/ppp1b1pp/2n2pq1/3Np3/5n2/1PPP1N2/PBBQ1PPP/R4RK1 b - - 0 16",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-VJXWN",
+   "t": "sprint",
+   "fen": "6k1/pQ1R1ppp/8/5p2/2p3n1/P1P1r3/1PBK2P1/4R2q b - - 1 28",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxe1#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-jDO3t",
+   "t": "sprint",
+   "fen": "r1bq1rk1/ppp4p/2n1p1pQ/8/3p4/P1PB4/2PKNPP1/R6R w - - 0 16",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxh7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-WSjXa",
+   "t": "sprint",
+   "fen": "r1b1r1k1/ppp3bp/3p2p1/4q3/2P1R2P/3p2P1/PP1N4/RN1QKB2 b Q - 0 17",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg3#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-Lpxse",
+   "t": "sprint",
+   "fen": "r2qk1nr/ppp2bp1/3p3p/n7/3NP3/1QN1P3/PP4PP/R4RK1 w kq - 0 13",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxf7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-U9z5S",
+   "t": "sprint",
+   "fen": "r1b2k2/pp2bppp/4p3/8/1B6/8/PP2BPPP/3R2K1 w - - 4 19",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rd8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-ZAKJC",
+   "t": "sprint",
+   "fen": "r4rk1/p1p2pp1/3bp2p/4P1q1/3P1n2/1P2QN2/PB3PPP/R4RK1 b - - 0 18",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-q0DIH",
+   "t": "sprint",
+   "fen": "6k1/5p1p/3Q2p1/3p1q2/P2P4/8/1r3PP1/4RK2 b - - 0 30",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxf2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-ijVnj",
+   "t": "sprint",
+   "fen": "r2qkbnr/ppp4p/2np1pp1/3Q4/2BpP3/8/PPP2PPP/RNB2RK1 w kq - 2 9",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qf7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-BrdUC",
+   "t": "sprint",
+   "fen": "r2q1rk1/ppp1b1pp/3p2n1/3P4/3QbP2/1P4PP/PB4B1/R4RK1 w - - 0 19",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-EZTOQ",
+   "t": "sprint",
+   "fen": "Qrkr4/8/3pP2p/2p1b1p1/8/3n2P1/5P1K/8 w - - 5 41",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qc6#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-9ZwKX",
+   "t": "sprint",
+   "fen": "rn2kbnr/pp4pp/2p1B1b1/4N3/3P1PP1/8/PP1KNq1P/R1BQ3R b kq - 4 13",
+   "verdict": "ok",
+   "notes": [
+    "mates: Bb4#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-kSEed",
+   "t": "sprint",
+   "fen": "5r2/2Q5/1p2pk2/3p1q2/3P4/4P3/PP5P/5rRK w - - 5 39",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qg7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-OEiAI",
+   "t": "sprint",
+   "fen": "6k1/2p2pp1/6qp/8/3Q4/2K1P2P/PrP2PP1/1R5R b - - 0 23",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxc2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-NAlCR",
+   "t": "sprint",
+   "fen": "7r/1pp5/p2p1k2/6p1/P2PB1K1/BP2P2r/1R6/8 b - - 4 33",
+   "verdict": "ok",
+   "notes": [
+    "mates: R8h4#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-gpBW1",
+   "t": "sprint",
+   "fen": "8/pb6/1p6/5N1k/5pp1/5r2/PNR4K/6R1 b - - 3 37",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rh3#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-oJe20",
+   "t": "sprint",
+   "fen": "8/3R1P2/4k2p/4P3/3p1K1P/3P4/2b5/1r6 w - - 3 43",
+   "verdict": "ok",
+   "notes": [
+    "mates: f8=N#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-J8iJy",
+   "t": "sprint",
+   "fen": "8/1r3p2/4p1p1/P5Rp/7P/5qPk/1r3P2/2R1Q1K1 b - - 13 38",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qg2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-kd0Q0",
+   "t": "sprint",
+   "fen": "4rr1k/pb2b1pp/1pq1pN2/n5N1/2P5/P2B4/1B2QPPP/R3R1K1 b - - 0 19",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-VhiN1",
+   "t": "sprint",
+   "fen": "1q2k2r/p2b1pp1/1b6/3P2B1/1P2p3/N7/P3QPPP/R4RK1 b k - 0 20",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxh2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-LAqZw",
+   "t": "sprint",
+   "fen": "rnb2rk1/ppp2p2/7q/3p2P1/3P2n1/3B1RK1/PPP1N1P1/RN1Q4 b - - 0 14",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qh2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-NgbPT",
+   "t": "sprint",
+   "fen": "2r2k1r/7p/p4p2/5b1B/8/1Qq5/P5PP/R3R2K w - - 0 25",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qf7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-GcdNY",
+   "t": "sprint",
+   "fen": "r1b1kb1r/p3pppp/1qpp4/8/N3PBn1/8/PPP2PPP/R2QKB1R b KQkq - 3 9",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxf2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-twa4M",
+   "t": "sprint",
+   "fen": "r1b1k2r/pp1p1ppp/4P3/8/3qn3/1P6/P2N1PPP/2RQKB1R b Kkq - 0 15",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxf2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-2pqwS",
+   "t": "sprint",
+   "fen": "4R3/5ppk/2p5/1p1b2p1/1B6/2P2QKP/5PP1/r6q w - - 4 38",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qh5#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-9X0N3",
+   "t": "sprint",
+   "fen": "3Q4/2p2Np1/4p3/2PpP2k/2qn4/8/5P2/6K1 w - - 0 39",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qg5#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-O4ksk",
+   "t": "sprint",
+   "fen": "r1bq2k1/ppp4p/3p3Q/7N/4rPn1/8/PPP3P1/R1B2K1R w - - 6 19",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qg7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-VJvOj",
+   "t": "sprint",
+   "fen": "6k1/p6p/2B5/PP6/6p1/2P2pr1/1r6/3RKR2 b - - 1 43",
+   "verdict": "ok",
+   "notes": [
+    "mates: Re2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-Wp9tD",
+   "t": "sprint",
+   "fen": "4R3/p4pkp/q5p1/3P4/6N1/b2b3P/5PP1/1rBQ2K1 w - - 4 29",
+   "verdict": "ok",
+   "notes": [
+    "mates: Bh6#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-BoZiw",
+   "t": "sprint",
+   "fen": "6k1/1b3p1p/p3Pp2/2B1PN2/1Pp3P1/P6q/8/3R2K1 w - - 0 38",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rd8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-g40OI",
+   "t": "sprint",
+   "fen": "7R/4pk1p/3p2pP/3P1p2/3B2n1/5Nn1/r7/6K1 w - - 0 31",
+   "verdict": "ok",
+   "notes": [
+    "mates: Ng5#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-4XOU5",
+   "t": "sprint",
+   "fen": "r2q1n2/p1p1kp1p/1p1p1br1/1B1Pp2b/8/5NN1/PPP2PPP/1K1R3R w - - 0 20",
+   "verdict": "ok",
+   "notes": [
+    "mates: Nf5#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-e7dSE",
+   "t": "sprint",
+   "fen": "1r1q3r/1Q3pk1/p2b1n2/2p3B1/2Bn4/2N5/PPb2PPP/R3R1K1 w - - 1 24",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxf7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-qPjZj",
+   "t": "sprint",
+   "fen": "7r/1RP2p2/5k2/1P6/5K2/2r4p/7R/8 b - - 2 47",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rh4#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-UJ1O4",
+   "t": "sprint",
+   "fen": "r2q1k1r/pp2pB1p/2np1np1/8/3bP3/1QN2b2/PP3PP1/R1B1K2R w KQ - 2 13",
+   "verdict": "ok",
+   "notes": [
+    "mates: Bh6#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-DRbE9",
+   "t": "sprint",
+   "fen": "2R5/8/4p3/3kPb2/r2B2p1/2P1K3/8/8 w - - 8 52",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rc5#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-hyseY",
+   "t": "sprint",
+   "fen": "6k1/Q5p1/4Np1p/p1Ppq3/4n3/6P1/5PPK/8 w - - 1 35",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-M4Tj6",
+   "t": "sprint",
+   "fen": "r1bqk2r/pppp1ppp/5n2/4p3/1bPnP3/2NP2P1/PP2NP1P/R1BQKB1R b KQkq - 0 6",
+   "verdict": "ok",
+   "notes": [
+    "mates: Nf3#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-9PFVk",
+   "t": "sprint",
+   "fen": "5rrk/pp5n/2p1p1P1/3n4/3P1P2/8/PPP1N3/2K3RR w - - 1 25",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rxh7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-Lj9Tn",
+   "t": "sprint",
+   "fen": "r1bq1rk1/ppp3p1/1nnp1b1p/3p2N1/2P4P/2N1B3/PP3PP1/RQ2KB1R w KQ - 0 13",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qh7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-SQjmL",
+   "t": "sprint",
+   "fen": "r2qkb1r/4nppp/p2p4/1p2N3/4P3/1BN5/PPP2PPP/R1BbK2R w KQkq - 0 11",
+   "verdict": "ok",
+   "notes": [
+    "mates: Bxf7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-AkpJm",
+   "t": "sprint",
+   "fen": "r1br4/1p3ppk/p1n1N3/3qP3/5BQ1/4b3/PP3PPP/R5K1 w - - 1 19",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-QsJMh",
+   "t": "sprint",
+   "fen": "1R6/2K5/4k1p1/3pp2p/1P6/3r4/8/3q1R2 w - - 0 45",
+   "verdict": "ok",
+   "notes": [
+    "mates: Re8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-BqlPT",
+   "t": "sprint",
+   "fen": "r2qk2r/ppbb1ppp/3p4/1B4N1/3n4/1Q6/PP3PPP/R3K2R w KQkq - 0 13",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxf7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-zHbQ0",
+   "t": "sprint",
+   "fen": "6k1/pp3pp1/7p/8/2Qq3r/P7/1PR2RPP/5K2 b - - 0 30",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qd1#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-VuiDD",
+   "t": "sprint",
+   "fen": "8/5k2/B2pN2p/3npK2/4P3/P7/8/8 b - - 0 46",
+   "verdict": "ok",
+   "notes": [
+    "mates: Ne3#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-c7RSg",
+   "t": "sprint",
+   "fen": "8/pp1r4/2p5/5pk1/8/5K1P/PPRr2P1/2R5 b - - 9 40",
+   "verdict": "ok",
+   "notes": [
+    "mates: R7d3#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-2Re08",
+   "t": "sprint",
+   "fen": "r2q1rk1/pp4pp/1b1p4/3P4/2B3Qn/2B2p1P/PP3PP1/R4RK1 w - - 0 20",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-RgW6q",
+   "t": "sprint",
+   "fen": "r1b1k2r/pppp1ppp/2n5/2q1P1B1/1bP3n1/P4N2/1P1NPPPP/R2QKB1R b KQkq - 0 8",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxf2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-bYIWQ",
+   "t": "sprint",
+   "fen": "2q4k/p6p/1p2rp2/5Bp1/8/2Pn1P1Q/PP1r1P1P/2R3K1 w - - 0 31",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxh7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-c3Odh",
+   "t": "sprint",
+   "fen": "rn2kb1r/pp2pp1p/2p2p2/3b4/B3q3/7Q/PPPPNPPP/R1B1K2R w KQkq - 8 11",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qc8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-1ZY4z",
+   "t": "sprint",
+   "fen": "r3q1k1/pp4pb/2p4p/3pQ1nN/3P4/2B4P/PP3PP1/R5K1 w - - 1 27",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-IWapw",
+   "t": "sprint",
+   "fen": "8/1p4p1/3RR2p/pk6/8/KP5P/1r4r1/8 w - - 0 52",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rd5# Re5#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-x5yfP",
+   "t": "sprint",
+   "fen": "rn1qkb1r/pp2ppp1/1n6/2p1N3/6bP/1BNP4/PPP2P2/R1B1K2R w KQkq - 0 12",
+   "verdict": "ok",
+   "notes": [
+    "mates: Bxf7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-WwlA5",
+   "t": "sprint",
+   "fen": "r1b3k1/pp3r1p/4p3/2p1N3/4Q1P1/2P1P3/Pq3P2/3RK2R b K - 1 23",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxf2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-2Jq1L",
+   "t": "sprint",
+   "fen": "rn2kb1r/pQp1pppp/2q2n2/6N1/4p3/8/PPPP1PPP/RNB1K2R w KQkq - 0 9",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qc8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-PcjOC",
+   "t": "sprint",
+   "fen": "r1b3k1/1p4pp/1Pp3q1/4P3/1Q2p3/P3P1P1/1n2B2P/2K2R2 w - - 0 28",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rf8# Qf8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-6y9uF",
+   "t": "sprint",
+   "fen": "r4rk1/5ppp/p3p3/1pp5/4b1Q1/PP5P/1BPqBPn1/5RK1 w - - 0 25",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-kT5tJ",
+   "t": "sprint",
+   "fen": "r6r/1p1k2p1/p1qPp2p/5p2/3P1n2/PQB5/1P3PPP/1R3RK1 b - - 1 19",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-S1QWM",
+   "t": "sprint",
+   "fen": "r4rk1/2pb2b1/p2p1qRQ/1p1P1P2/7P/3B1P2/PPP5/1K1R4 b - - 4 21",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxb2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-ilYGE",
+   "t": "sprint",
+   "fen": "8/5p1k/5Pp1/3p3p/pPpP4/P1K3P1/1R3Q2/1q6 b - - 10 47",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qd3#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-kB8o3",
+   "t": "sprint",
+   "fen": "8/8/8/2B5/P4Q2/5b1p/2k4K/5q2 b - - 0 70",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qg2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-stuaU",
+   "t": "sprint",
+   "fen": "r6k/2p3pp/1b3P2/pN6/2B1q3/1P2P3/PB1r2PP/5RK1 w - - 0 26",
+   "verdict": "ok",
+   "notes": [
+    "mates: fxg7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-b4App",
+   "t": "sprint",
+   "fen": "6rr/4qk2/1Q3n2/4p3/2P5/P4B1P/5P2/3R1R1K b - - 0 39",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rxh3#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-L91mp",
+   "t": "sprint",
+   "fen": "r1b2k1r/ppp3p1/6p1/2bPN3/7q/1Qp5/PP3PPP/RNB2RK1 b - - 1 13",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxh2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-xuR1z",
+   "t": "sprint",
+   "fen": "rn2k2r/p4ppp/2p3qn/Q1b1p1B1/2B1P3/2N4b/PP3PPP/R4RK1 w kq - 0 13",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qd8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-THZPu",
+   "t": "sprint",
+   "fen": "6rk/4Q1p1/6p1/1p6/pP1q2p1/P3RP2/6KP/8 w - - 0 34",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qh4#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-iTCgB",
+   "t": "sprint",
+   "fen": "8/4R3/2k3K1/1p1p4/2pP1r2/2r5/8/4R3 w - - 2 42",
+   "verdict": "ok",
+   "notes": [
+    "mates: R1e6#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-ZgTts",
+   "t": "sprint",
+   "fen": "5rk1/3q1ppp/p4b2/1p1pnQ2/1P6/P2BP2P/4NPP1/2r2RK1 w - - 0 21",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxh7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-6BIFz",
+   "t": "sprint",
+   "fen": "2r2rk1/pp1b2pp/1qnpp3/5p1n/4PP1b/P1N4P/1PP1B1PN/R1BQ1R1K b - - 5 17",
+   "verdict": "ok",
+   "notes": [
+    "mates: Ng3#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-enR66",
+   "t": "sprint",
+   "fen": "6k1/1q3ppp/1r2p3/2rp4/QB6/4P3/5PPP/1R4K1 w - - 0 32",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qe8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-w4rdF",
+   "t": "sprint",
+   "fen": "7k/R3R3/8/7p/2p2p1P/2Pb3K/1r4p1/8 b - - 1 38",
+   "verdict": "ok",
+   "notes": [
+    "mates: g1=N#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-egVzI",
+   "t": "sprint",
+   "fen": "r4rk1/ppp2pp1/7p/2p1p3/B2nP1N1/3P3q/PPP1NP2/R2Q1RK1 b - - 0 15",
+   "verdict": "ok",
+   "notes": [
+    "mates: Nf3#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-gF7MH",
+   "t": "sprint",
+   "fen": "8/5p2/6pk/5q2/3Qp2P/6P1/6K1/8 w - - 2 51",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qh8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-S3zG1",
+   "t": "sprint",
+   "fen": "r2qkb1r/ppp2p1p/7p/1b2P3/2Q5/3P4/PP4PP/R4R1K w kq - 0 16",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxf7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-24OBd",
+   "t": "sprint",
+   "fen": "r1b1k2r/ppp2pp1/1b1q4/6B1/4P1P1/P1P5/1P3PP1/RN1Q1RK1 b kq - 0 15",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qh2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-M1nMx",
+   "t": "sprint",
+   "fen": "rnb2r2/pp2qppk/2ppN3/3nP3/6Q1/8/PPPB1PPP/R4RK1 w - - 2 16",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-5ITlO",
+   "t": "sprint",
+   "fen": "rnb3k1/1pq4N/p3p1B1/2p5/2Pb2n1/2N4P/PP4P1/R1B1Q2K b - - 2 19",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qh2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-colhg",
+   "t": "sprint",
+   "fen": "8/7p/6p1/5p2/1pp2P2/k5P1/p3R3/K2B1r2 w - - 2 47",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rxa2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-qoPrJ",
+   "t": "sprint",
+   "fen": "5rk1/p1p4p/2Qpbqp1/8/8/1P6/P1PP1PPP/2K1R2R b - - 2 25",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qa1#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-iWg4p",
+   "t": "sprint",
+   "fen": "1k6/pp2p2p/4p1p1/4P1Q1/8/PPnR3N/2r2PPP/K7 b - - 0 30",
+   "verdict": "ok",
+   "notes": [
+    "mates: Ra2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-YRKEI",
+   "t": "sprint",
+   "fen": "4rN2/3R2P1/1p3k2/p4P2/3P1K2/4r3/8/8 w - - 4 49",
+   "verdict": "ok",
+   "notes": [
+    "mates: g8=N# Nh7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-bm34J",
+   "t": "sprint",
+   "fen": "r4b1r/3Q3p/pq3p2/1p1b4/4k3/2P2R2/PP4PP/7K w - - 0 26",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qf5#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-oDfVm",
+   "t": "sprint",
+   "fen": "1k1r2r1/pp2n3/3b1p2/1N5p/P2Q1pq1/3P4/1P3PPP/R1R3K1 w - - 3 26",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxa7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-xV2TA",
+   "t": "sprint",
+   "fen": "r2q4/ppp4k/2n2rRp/3p1b2/3b4/2NB4/PP1Q1PPP/R5K1 w - - 0 19",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxh6#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-d5HKY",
+   "t": "sprint",
+   "fen": "1k1r1r2/1p3pp1/p2p1b1p/1q2nP2/3Q2P1/1BR1B3/PPP4P/5RK1 w - - 11 21",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qa7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-TPN6Z",
+   "t": "sprint",
+   "fen": "8/3r3p/1R3p2/8/k1K5/1p6/8/8 w - - 0 51",
+   "verdict": "ok",
+   "notes": [
+    "mates: Ra6#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-Q5TzE",
+   "t": "sprint",
+   "fen": "1k6/1b3p2/p1q1p3/1pb1P1P1/1PP2Q2/P3B3/B3RKP1/r7 b - - 0 32",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-xZKfs",
+   "t": "sprint",
+   "fen": "r7/1R5p/4Npkn/3p4/2nP1PP1/7P/p7/4K3 w - - 0 41",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rg7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-QlagT",
+   "t": "sprint",
+   "fen": "r1bq1rk1/ppp2ppp/2n1p3/3pP3/3P4/2P2PP1/PPQ3B1/RNb1K1NR w KQ - 0 12",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxh7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-rc5AC",
+   "t": "sprint",
+   "fen": "1br1k2r/pp3ppp/2Nqpn2/3p4/N7/1P3Q2/PBPP1PPP/R4RK1 b k - 0 15",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxh2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-SHs2j",
+   "t": "sprint",
+   "fen": "3r2k1/p1p3pp/4Rp2/8/2Qq1P2/6P1/P1P4P/2K5 w - - 0 30",
+   "verdict": "ok",
+   "notes": [
+    "mates: Re8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-kNqy4",
+   "t": "sprint",
+   "fen": "rn1k3r/ppp2ppp/8/2bN4/7q/8/PPPP2B1/R1BQRK2 b - - 8 18",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qf2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-sJp8Y",
+   "t": "sprint",
+   "fen": "rn1qkb1r/pp2pppp/2p2n2/4N3/2BP4/4P3/PP3PPP/RNBbK2R w KQkq - 0 7",
+   "verdict": "ok",
+   "notes": [
+    "mates: Bxf7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-6YyrH",
+   "t": "sprint",
+   "fen": "8/6p1/2k1p3/1bB2pp1/1P3P2/6PK/7P/8 b - - 0 39",
+   "verdict": "ok",
+   "notes": [
+    "mates: Bf1#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-YYFFU",
+   "t": "sprint",
+   "fen": "r3rk2/p5Rp/1n6/3pB3/8/8/P5PP/4K2R w K - 1 30",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rf1# O-O#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-9R0rt",
+   "t": "sprint",
+   "fen": "r1bqk2r/pp2bppp/3p1n2/4N3/2Q1P3/2N5/PP3PPP/R1B1K2R w KQkq - 0 11",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxf7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-zQJgW",
+   "t": "sprint",
+   "fen": "r1b5/p2p1k2/1ppb3B/3R1P2/7q/1Q6/PP3N1P/5RK1 b - - 0 25",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxh2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-WEWtZ",
+   "t": "sprint",
+   "fen": "2r5/1p1b3k/p6P/3pr3/3q4/1P4Q1/P4PP1/4R1K1 w - - 1 29",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qg7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-XhjOi",
+   "t": "sprint",
+   "fen": "6r1/ppp1b3/2k2n2/2qp1B2/5P2/1PQ2b1P/PBPP4/RN2K3 b Q - 1 19",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rg1#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-AFGfl",
+   "t": "sprint",
+   "fen": "7k/pp2r1p1/b1p1PN1p/5P2/6QP/1P1p1R2/P1P4q/2K3R1 b - - 0 34",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxc2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-j7wD7",
+   "t": "sprint",
+   "fen": "rnb2rk1/pp2npp1/1bp5/3pPq1Q/1P1P4/2P1B1P1/P7/RN2K1NR w KQ - 0 15",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qh8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-2vs69",
+   "t": "sprint",
+   "fen": "r7/q6k/4N1pp/3p1P2/PPn2P1P/1KP1R3/2Q5/4R3 b - - 2 43",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxa4#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-z7sKt",
+   "t": "sprint",
+   "fen": "2Qnkb1r/pp2pppp/2n5/8/1P6/2P2q2/P1K4P/3R3R w k - 2 25",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qd7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-opcFP",
+   "t": "sprint",
+   "fen": "krQ5/3p3p/p7/P7/8/4r3/1PP2qPP/6RK w - - 2 30",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxa6#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-C4F8F",
+   "t": "sprint",
+   "fen": "3Q2K1/q7/6pk/8/2p5/8/8/8 w - - 0 62",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qh4#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-6NBkk",
+   "t": "sprint",
+   "fen": "8/5p2/4r1pk/8/3Qr2P/8/6PK/8 w - - 1 50",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qh8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-VhEDx",
+   "t": "sprint",
+   "fen": "2rqrbk1/p4ppp/bp2p3/2n1P3/2N5/1P3NB1/P1Q2PPP/1B1n1RK1 w - - 0 20",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxh7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-Iie6c",
+   "t": "sprint",
+   "fen": "1k6/pp6/5q2/1b2p3/3r1bQ1/8/PP5P/2R1KR2 w - - 0 28",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rc8# Qc8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-LDN9B",
+   "t": "sprint",
+   "fen": "3Q4/bpp2p2/p3k3/3R4/1P2Pp2/2P5/1PKNqn2/8 b - - 5 36",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qd1#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-uWUYh",
+   "t": "sprint",
+   "fen": "3r1rk1/p4ppp/2p5/2Q1pNP1/4P1qP/2Pp4/PP1B4/R3K2R b KQ - 0 24",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qe2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-6A0WF",
+   "t": "sprint",
+   "fen": "r3brk1/1p6/p2p1bnQ/1q1Pp3/4P3/5NP1/PP1N1PP1/2K4R w - - 1 23",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qh7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-9nq9P",
+   "t": "sprint",
+   "fen": "4r1k1/pp5p/4p3/5p2/2p1nbp1/2PP1nPP/P3Q1P1/3R1R1K b - - 0 27",
+   "verdict": "ok",
+   "notes": [
+    "mates: Nxg3#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-gw3HK",
+   "t": "sprint",
+   "fen": "rn1qkb1r/pp2pppp/2p2n2/4N3/2BP4/2N5/PPP3PP/R1BbK2R w KQkq - 0 8",
+   "verdict": "ok",
+   "notes": [
+    "mates: Bxf7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-bxGwJ",
+   "t": "sprint",
+   "fen": "r3k1nr/ppp2ppp/3p4/2P5/2B1Pp1q/2NQ3P/P1nP2P1/R1B2K1R b kq - 0 11",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qe1#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-bCPVj",
+   "t": "sprint",
+   "fen": "2k2bnr/ppp2ppp/6q1/4p3/Q1pnP3/2N2B2/PP3PPP/R3K2R w KQ - 0 13",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qe8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-0IxiQ",
+   "t": "sprint",
+   "fen": "6rk/1p1P3p/p6Q/3pP3/8/P2B1q2/1P4rP/6RK w - - 0 31",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxh7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-J7nsY",
+   "t": "sprint",
+   "fen": "r2n2r1/1bq1p2k/p2p3p/2pPbPP1/1p5Q/3P3P/PPP1B3/1R3RK1 w - - 5 23",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxh6#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-P2uRN",
+   "t": "sprint",
+   "fen": "k6r/pbBp1ppp/1p1Ppn2/1Nb5/2PN2q1/1Q5P/P4PP1/R4RK1 b - - 0 21",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-1biJ0",
+   "t": "sprint",
+   "fen": "r1b1k2B/ppnp1p1p/8/3P4/1P2n3/8/q4PPP/1R1QKBNR b Kq - 0 15",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxf2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-I261O",
+   "t": "sprint",
+   "fen": "q5k1/2pRrppp/p7/1p6/5P2/PQ2n1P1/4N2P/5RK1 b - - 0 23",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qg2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-QX57e",
+   "t": "sprint",
+   "fen": "3qk1r1/rp2npQp/p2p4/2pN4/4P3/P4P2/1P3P1P/R4RK1 w - - 1 18",
+   "verdict": "ok",
+   "notes": [
+    "mates: Nf6#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-mBsns",
+   "t": "sprint",
+   "fen": "8/p7/1p4k1/4Qqbp/3B4/7p/PP3P1P/6K1 w - - 2 37",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qg7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-opSfA",
+   "t": "sprint",
+   "fen": "r2q1rk1/pp1nbppp/4p3/3pP3/3p4/2P1BNP1/PPQ2P2/R3K2R w KQ - 0 15",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxh7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-yWhd2",
+   "t": "sprint",
+   "fen": "7k/p4rR1/1p2bN1P/4P3/8/1n2K3/8/8 w - - 3 50",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rg8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-D3LhI",
+   "t": "sprint",
+   "fen": "r2q3r/pppk2bp/1n4p1/6p1/P2P1N2/1QP2N2/1P3PPP/4R1K1 w - - 4 19",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qe6#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-MWRVG",
+   "t": "sprint",
+   "fen": "r7/1pp2r1p/p2b1kpB/8/4R1BP/1P5K/2P3P1/8 w - - 1 34",
+   "verdict": "ok",
+   "notes": [
+    "mates: Re6#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-aohyH",
+   "t": "sprint",
+   "fen": "3Q4/1P3p1k/3p2p1/4b3/2r5/7n/6P1/6RK b - - 0 42",
+   "verdict": "ok",
+   "notes": [
+    "mates: Nf2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-SCc2i",
+   "t": "sprint",
+   "fen": "r4rk1/2p3pp/p2p4/1P1Pppq1/5n2/1P1PQ2P/1P3PPN/R4RK1 b - - 0 19",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-FHl4w",
+   "t": "sprint",
+   "fen": "8/5pQp/p2r1p2/1p2q2k/6R1/P3P2P/5PP1/6K1 b - - 7 34",
+   "verdict": "ok",
+   "notes": [
+    "mates: Rd1#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-4PaG6",
+   "t": "sprint",
+   "fen": "8/2R3Pk/pp1p3p/3B2b1/PP2P3/2r3P1/5PK1/3q4 w - - 1 39",
+   "verdict": "ok",
+   "notes": [
+    "mates: g8=Q#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-TFTnx",
+   "t": "sprint",
+   "fen": "7r/p5k1/2pN1n1p/3p2pQ/3P4/4q1P1/P5PK/5r2 w - - 3 31",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qf7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-cfa76",
+   "t": "sprint",
+   "fen": "8/5p2/p2k4/3pn1N1/5R2/1P4Pp/R3rP1P/6K1 b - - 0 37",
+   "verdict": "ok",
+   "notes": [
+    "mates: Re1#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-MathY",
+   "t": "sprint",
+   "fen": "3r4/1pBPb2p/4krp1/pB3p2/P2Rp3/7P/2P2PP1/6K1 w - - 3 33",
+   "verdict": "ok",
+   "notes": [
+    "mates: Bc4#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-SR5Et",
+   "t": "sprint",
+   "fen": "r3r2k/pp3ppB/2pb1p2/4N3/3P3n/2PQ3q/PP1B1P2/4RRK1 b - - 2 18",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qg2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-qIO36",
+   "t": "sprint",
+   "fen": "r2qkb1r/1pp1ppp1/p1n2n1p/4N3/2BP1B2/4P3/PP1N1PPP/2RbK2R w Kkq - 0 11",
+   "verdict": "ok",
+   "notes": [
+    "mates: Bxf7#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-DGEyG",
+   "t": "sprint",
+   "fen": "rn2k2r/pQ2nppp/2p5/8/4p1bN/P5P1/P1qP1PBP/R1B1K2R b KQkq - 2 11",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qd1#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-w09bX",
+   "t": "sprint",
+   "fen": "1r3rk1/1bp1ppbp/p4nP1/3qN3/3P4/P2B4/1PPB2PP/1R1Q1RK1 b - - 0 18",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxg2#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-ttmoO",
+   "t": "sprint",
+   "fen": "r4r2/pp1bq2k/2n2b1p/2pBp2Q/7P/2PP2P1/PP3P2/R1B1K2R w KQ - 0 18",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qxh6#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-ExBT0",
+   "t": "sprint",
+   "fen": "8/pR6/P1k1p1B1/3nP3/3Pp1b1/4P3/5K2/7r w - - 0 43",
+   "verdict": "ok",
+   "notes": [
+    "mates: Be8#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "m-oy52o",
+   "t": "sprint",
+   "fen": "r1bq1bkr/pppp2pp/6n1/6N1/3Q4/8/PPP2PPP/RNB1K2R w KQ - 1 10",
+   "verdict": "ok",
+   "notes": [
+    "mates: Qd5#",
+    "stockfish: {\"mate\":1}"
+   ]
+  },
+  {
+   "id": "h-k0ioH",
+   "t": "hang",
+   "fen": "1r2k3/5pR1/4p3/3pP3/Pq6/p1Q2B2/P7/K5R1 b - - 0 47",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): c3 a4"
+   ]
+  },
+  {
+   "id": "h-3FCbh",
+   "t": "hang",
+   "fen": "1k1r4/pp1n1p1p/2pqpp2/Q5r1/2PP4/P4B1P/1P3PP1/1K1R3R w - - 1 18",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): a5 d8"
+   ]
+  },
+  {
+   "id": "h-vTGZj",
+   "t": "hang",
+   "fen": "2r2k1r/1b2qp2/p6p/6p1/B3p3/P1Qp2P1/1PP3PP/2KRR3 w - - 1 27",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): c3 h8"
+   ]
+  },
+  {
+   "id": "h-8ay9t",
+   "t": "hang",
+   "fen": "r1bq1k2/1p1n1rb1/p2p2n1/2pPp1QB/2P1P3/2N5/PP3PP1/R3K2R w KQ - 0 18",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): g5 g6 d8"
+   ]
+  },
+  {
+   "id": "h-J6gqE",
+   "t": "hang",
+   "fen": "7k/p4p2/7n/4pr2/4q3/6R1/PP1Q1P1P/6K1 w - - 0 41",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): h6"
+   ]
+  },
+  {
+   "id": "h-xd2YM",
+   "t": "hang",
+   "fen": "r4rk1/ppp1bp2/5n1Q/3Npq2/8/4P3/PPP2PPP/2KR3R w - - 0 16",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f2 c7 e7"
+   ]
+  },
+  {
+   "id": "h-82UI1",
+   "t": "hang",
+   "fen": "5r1k/2q4b/p6Q/1p1P4/2p2P2/5KP1/PP4P1/7R w - - 1 39",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): a6 f8"
+   ]
+  },
+  {
+   "id": "h-pgYoj",
+   "t": "hang",
+   "fen": "2R1r1k1/4Bppp/p3p3/1pQp4/2nP4/8/PPq2PPP/3R2K1 b - - 0 24",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): d1 b2 e8"
+   ]
+  },
+  {
+   "id": "h-S6pvo",
+   "t": "hang",
+   "fen": "5rk1/ppRR4/3n3p/3Pp1p1/4P3/1P2q3/P5PP/5Q1K b - - 1 35",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1 e4 d6"
+   ]
+  },
+  {
+   "id": "h-IuRJ9",
+   "t": "hang",
+   "fen": "r3br1k/1pq4p/p3pb1Q/3p4/7P/4P1R1/PPPN1PP1/2KR4 w - - 0 19",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f8"
+   ]
+  },
+  {
+   "id": "h-3sE51",
+   "t": "hang",
+   "fen": "r1b2r1k/pp4pp/1q6/2Npp3/3n4/6P1/PPP3KP/R2Q1R2 w - - 2 19",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): b2 c5 f8"
+   ]
+  },
+  {
+   "id": "h-5J7zH",
+   "t": "hang",
+   "fen": "3r1r1k/pp2bPpp/2p2n1B/8/6R1/1B6/PPP3PP/RN1Q3K b - - 0 21",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): d1 g4 h6"
+   ]
+  },
+  {
+   "id": "h-SnNnV",
+   "t": "hang",
+   "fen": "r3r1k1/1p1b1ppp/p1B2n2/8/2pP4/2P5/P1Q2PPP/R1B1R1K1 b - - 0 17",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): e1 c6 b7"
+   ]
+  },
+  {
+   "id": "h-AQHBf",
+   "t": "hang",
+   "fen": "r3r1k1/p1Q2ppp/5n2/8/8/P1N2b2/1PP2PPP/R1B1R1K1 b - - 0 17",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): e1 f3"
+   ]
+  },
+  {
+   "id": "h-0u4sr",
+   "t": "hang",
+   "fen": "2r3k1/q4ppp/p7/1p1Np3/4b3/4P3/PP4PP/2R2RK1 w - - 0 25",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): d5 c8"
+   ]
+  },
+  {
+   "id": "h-CKqMi",
+   "t": "hang",
+   "fen": "r4rk1/1p3ppp/2pp1n2/p3p3/2P1P3/PQNP3R/1P2N3/5qRK b - - 2 21",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1 h3 b7"
+   ]
+  },
+  {
+   "id": "h-TRmI1",
+   "t": "hang",
+   "fen": "rnb3kr/pp2np2/2p1pqpQ/3P4/2P3N1/8/PP2BPPP/R4RK1 w - - 0 20",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): b2 f6 h6"
+   ]
+  },
+  {
+   "id": "h-9l0p7",
+   "t": "hang",
+   "fen": "r1bqr1k1/pp3pB1/6pp/2pp1n2/8/1BPP1Q2/PP3PPP/RN2R1K1 b - - 0 15",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): e1 g7"
+   ]
+  },
+  {
+   "id": "h-KPAlR",
+   "t": "hang",
+   "fen": "6k1/pQp4p/6p1/2p1br1q/2P5/2NR3P/PP4P1/5R1K b - - 0 24",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1 a7"
+   ]
+  },
+  {
+   "id": "h-Tbw5m",
+   "t": "hang",
+   "fen": "5rk1/1Q3pp1/1N5p/1P2Pp2/3q4/8/5PPP/R5K1 b - - 0 27",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): a1 e5"
+   ]
+  },
+  {
+   "id": "h-RAYBq",
+   "t": "hang",
+   "fen": "3r2k1/pb4pp/1p2pr2/6Q1/P2Rp3/BP6/2P3PP/5R1K b - - 0 22",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1 d4 d8"
+   ]
+  },
+  {
+   "id": "h-deGih",
+   "t": "hang",
+   "fen": "8/6pk/5p1p/8/PQ4r1/1P6/3Rq2P/5R1K b - - 6 39",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1 e2 b4"
+   ]
+  },
+  {
+   "id": "h-3YrlE",
+   "t": "hang",
+   "fen": "rnb1k1nr/pp2pp1p/2p5/3p4/3bP1Q1/2N5/P1qBNPPP/1R2KB1R w Kkq - 0 12",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): d4 g4 c8"
+   ]
+  },
+  {
+   "id": "h-jfmoL",
+   "t": "hang",
+   "fen": "5r2/p1p1N1pk/6pp/3p4/1Q6/6qP/PPP3P1/5R1K b - - 0 25",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1 d5 f8"
+   ]
+  },
+  {
+   "id": "h-YT3yW",
+   "t": "hang",
+   "fen": "r3kb1r/5ppp/p1npb3/6B1/1p6/5B2/PPP2PPP/1K1RR3 w kq - 2 17",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): c6"
+   ]
+  },
+  {
+   "id": "h-gFejE",
+   "t": "hang",
+   "fen": "5r1k/7r/7Q/8/8/6K1/6P1/8 w - - 3 53",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): h6 f8"
+   ]
+  },
+  {
+   "id": "h-UXXqO",
+   "t": "hang",
+   "fen": "r1bq1bkr/pppp2pp/6n1/3nP3/3P4/5Q2/PPP2PPP/RNB1K2R w KQ - 3 9",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): d5"
+   ]
+  },
+  {
+   "id": "h-7zGmM",
+   "t": "hang",
+   "fen": "3r1rk1/p5pp/1p2p3/8/2P1P3/4q3/P1Q3PP/3RNR1K b - - 0 26",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1"
+   ]
+  },
+  {
+   "id": "h-tVQyP",
+   "t": "hang",
+   "fen": "r2r2k1/p2R1ppp/1p6/8/1bq5/2N2Q2/PP3PPP/5R1K b - - 5 27",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1 d7"
+   ]
+  },
+  {
+   "id": "h-Lxncu",
+   "t": "hang",
+   "fen": "Q3B1k1/5ppp/1p3B2/1P6/8/4q1Pb/7P/2R4K b - - 0 28",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): c1 f6"
+   ]
+  },
+  {
+   "id": "h-ZqiML",
+   "t": "hang",
+   "fen": "R4r1k/2p3pp/3p3q/1p1P4/3r4/6Q1/6RP/7K w - - 2 35",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): d5 a8 f8"
+   ]
+  },
+  {
+   "id": "h-iYdWl",
+   "t": "hang",
+   "fen": "4r1k1/p1q3b1/1p3nQp/2p3p1/3p2N1/6B1/PPP2PPP/4R1K1 b - - 11 28",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): e1 g4 c7"
+   ]
+  },
+  {
+   "id": "h-o3DGQ",
+   "t": "hang",
+   "fen": "r1b2r1k/3p1p1p/2p2q1Q/pp2b3/4P3/1BN3R1/PP3PPP/5RK1 w - - 4 17",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): g3 h6 f8"
+   ]
+  },
+  {
+   "id": "h-AnSqT",
+   "t": "hang",
+   "fen": "5r1k/7r/5P1Q/2p3P1/2pn1q1P/6R1/1P3B2/6K1 w - - 3 40",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): h6 f8"
+   ]
+  },
+  {
+   "id": "h-xNIHZ",
+   "t": "hang",
+   "fen": "r3nb1k/pp5r/2pp3Q/4p3/1PPqnp2/5B2/P2BR1PP/2R4K w - - 1 28",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): h6 f8"
+   ]
+  },
+  {
+   "id": "h-icRS7",
+   "t": "hang",
+   "fen": "3rr1k1/1pp2ppp/p1Nb1n2/8/8/2N5/PPP2PPP/R1B1R1K1 b - - 0 15",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): e1 c6 d8"
+   ]
+  },
+  {
+   "id": "h-FHOJQ",
+   "t": "hang",
+   "fen": "2r2rk1/pp1n2pp/1q2p3/4p3/3PQ3/2P5/PP4PP/R1B2R1K b - - 0 20",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1"
+   ]
+  },
+  {
+   "id": "h-Kd29R",
+   "t": "hang",
+   "fen": "r4rk1/p1qp1p2/1p3npQ/6n1/4Np2/P1P5/1P4KP/R7 w - - 0 24",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): e4 g5 f6"
+   ]
+  },
+  {
+   "id": "h-4yjEI",
+   "t": "hang",
+   "fen": "r1br1k2/1p3ppp/p3p3/3pqnQ1/8/3B3P/PPP3P1/2KR3R w - - 0 20",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): d8"
+   ]
+  },
+  {
+   "id": "h-OLY4N",
+   "t": "hang",
+   "fen": "2b1r1k1/1p3pp1/p2p4/3P3p/N3Pn1q/1P3B2/PB5Q/4R1K1 b - - 1 27",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): e1 h4"
+   ]
+  },
+  {
+   "id": "h-j1qP0",
+   "t": "hang",
+   "fen": "5r2/8/2N5/2kp2p1/P2Nb3/1B4P1/1P5r/R2K1R2 b - - 8 39",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1 b2 f8"
+   ]
+  },
+  {
+   "id": "h-dK4Rx",
+   "t": "hang",
+   "fen": "8/8/p1b3Q1/1p2pn2/1P1pkq2/6R1/P5PK/8 w - - 2 49",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): g3 c6"
+   ]
+  },
+  {
+   "id": "h-tcBHA",
+   "t": "hang",
+   "fen": "1q2r1k1/p6p/1p3Qp1/2n5/B1PN4/8/P2R1PPP/4R1K1 b - - 0 27",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): e1 a4 e8"
+   ]
+  },
+  {
+   "id": "h-6iq4u",
+   "t": "hang",
+   "fen": "8/8/8/8/7N/1R5n/5K2/r6k w - - 3 51",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): h3"
+   ]
+  },
+  {
+   "id": "h-ZfqRA",
+   "t": "hang",
+   "fen": "4r1k1/1pq3pp/p4p2/2P1n2Q/1P6/P1nr2B1/6PP/4RBK1 w - - 0 29",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): d3 e8"
+   ]
+  },
+  {
+   "id": "h-i1aKm",
+   "t": "hang",
+   "fen": "1k5r/pp6/2p5/1N2p2B/1P3q2/7K/P1Q3P1/3RR3 b - - 6 39",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): b4 b5 h5"
+   ]
+  },
+  {
+   "id": "h-Votvj",
+   "t": "hang",
+   "fen": "r1b2r1k/pp4pp/8/4b3/3q4/PQN5/1P2B1PP/R4R1K w - - 0 19",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f8"
+   ]
+  },
+  {
+   "id": "h-uaOVp",
+   "t": "hang",
+   "fen": "r3r1k1/1ppq1p2/3p1npQ/p2N4/2PNP1b1/6P1/PP3PBP/2n1R1K1 w - - 0 18",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): c1 a2 f6"
+   ]
+  },
+  {
+   "id": "h-9s4GN",
+   "t": "hang",
+   "fen": "4Qrk1/1pqn4/2p3np/1pP5/1P1BP3/P2p4/3P2PP/R5K1 w - - 7 31",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): g6 e8"
+   ]
+  },
+  {
+   "id": "h-TjcqY",
+   "t": "hang",
+   "fen": "r2qr1k1/1pp2ppp/3b1n2/p7/8/P1N2Q1P/BPP2PP1/R1B1R1K1 b - - 0 18",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): e1 b7"
+   ]
+  },
+  {
+   "id": "h-VQyGL",
+   "t": "hang",
+   "fen": "2r4k/p5pp/2p1Q3/4P1P1/3p4/2N5/Pqb4P/5R1K w - - 1 23",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): c3 c8"
+   ]
+  },
+  {
+   "id": "h-Nrn5k",
+   "t": "hang",
+   "fen": "8/3q3Q/4k1n1/2Bp1p2/p2Pp1p1/4P1P1/5PK1/8 w - - 22 65",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): g6 h7"
+   ]
+  },
+  {
+   "id": "h-bhmZu",
+   "t": "hang",
+   "fen": "2rqr2k/pp3ppB/3b1n1p/3p4/1P1Q4/P1N4P/5PP1/R1B1R1K1 b - - 0 18",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): e1 a7 h7"
+   ]
+  },
+  {
+   "id": "h-aLELX",
+   "t": "hang",
+   "fen": "2r2r1k/5p1p/p3bb2/3q1p2/8/6R1/1Q2R1PP/6NK w - - 8 30",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): b2 f6"
+   ]
+  },
+  {
+   "id": "h-ewRvw",
+   "t": "hang",
+   "fen": "6k1/P5p1/8/1p2p2p/1P1p4/1P3Ppq/3R3P/5R1K b - - 0 39",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1"
+   ]
+  },
+  {
+   "id": "h-5JgFE",
+   "t": "hang",
+   "fen": "3r2k1/p1p2ppp/2p3bq/3n4/2B1p1PQ/PPN4P/1BP2P2/1K6 w - - 1 24",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): h4 d8"
+   ]
+  },
+  {
+   "id": "h-HR2E0",
+   "t": "hang",
+   "fen": "2k2b1r/ppp3p1/7p/5p2/1q1Bp3/8/PPQ2PPP/RN2R1K1 b - - 0 17",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): e1 d4 a7"
+   ]
+  },
+  {
+   "id": "h-pgCMw",
+   "t": "hang",
+   "fen": "r2qr1k1/pb3p1p/2p2bp1/1p1P4/3p4/1B1P1Q2/PPP2PPP/RN2R1K1 b - - 0 16",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): e1"
+   ]
+  },
+  {
+   "id": "h-zJ8n8",
+   "t": "hang",
+   "fen": "r3k2r/2B2pp1/p1b1p3/2N4p/1P1p2n1/PN3QP1/2P2P1b/2R1R2K b kq - 0 24",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f3 d4 c6"
+   ]
+  },
+  {
+   "id": "h-OCxry",
+   "t": "hang",
+   "fen": "r1b1r1k1/1pqp2pp/p4p2/2pPb2Q/5B2/P2P4/1PP2PPP/1R2R1K1 w - - 0 16",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f4 e8"
+   ]
+  },
+  {
+   "id": "h-nrnKd",
+   "t": "hang",
+   "fen": "r4rk1/pb3ppp/1p2pn2/8/3n4/1QB3P1/PP1NRP1P/5RK1 b - - 2 18",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): e2 b3 d4"
+   ]
+  },
+  {
+   "id": "h-gtFhT",
+   "t": "hang",
+   "fen": "r2R4/p1k2ppp/1pp2nb1/4p3/1bP3P1/1PN1BP2/P3P1BP/K6R b - - 0 17",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): c3 a8 d8"
+   ]
+  },
+  {
+   "id": "h-8SK0x",
+   "t": "hang",
+   "fen": "r3kb1r/p1p2ppp/b1p5/3pP3/3N3q/8/PPPN2PP/R1BQ2KR b kq - 2 11",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): d4 c6"
+   ]
+  },
+  {
+   "id": "h-XwroX",
+   "t": "hang",
+   "fen": "rn3k1r/1bq1bp2/3Rp1p1/ppP5/5P2/2Q5/PP4PP/5R1K w - - 5 30",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): d6 h8"
+   ]
+  },
+  {
+   "id": "h-fjqmN",
+   "t": "hang",
+   "fen": "2k1r3/pp1r3p/6p1/2bp4/3p1BQ1/8/P1P2PPP/qN2RK2 w - - 0 21",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): a2 e8"
+   ]
+  },
+  {
+   "id": "h-4BCsS",
+   "t": "hang",
+   "fen": "5rk1/6np/3Q2p1/p2P2q1/2P1R3/8/PP5P/5R1K b - - 0 27",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1"
+   ]
+  },
+  {
+   "id": "h-rQt8U",
+   "t": "hang",
+   "fen": "1r5k/6pp/3Q1p2/ppp5/4P3/q2n2P1/6BP/1R5K w - - 0 30",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): b8"
+   ]
+  },
+  {
+   "id": "h-C4Wh0",
+   "t": "hang",
+   "fen": "3rr3/3q1p1k/p6N/1p4pQ/8/6B1/PR1n1PPP/4R1K1 b - - 2 28",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): e1 g5"
+   ]
+  },
+  {
+   "id": "h-h53sX",
+   "t": "hang",
+   "fen": "r2q1bkr/ppp3pp/1nnPb3/6N1/3p4/1QP5/PP3PPP/RNB1K2R w KQ - 1 11",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): b3 d6 e6"
+   ]
+  },
+  {
+   "id": "h-luXwR",
+   "t": "hang",
+   "fen": "5r1k/p3Qp1p/1p2rp2/q7/2pP2R1/2P3P1/P4P1P/2R3K1 w - - 12 29",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): a2 e7 f8"
+   ]
+  },
+  {
+   "id": "h-ThFkV",
+   "t": "hang",
+   "fen": "r1b2rk1/1p2b1pp/p3p3/3pP3/P2q4/6Q1/BP4PP/RNB2R1K b - - 0 17",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1 a4"
+   ]
+  },
+  {
+   "id": "h-KDTPS",
+   "t": "hang",
+   "fen": "2rq1k1r/1p1bn1pQ/p2BpbB1/8/8/5N2/P4PPP/3R2K1 w - - 7 25",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): h7 h8"
+   ]
+  },
+  {
+   "id": "h-0rGco",
+   "t": "hang",
+   "fen": "3Q4/5pkp/8/1p2p3/2q1N3/6P1/7P/5R1K b - - 0 41",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1 e4"
+   ]
+  },
+  {
+   "id": "h-GzAik",
+   "t": "hang",
+   "fen": "5r2/pp3r2/3kp2Q/3N2B1/8/8/qP1R2PP/5R1K b - - 0 30",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1 d5"
+   ]
+  },
+  {
+   "id": "h-MJe2y",
+   "t": "hang",
+   "fen": "2r1r1k1/5p1p/p4pp1/1pp1q3/4P2Q/PP1P3R/2P2PPP/R5K1 b - - 3 26",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): a1"
+   ]
+  },
+  {
+   "id": "h-5dfJu",
+   "t": "hang",
+   "fen": "3Q4/p2R4/1p4rk/8/7q/P7/1P1p2PK/8 w - - 4 45",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): d2 h4 a7"
+   ]
+  },
+  {
+   "id": "h-ekKvJ",
+   "t": "hang",
+   "fen": "3r1r1k/p4p1P/4pbp1/qp2n3/2p2Q2/1BNP4/PPP3P1/R1K4R w - - 0 26",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): b3 f6"
+   ]
+  },
+  {
+   "id": "h-5b2vZ",
+   "t": "hang",
+   "fen": "r3k2r/1p1qpp1p/6p1/p2P4/1b1QP3/8/P4PPP/2R2KNR w kq - 0 16",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): h8"
+   ]
+  },
+  {
+   "id": "h-99tKn",
+   "t": "hang",
+   "fen": "6k1/p6p/1p2p3/4P1p1/1P1P1N1q/5b2/7Q/4R1K1 b - - 0 33",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): e1 f4 e6"
+   ]
+  },
+  {
+   "id": "h-yXBBr",
+   "t": "hang",
+   "fen": "2r5/2k5/3p1P2/4p1P1/3p4/P2P3Q/1PP5/5qRK b - - 4 43",
+   "verdict": "ok",
+   "notes": [
+    "hanging (rules): f1 h3"
+   ]
+  }
+ ]
+}

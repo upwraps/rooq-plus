@@ -1,0 +1,154 @@
+{{short description|German-American engineer, chess and Go player (1885–1981)}}
+{{about|the chess master born Eduard Lasker|the German jurist|Eduard Lasker|the heir and Thoroughbred owner|Edward Lasker (businessman)}}
+{{distinguish|Emanuel Lasker}}
+{{Use American English|date=October 2026}}
+{{Use mdy dates|date=May 2024}}
+{{Infobox chess biography
+| name          = Edward Lasker
+| image         = EdwardLasker.jpg
+| caption       = 
+| country       = [[German Empire]] {{small|(before 1917)}}<br />[[United States]] {{small|(after 1917)}}
+| birth_date    = {{Birth date|1885|12|3|mf=yes}}
+| birth_place   = [[Kępno]], Prussia, Germany
+| death_date    = {{Death date and age|1981|3|25|1885|12|3|mf=yes}}
+| death_place   = [[New York City]], U.S.
+| title         = [[International Master]] (1963)
+|birth_name=Eduard Lasker}}
+
+'''Edward Lasker''' (born '''Eduard Lasker'''; December 3, 1885 &ndash; March 25, 1981) was a [[German American|German-American]] [[chess]] and [[Go (game)|Go]] player.  He was awarded the title of [[International Master]] of chess by [[FIDE]].  Lasker was an [[engineer]] by profession, and an author of books on Go, chess and [[checkers]].  Born in [[Prussia]], he emigrated to the United States in 1914.  He was distantly related to World Chess Champion [[Emanuel Lasker]] with whom he is sometimes confused.
+
+==Early life and education==
+Lasker was born in [[Kępno|Kempen]], [[Province of Posen]], [[Prussia]], [[German Empire]] (present-day Kępno, Poland), the son of Sigismund Lasker and Flora Bornstein. He studied in [[Wrocław|Breslau]] (now Wrocław) and in [[Charlottenburg]] (now part of Berlin).
+
+Lasker earned undergraduate degrees at the [[Technische Hochschule]] in [[Charlottenburg]] (now [[Technische Universität Berlin]]) in [[Mechanical engineering|Mechanical]] and [[Electrical Engineering]], graduating in 1910.<ref>''The Bobby Fischer I Knew And Other Stories'', by [[Arnold Denker]] and Larry Parr, 1995, Hypermodern Press, San Francisco; see chapter 'A Knight in Shining Armour'</ref>
+
+==Engineering career==
+Before [[World War I]] he moved first to London and then, in 1914 shortly after the outbreak of war, to the U.S., the birthplace of his mother. He found a job in [[Chicago]], working for [[Sears & Roebuck]] as a safety engineer. When the United States entered the war in 1917, he was sent enlistment papers, but with the right of exemption as a German. He waived his right to exemption, which he said would make his [[American citizenship]] be granted more quickly; however, the war was over before he was called up to military service.
+
+In 1921–23, he invented a mechanical [[breast pump]], which saved many premature infants' lives and made Lasker much money, although it caused his friends to refer to him facetiously as "the chest player".<ref>Edward Lasker, ''Chess Secrets I Learned from the Masters'', David McKay, 1951, pp. 249–50.</ref><ref>[http://patentpdf.net/US1644257.pdf Patent No. 1,644,257 issued by U.S. Patent Office] {{webarchive|url=https://web.archive.org/web/20070928143621/http://patentpdf.net/US1644257.pdf|date=September 28, 2007 }}</ref>
+
+==Chess==
+{{more citations needed|section|date=April 2018}}
+His chess teacher in Breslau was [[Arnold Schottländer]]. In Berlin, he won the City Championship (1909) and wrote his first chess book titled ''Chess Strategy'' (''Schachstrategie'', 1911) which had many English and German editions.
+[[File:Savielly Tartakower and Edward Lasker.jpg|thumb|280px|left|Lasker (right) with [[Savielly Tartakower]]]]
+Lasker published several books on [[English draughts|American checkers]], [[chess]], and [[Go (board game)|Go]]. He won five [[U.S. Open Chess Championship]]s (1916, 1917, 1919, 1920, 1921); this tournament was known at the time as the Western Open. His best result was his narrow 8½–9½ loss in a match with [[Frank Marshall (chess player)|Frank Marshall]] for the U.S. Championship in 1923; this result was achieved even after Lasker had to take a postponement while leading the match due to a  severe [[kidney stone]] attack.
+
+For that, Lasker was invited to participate in the legendary [[New York 1924 chess tournament]], a double round robin featuring such world class players as [[Alexander Alekhine|Alekhine]], [[Efim Bogoljubov]], [[José Raúl Capablanca|Capablanca]], [[Emanuel Lasker]], and [[Richard Réti|Réti]]. He finished tenth out of eleven players, but many of his games were competitive. For instance, he split with Alekhine, won games against Réti and [[Savielly Tartakower]], both of whom were Top 10 in the world at the time according to the estimated rankings of the website [[Chessmetrics.com]], drew Capablanca and drew a famous game against Emanuel Lasker.
+
+In this game, the former World Champion lost a pronounced advantage and was only able to hold the draw against Edward by demonstrating that the inferior side can hold the draw in certain types of endings of rook and knight pawn versus a lone knight. The game lasted 103 moves and changed [[endgame theory]], as this particular draw had not been demonstrated before in theory or practice. Lasker was the only chess amateur in the field of professionals.
+
+His most famous game is probably the queen sacrifice and [[king hunt]] against [[George Alan Thomas|Sir George Thomas]].<ref name="auto">{{cite web|url=http://www.chessgames.com/perl/chessgame?gid=1259009|title=Edward Lasker vs George Alan Thomas (1912) Fatal Attraction|website=Chessgames.com|access-date=April 8, 2018}}</ref> After Lasker checkmated him, Thomas said, "This was very nice." Lasker, who had yet to learn English, was touched by Thomas's sportsmanship after a spectator translated Thomas's remark into German for him. Lasker wrote that had he won the game against a leading Berlin amateur, his opponent would likely have told him, "You are just lucky! Had I played [10...Bxe5] instead of [...Qe7], you would have been lost."<ref>Lasker 1951, pp. 149–50.</ref>
+
+Although Lasker never won against Capablanca, he [[draw (chess)|drew]] as Black against him at the 1924 New York tournament.<ref>{{cite web|url=http://www.chessgames.com/perl/chessgame?gid=1102120|title=Edward Lasker vs Jose Raul Capablanca (1924)|website=Chessgames.com|access-date=April 8, 2018}}</ref> Lasker was not usually so fortunate; for example, Capablanca once arrived one minute before he would have forfeited the game for late arrival, at New York 1915, and Lasker played the Riga variation of the [[Ruy Lopez]] with which he had some experience, but Capablanca found an advantageous continuation {{chessgloss|over the board}} and won.<ref>{{cite web|url=http://www.chessgames.com/perl/chessgame?gid=1264175|title=Jose Raul Capablanca vs Edward Lasker (1915)|website=Chessgames.com|access-date=April 8, 2018}}</ref>
+
+==Go==
+
+Lasker was deeply impressed by [[go (game)|Go]]. He first read about it in a magazine article by  [[Oskar Korschelt]] which suggested Go as a rival to chess, a claim that he found amusing.<ref>''Go Monthly Review'' 1961/7, p. 51, article by Lasker ''From My "Go" Career''</ref> Later on his interest was piqued again when he noticed the record of a Go game on the back of a Japanese newspaper being read by a customer of a cafe where they played chess.<ref>{{Cite web|url=https://www.tabletmag.com/scroll/226165/world-chess-hall-of-fame-to-induct-four-new-members-all-of-them-are-jewish|title=World Chess Hall of Fame to Induct Four New Jewish Members|date=February 28, 2017}}</ref>
+
+He and his friend Dr. Max Lange (1883–1923) – not to be confused with the more famous 19th-century chess master [[Max Lange]] – took the paper after he had left, and deciphered the diagram, but the game was not complete. The position led them to assume that the notation under the game would indicate a Black victory, but being unable to read Japanese, they had to ask another Japanese customer at the cafe. To their surprise, it was a resignation by Black. Only after three weeks of study was Max Lange able to understand the reason for White's victory. This experience led them to a deeper appreciation for the game, and they studied it in earnest, but were unable to interest other chess players.<ref>{{Cite web|url=https://senseis.xmp.net/?EdwardLasker|title = Edward Lasker at Sensei's Library}}</ref>
+
+After two years, Emanuel Lasker, then the world chess champion, returned to Germany from the United States. When Edward told him that he had found a game to rival chess, he was skeptical, but after being told the rules, and playing one game, he understood that Go was strategically deep. They started studying Go with Yasugoro Kitabatake, a Japanese student, and after two years were able to beat him with no handicap.<ref>{{Cite web|url=http://users.eniinternet.com/bradleym/America.html|title=How Go Came to America|access-date=December 19, 2005|archive-date=April 14, 2012|archive-url=https://web.archive.org/web/20120414225937/http://users.eniinternet.com/bradleym/America.html|url-status=dead}}</ref>
+
+Kitabatake arranged a game for Edward, Emanuel, and Emanuel's brother Berthold, against a visiting Japanese mathematician, and strong Go player. The Laskers took a nine-stone handicap, and played in consultation with each other, considering their moves deeply, but their opponent beat them effortlessly and without taking much time to think. After the game, Emanuel suggested to Edward that they travel to Tokyo to study Go. In 1911, Edward got a job at [[AEG (German company)|AEG]]. After a year at the company, he tried to get transferred to the Tokyo office, but as the company only posted fluent English speakers in Tokyo, he went to work in England first.
+
+Edward was detained there during the early part of World War I and never made it to Tokyo. He was, however, given permission to travel to the United States by [[Sir William Haldane-Porter]], who was head of what would become the [[UK Immigration Service]]. Haldane-Porter remembered that Lasker had won the London chess championship in May 1914 and he had personally witnessed Edward's famous game against [[George Alan Thomas]] that same year. Edward Lasker was instrumental in developing Go in the U.S., and together with Karl Davis Robinson and Lee Hartman founded the [[American Go Association]].
+
+In 1971, [[Nihon Ki-in]] awarded him the Okura Prize for international promotion of Go.
+
+==Personal life==
+Lasker lived in New York City until his death in 1981. He was friends with former [[World chess champion|World Champion]] Emanuel Lasker. Edward wrote in his memoirs of the New York 1924 tournament as published in the March 1974 edition of ''Chess Life'' magazine: "I did not discover that we were actually related until he (Emanuel Lasker) told me shortly before his death that someone had shown him a Lasker family tree on one of whose branches I was dangling."<ref>{{Cite magazine | last=Lasker| first=Edward |date=March 1974 |title=The New York Tournament of 1924 - Nostalgic reminiscences of its 50th anniversary by its only surviving participant |url=https://uscf1-nyc1.aodhosting.com/CL-AND-CR-ALL/CL-ALL/1974/1974_03.pdf |magazine=Chess Life & Review |location=New York |publisher=United States Chess Federation |access-date=|page=184}}</ref> 
+
+In a February 8, 1973, letter to Robert B. Long, Lasker explained their exact relationship:<ref>[[Edward Winter (chess historian)|Edward Winter]], ''Chess Explorations'', Cadogan Chess, p. 173 (quoting ''Lasker and His Contemporaries'', No. 3, p. 119); {{ISBN|1-85744-171-0}}. The bracketed ''sic'' was apparently added by Winter.</ref><blockquote>The genealogy, incidentally, indicates that the common forbear of Emanuel and myself was the son Samuel Lasker of the Rabbi of the Polish village [[Łask]], whose name was originally Meier Hindels.
+
+However, later the additional name Lasker was given to him to distinguish him from another Meier Hindels also living in Lask. Samuel Lasker moved to another Polish village, [[Kępno]], in 1769, after it had been captured by [[Frederick the Great]] and became a German township, and I am the last descendant of his who was born there. He was the great-grandfather of my great-grandfather. His first-born son left Kepmen [''sic''-Kempen] and moved to [[Jarocin|Jarotschin]], another Polish village, and Emanuel Lasker was that one's great-grandson.</blockquote> If true, this made Edward and Emanuel third cousins twice removed.
+
+Lasker was the uncle of the cellist and Holocaust survivor [[Anita Lasker-Wallfisch]]; her father Alfons was Edward Lasker's brother.<ref name="AnitaLaskerAutobiog">{{cite book |last1=Lasker-Wallfisch |first1=Anita |title=Inherit the Truth 1939-1945: The Documented Experiences of a Survivor of Auschwitz and Belsen |date=July 18, 2012 |publisher=Giles de la Mare Publishers |location=London |isbn=9781900357371 |page=Loc 144/3367 |edition=Kindle}}</ref>
+
+==Bibliography==
+* [http://www.gutenberg.org/ebooks/5614 ''Chess Strategy''] 1915 (second edition)
+* [http://www.gutenberg.org/ebooks/4913 ''Chess and Checkers: the Way to Mastership''] 1918
+* ''Go and Go-Moku'', 1934 (2nd ed. 1960).
+* ''Chess for Fun and Chess for Blood'', 1942 (2nd ed.), {{ISBN|0-486-20146-5}}.
+* ''The Adventure of Chess'', 1949 (2nd ed. 1959), {{ISBN|0-486-20510-X}}.
+* ''Chess Secrets I Learned from the Masters'' (semi-autobiographical and instructional) (1951, 1969) {{ISBN|0-486-22266-7}}.
+* ''Chess: The Complete Self-Tutor'' (1972, Algebraic Version 1997 with John Nunn) {{ISBN|0-7134-8160-9}}.
+
+==Notable games==<!-- This section is linked from [[Chess terminology]] -->
+{{AN chess|pos=secleft}}
+{| align="right" 
+|-valign="top" 
+|+ 
+|
+{{Chess diagram small
+ |floatright
+ |
+ |rd|nd|  |  |  |rd|kd|  
+ |pd|bd|pd|pd|qd|  |pd|pd
+ |  |pd|  |  |pd|bd|  |  
+ |  |  |  |  |nl|  |  |ql
+ |  |  |  |pl|nl|  |  |  
+ |  |  |  |bl|  |  |  |  
+ |pl|pl|pl|  |  |pl|pl|pl
+ |rl|  |  |  |kl|  |  |rl
+ |Position after 10...Qe7?? Checkmate in eight moves.}}
+|
+{{Chess diagram small
+|floatright
+ |
+ |rd|nd|  |  |  |rd|  |  
+ |pd|bd|pd|pd|qd|  |pd|  
+ |  |pd|  |  |pd|nl|  |  
+ |  |  |  |  |  |  |  |  
+ |  |  |  |pl|  |  |nl|pl
+ |  |  |  |  |  |  |pl|  
+ |pl|pl|pl|kl|bl|pl|  |rl
+ |rl|  |  |  |  |  |kd|  
+ |Final position after 18.Kd2#
+}}
+|}
+This is Lasker's most famous game, and one of the most famous games of all time.
+
+:Lasker vs. [[George Alan Thomas|Sir George Thomas]], London 1912 ({{chessgloss|skittles|offhand}} clock game):<ref>The players played under the stipulation that neither player could exceed his opponent's time by more than five minutes at any stage of the game. "Thus, if one of the contestants plays leisurely, the other can also take his time. But a player who plays fast, compels his adversary to follow suit." Lasker 1951, p. 148.</ref> <br />'''1. d4 e6 2. Nf3 f5 3. Nc3 Nf6 4. Bg5 Be7 5. Bxf6 Bxf6 6. e4 fxe4 7. Nxe4 b6 8. Ne5 0-0 9. Bd3 Bb7 10. Qh5 Qe7??''' (first diagram) 10...Bxe5{{chesspunc|!}} 11.Qxe5 Nc6 or 11.dxe5 Rf5 wins a pawn.<ref>Edward Lasker, ''Chess for Fun and Chess for Blood'', Dover Publications, 1962, p. 120.</ref> '''11. Qxh7+{{chesspunc|!!}} Kxh7 12. Nxf6+ Kh6''' If 12...Kh8 13.Ng6{{chessAN|#}}. '''13. Neg4+ Kg5 14. h4+''' 14.f4+ also forces mate, more rapidly if 14...Kxf4 15.g3+ Kg5 16.h4# or 15...Kf3 16.0-0#. '''14... Kf4 15. g3+ Kf3 16. Be2+''' 16.0-0 or 16.Kf1, with the threat 17.Nh2# as a quicker mate. '''16... Kg2 17. Rh2+ Kg1 18. Kd2# {{chessAN|1–0}}'''<ref name="auto"/><ref>There are several alternate scores to this game, including one Edward himself provided for a 1962 issue of ''Chess Life''.  This is the score as written at the time the game was played, as per [https://www.chesshistory.com/winter/extra/laskerthomas.html https://www.chesshistory.com/winter/extra/laskerthomas.html]</ref>  An alternative mating move was 18.0-0-0#, and 17.0-0-0 would also mate in one with 18.Rdg1#, regardless of Black's response.<ref name=ChessLife1962>{{cite magazine|last=Lasker|first=Edward|title=Fifty Years Ago|publisher=[[United States Chess Federation]]|magazine=Chess Life|date=June 1962|url=http://uscf1-nyc1.aodhosting.com/CL-AND-CR-ALL/CL-ALL/1962/1962_06.pdf}}</ref>
+
+==See also==
+* [[List of chess games]]
+* [[List of Jewish chess players]]
+
+==References==
+{{Reflist}}
+
+==Further reading==
+* {{cite book |last=Lasker |first=Edward |title=Chess Strategy |author-link=Edward Lasker |publisher=David McKay Company |year=1917 |url=https://archive.org/details/chessstrategy00lask_0/page/n7/mode/2up}}
+
+==External links==
+* {{Gutenberg author |id=1589| name=Edward Lasker}}
+* {{Internet Archive author |sname=Edward Lasker}}
+* [http://jerome.hubert1.perso.sfr.fr/Go/Histoire/EdwardLasker.htm Excerpt from "My Go Career" By Dr. Edward Lasker (Go review 1961, No. 9)] {{Webarchive|url=https://web.archive.org/web/20160303231309/http://jerome.hubert1.perso.sfr.fr/Go/Histoire/EdwardLasker.htm |date=March 3, 2016 }}
+*[[Edward Winter (chess historian)|Edward Winter]], [http://www.chesshistory.com/winter/extra/laskerthomas.html Chaos in a Miniature]
+* [https://web.archive.org/web/20110718234928/http://www.usgo.org/resources/downloads/goinamerica.pdf Go in America], a history of the American Go Association
+* [http://users.eniinternet.com/bradleym/America.html How Go came to America] {{Webarchive|url=https://web.archive.org/web/20120414225937/http://users.eniinternet.com/bradleym/America.html |date=April 14, 2012 }}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Lasker, Edward}}
+[[Category:1885 births]]
+[[Category:1981 deaths]]
+[[Category:People from Kępno County]]
+[[Category:German chess players]]
+[[Category:American chess players]]
+[[Category:20th-century American engineers]]
+[[Category:Jewish chess players]]
+[[Category:Chess International Masters]]
+[[Category:American Go players]]
+[[Category:Go (game) writers]]
+[[Category:American chess writers]]
+[[Category:American male non-fiction writers]]
+[[Category:People from the Province of Posen]]
+[[Category:19th-century German Jews]]
+[[Category:Emigrants from the German Empire to the United States]]
+[[Category:University of Breslau alumni]]
+[[Category:Technische Universität Berlin alumni]]
+[[Category:American checkers players]]
+[[Category:People from the Upper West Side]]
+[[Category:20th-century American male writers]]
+[[Category:German emigrants to the United Kingdom]]

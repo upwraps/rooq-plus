@@ -1,0 +1,802 @@
+{
+ "lesson": "u4-tactics",
+ "title": "Opening tricks",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "IOkYl",
+   "t": "pick",
+   "fen": "r1b1k2r/pp1pbpp1/4p2p/q3n2Q/2p1P3/2PP4/PP1N1PPP/R1B1KBNR w KQkq - 0 11",
+   "verdict": "ok",
+   "notes": [
+    "lichess IOkYl, rated 1080, advantage discoveredAttack opening short"
+   ],
+   "claim": [
+    "e5d3",
+    "a5h5"
+   ],
+   "accepted": [
+    [
+     "e5d3"
+    ],
+    [
+     "a5h5"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r1b1k2r/pp1pbpp1/4p2p/q3n2Q/2N1P3/2PP4/PP3PPP/R1B1KBNR b KQkq - 0 11",
+     "lines": [
+      {
+       "move": "Nxd3+",
+       "score": {
+        "cp": 263
+       },
+       "ep": 0.725,
+       "depth": 23
+      },
+      {
+       "move": "Nxc4",
+       "score": {
+        "cp": -257
+       },
+       "ep": 0.28,
+       "depth": 23
+      },
+      {
+       "move": "Qd8",
+       "score": {
+        "cp": -645
+       },
+       "ep": 0.085,
+       "depth": 23
+      },
+      {
+       "move": "Qa6",
+       "score": {
+        "cp": -671
+       },
+       "ep": 0.078,
+       "depth": 23
+      },
+      {
+       "move": "Qa4",
+       "score": {
+        "cp": -682
+       },
+       "ep": 0.075,
+       "depth": 23
+      }
+     ]
+    },
+    {
+     "fen": "r1b1k2r/pp1pbpp1/4p2p/q6Q/2N1P3/2PB4/PP3PPP/R1B1K1NR b KQkq - 0 12",
+     "lines": [
+      {
+       "move": "Qxh5",
+       "score": {
+        "cp": 257
+       },
+       "ep": 0.72,
+       "depth": 23
+      },
+      {
+       "move": "Qd8",
+       "score": {
+        "cp": -666
+       },
+       "ep": 0.079,
+       "depth": 23
+      },
+      {
+       "move": "Qa4",
+       "score": {
+        "cp": -673
+       },
+       "ep": 0.077,
+       "depth": 23
+      },
+      {
+       "move": "Qc7",
+       "score": {
+        "cp": -679
+       },
+       "ep": 0.076,
+       "depth": 22
+      },
+      {
+       "move": "Qc5",
+       "score": {
+        "cp": -715
+       },
+       "ep": 0.067,
+       "depth": 22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BnOke",
+   "t": "pick",
+   "fen": "r1bq1rk1/p3b1pp/1pp1pn2/5p2/2PPp3/1P3PP1/P2NP1BP/R1BQR1K1 w - - 1 13",
+   "verdict": "ok",
+   "notes": [
+    "lichess BnOke, rated 1067, crushing fork opening short"
+   ],
+   "claim": [
+    "d8d4",
+    "d4a1"
+   ],
+   "accepted": [
+    [
+     "d8d4"
+    ],
+    [
+     "d4a1"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r1bq1rk1/p3b1pp/1pp1pn2/5p2/2PPP3/1P4P1/P2NP1BP/R1BQR1K1 b - - 0 13",
+     "lines": [
+      {
+       "move": "Qxd4+",
+       "score": {
+        "cp": 436
+       },
+       "ep": 0.833,
+       "depth": 24
+      },
+      {
+       "move": "Bb4",
+       "score": {
+        "cp": 16
+       },
+       "ep": 0.515,
+       "depth": 24
+      },
+      {
+       "move": "e5",
+       "score": {
+        "cp": -11
+       },
+       "ep": 0.49,
+       "depth": 23
+      },
+      {
+       "move": "Ng4",
+       "score": {
+        "cp": -23
+       },
+       "ep": 0.479,
+       "depth": 23
+      },
+      {
+       "move": "f4",
+       "score": {
+        "cp": -87
+       },
+       "ep": 0.421,
+       "depth": 23
+      }
+     ]
+    },
+    {
+     "fen": "r1b2rk1/p3b1pp/1pp1pn2/5p2/2PqP3/1P2P1P1/P2N2BP/R1BQR1K1 b - - 0 14",
+     "lines": [
+      {
+       "move": "Qxa1",
+       "score": {
+        "cp": 427
+       },
+       "ep": 0.828,
+       "depth": 24
+      },
+      {
+       "move": "Qe5",
+       "score": {
+        "cp": 52
+       },
+       "ep": 0.548,
+       "depth": 23
+      },
+      {
+       "move": "Qd7",
+       "score": {
+        "cp": 18
+       },
+       "ep": 0.517,
+       "depth": 23
+      },
+      {
+       "move": "Qc3",
+       "score": {
+        "cp": 4
+       },
+       "ep": 0.504,
+       "depth": 23
+      },
+      {
+       "move": "Qd6",
+       "score": {
+        "cp": 2
+       },
+       "ep": 0.502,
+       "depth": 23
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zVbpI",
+   "t": "pick",
+   "fen": "r2q1rk1/ppp2ppp/1b1p1n2/4p3/2PnP3/2NPBN1P/P1P2PP1/R2Q1RK1 w - - 1 11",
+   "verdict": "ok",
+   "notes": [
+    "lichess zVbpI, rated 1020, advantage fork opening short"
+   ],
+   "claim": [
+    "e5d4",
+    "d4c3"
+   ],
+   "accepted": [
+    [
+     "e5d4"
+    ],
+    [
+     "d4c3"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r2q1rk1/ppp2ppp/1b1p1n2/4p3/2PNP3/2NPB2P/P1P2PP1/R2Q1RK1 b - - 0 11",
+     "lines": [
+      {
+       "move": "exd4",
+       "score": {
+        "cp": 362
+       },
+       "ep": 0.791,
+       "depth": 23
+      },
+      {
+       "move": "Bxd4",
+       "score": {
+        "cp": -120
+       },
+       "ep": 0.391,
+       "depth": 23
+      },
+      {
+       "move": "d5",
+       "score": {
+        "cp": -431
+       },
+       "ep": 0.17,
+       "depth": 23
+      },
+      {
+       "move": "Nxe4",
+       "score": {
+        "cp": -466
+       },
+       "ep": 0.152,
+       "depth": 22
+      },
+      {
+       "move": "Ba5",
+       "score": {
+        "cp": -467
+       },
+       "ep": 0.152,
+       "depth": 22
+      }
+     ]
+    },
+    {
+     "fen": "r2q1rk1/ppp2ppp/1b1p1n2/8/2PpP3/2NP3P/P1PB1PP1/R2Q1RK1 b - - 1 12",
+     "lines": [
+      {
+       "move": "dxc3",
+       "score": {
+        "cp": 343
+       },
+       "ep": 0.78,
+       "depth": 24
+      },
+      {
+       "move": "c6",
+       "score": {
+        "cp": -11
+       },
+       "ep": 0.49,
+       "depth": 24
+      },
+      {
+       "move": "Re8",
+       "score": {
+        "cp": -58
+       },
+       "ep": 0.447,
+       "depth": 24
+      },
+      {
+       "move": "Ne8",
+       "score": {
+        "cp": -82
+       },
+       "ep": 0.425,
+       "depth": 24
+      },
+      {
+       "move": "Nd7",
+       "score": {
+        "cp": -100
+       },
+       "ep": 0.409,
+       "depth": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GR16R",
+   "t": "pick",
+   "fen": "r1bqk2r/ppp2pp1/2np1n1p/3Np2P/4P3/3PP3/PPP3P1/R2QKBNR b KQkq - 1 8",
+   "verdict": "ok",
+   "notes": [
+    "lichess GR16R, rated 1019, advantage opening short"
+   ],
+   "claim": [
+    "d5f6",
+    "d1g4"
+   ],
+   "accepted": [
+    [
+     "d5f6"
+    ],
+    [
+     "d1g4"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r2qk2r/ppp2pp1/2np1n1p/3Np2P/4P1b1/3PP3/PPP3P1/R2QKBNR w KQkq - 2 9",
+     "lines": [
+      {
+       "move": "Nxf6+",
+       "score": {
+        "cp": 452
+       },
+       "ep": 0.841,
+       "depth": 21
+      },
+      {
+       "move": "Be2",
+       "score": {
+        "cp": -35
+       },
+       "ep": 0.468,
+       "depth": 21
+      },
+      {
+       "move": "Qd2",
+       "score": {
+        "cp": -140
+       },
+       "ep": 0.374,
+       "depth": 21
+      },
+      {
+       "move": "Nf3",
+       "score": {
+        "cp": -195
+       },
+       "ep": 0.328,
+       "depth": 21
+      },
+      {
+       "move": "Ne2",
+       "score": {
+        "cp": -213
+       },
+       "ep": 0.313,
+       "depth": 21
+      }
+     ]
+    },
+    {
+     "fen": "r3k2r/ppp2pp1/2np1q1p/4p2P/4P1b1/3PP3/PPP3P1/R2QKBNR w KQkq - 0 10",
+     "lines": [
+      {
+       "move": "Qxg4",
+       "score": {
+        "cp": 473
+       },
+       "ep": 0.851,
+       "depth": 24
+      },
+      {
+       "move": "Be2",
+       "score": {
+        "cp": -27
+       },
+       "ep": 0.475,
+       "depth": 24
+      },
+      {
+       "move": "Qd2",
+       "score": {
+        "cp": -31
+       },
+       "ep": 0.471,
+       "depth": 24
+      },
+      {
+       "move": "Nf3",
+       "score": {
+        "cp": -64
+       },
+       "ep": 0.441,
+       "depth": 24
+      },
+      {
+       "move": "Qc1",
+       "score": {
+        "cp": -92
+       },
+       "ep": 0.416,
+       "depth": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bIJVH",
+   "t": "pick",
+   "fen": "1rbq1rk1/p2pppbp/2p3p1/8/4n3/2NBBP2/PPP3PP/RQ2K2R w KQ - 0 11",
+   "verdict": "ok",
+   "notes": [
+    "lichess bIJVH, rated 1053, advantage opening short"
+   ],
+   "claim": [
+    "g7c3",
+    "b8b1"
+   ],
+   "accepted": [
+    [
+     "g7c3"
+    ],
+    [
+     "b8b1"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "1rbq1rk1/p2pppbp/2p3p1/8/4P3/2NBB3/PPP3PP/RQ2K2R b KQ - 0 11",
+     "lines": [
+      {
+       "move": "Bxc3+",
+       "score": {
+        "cp": 334
+       },
+       "ep": 0.774,
+       "depth": 24
+      },
+      {
+       "move": "f5",
+       "score": {
+        "cp": -58
+       },
+       "ep": 0.447,
+       "depth": 24
+      },
+      {
+       "move": "d5",
+       "score": {
+        "cp": -166
+       },
+       "ep": 0.352,
+       "depth": 24
+      },
+      {
+       "move": "Qa5",
+       "score": {
+        "cp": -196
+       },
+       "ep": 0.327,
+       "depth": 24
+      },
+      {
+       "move": "Qc7",
+       "score": {
+        "cp": -204
+       },
+       "ep": 0.321,
+       "depth": 24
+      }
+     ]
+    },
+    {
+     "fen": "1rbq1rk1/p2ppp1p/2p3p1/8/4P3/2PBB3/P1P3PP/RQ2K2R b KQ - 0 12",
+     "lines": [
+      {
+       "move": "Rxb1+",
+       "score": {
+        "cp": 331
+       },
+       "ep": 0.772,
+       "depth": 24
+      },
+      {
+       "move": "Ba6",
+       "score": {
+        "cp": -409
+       },
+       "ep": 0.182,
+       "depth": 23
+      },
+      {
+       "move": "Rb7",
+       "score": {
+        "cp": -421
+       },
+       "ep": 0.175,
+       "depth": 23
+      },
+      {
+       "move": "Qc7",
+       "score": {
+        "cp": -427
+       },
+       "ep": 0.172,
+       "depth": 23
+      },
+      {
+       "move": "Bb7",
+       "score": {
+        "cp": -434
+       },
+       "ep": 0.168,
+       "depth": 23
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "IS7mL",
+   "t": "pick",
+   "fen": "r1b1kbnr/3p2pp/p1p1pq2/1p6/4PB2/2PP2P1/PP1N1P1P/R2QK2R b KQkq - 3 12",
+   "verdict": "ok",
+   "notes": [
+    "lichess IS7mL, rated 1072, advantage fork opening short"
+   ],
+   "claim": [
+    "d1h5",
+    "h5c5"
+   ],
+   "accepted": [
+    [
+     "d1h5"
+    ],
+    [
+     "h5c5"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "r1b1k1nr/3p2pp/p1p1pq2/1pb5/4PB2/2PP2P1/PP1N1P1P/R2QK2R w KQkq - 4 13",
+     "lines": [
+      {
+       "move": "Qh5+",
+       "score": {
+        "cp": 389
+       },
+       "ep": 0.807,
+       "depth": 23
+      },
+      {
+       "move": "e5",
+       "score": {
+        "cp": -256
+       },
+       "ep": 0.28,
+       "depth": 22
+      },
+      {
+       "move": "a4",
+       "score": {
+        "cp": -264
+       },
+       "ep": 0.274,
+       "depth": 22
+      },
+      {
+       "move": "Qe2",
+       "score": {
+        "cp": -304
+       },
+       "ep": 0.246,
+       "depth": 22
+      },
+      {
+       "move": "h4",
+       "score": {
+        "cp": -321
+       },
+       "ep": 0.235,
+       "depth": 22
+      }
+     ]
+    },
+    {
+     "fen": "r1b1k1nr/3p2pp/p1p1p1q1/1pb4Q/4PB2/2PP2P1/PP1N1P1P/R3K2R w KQkq - 6 14",
+     "lines": [
+      {
+       "move": "Qxc5",
+       "score": {
+        "cp": 391
+       },
+       "ep": 0.808,
+       "depth": 24
+      },
+      {
+       "move": "Qxg6+",
+       "score": {
+        "cp": -293
+       },
+       "ep": 0.254,
+       "depth": 24
+      },
+      {
+       "move": "Qe2",
+       "score": {
+        "cp": -338
+       },
+       "ep": 0.224,
+       "depth": 24
+      },
+      {
+       "move": "g4",
+       "score": {
+        "cp": -340
+       },
+       "ep": 0.222,
+       "depth": 24
+      },
+      {
+       "move": "Qf3",
+       "score": {
+        "cp": -369
+       },
+       "ep": 0.204,
+       "depth": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "IKQSr",
+   "t": "pick",
+   "fen": "rn3rk1/pp2bppp/1qp1bn2/3pN3/3P1B2/1P1B4/P1P2PPP/RN1QR1K1 b - - 0 11",
+   "verdict": "ok",
+   "notes": [
+    "lichess IKQSr, rated 1061, crushing discoveredAttack kingsideAttack opening short"
+   ],
+   "claim": [
+    "d3h7",
+    "d1d4"
+   ],
+   "accepted": [
+    [
+     "d3h7"
+    ],
+    [
+     "d1d4"
+    ]
+   ],
+   "lines": [
+    {
+     "fen": "rn3rk1/pp2bppp/2p1bn2/3pN3/3q1B2/1P1B4/P1P2PPP/RN1QR1K1 w - - 0 12",
+     "lines": [
+      {
+       "move": "Bxh7+",
+       "score": {
+        "cp": 522
+       },
+       "ep": 0.872,
+       "depth": 22
+      },
+      {
+       "move": "Qd2",
+       "score": {
+        "cp": -313
+       },
+       "ep": 0.24,
+       "depth": 22
+      },
+      {
+       "move": "Bd2",
+       "score": {
+        "cp": -363
+       },
+       "ep": 0.208,
+       "depth": 22
+      },
+      {
+       "move": "Bg5",
+       "score": {
+        "cp": -366
+       },
+       "ep": 0.206,
+       "depth": 22
+      },
+      {
+       "move": "Qf3",
+       "score": {
+        "cp": -388
+       },
+       "ep": 0.193,
+       "depth": 22
+      }
+     ]
+    },
+    {
+     "fen": "rn3rk1/pp2bppn/2p1b3/3pN3/3q1B2/1P6/P1P2PPP/RN1QR1K1 w - - 0 13",
+     "lines": [
+      {
+       "move": "Qxd4",
+       "score": {
+        "cp": 510
+       },
+       "ep": 0.867,
+       "depth": 23
+      },
+      {
+       "move": "Ng6",
+       "score": {
+        "cp": -460
+       },
+       "ep": 0.155,
+       "depth": 23
+      },
+      {
+       "move": "Nd3",
+       "score": {
+        "cp": -527
+       },
+       "ep": 0.126,
+       "depth": 23
+      },
+      {
+       "move": "Bd2",
+       "score": {
+        "cp": -545
+       },
+       "ep": 0.118,
+       "depth": 23
+      },
+      {
+       "move": "Qc1",
+       "score": {
+        "cp": -602
+       },
+       "ep": 0.098,
+       "depth": 23
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

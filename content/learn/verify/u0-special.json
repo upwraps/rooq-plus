@@ -1,0 +1,95 @@
+{
+ "lesson": "u0-special",
+ "title": "Castling and en passant",
+ "engine": "Stockfish 17.1",
+ "nodes": 20000000,
+ "tolerance": 0.03,
+ "gap": 0.1,
+ "sane": 0.1,
+ "steps": [
+  {
+   "id": "u0-1o6suk",
+   "t": "rule",
+   "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+   "verdict": "ok",
+   "notes": [
+    "goal castle: O-O",
+    "O-O 0.513 (best d3 0.524)"
+   ],
+   "lines": [
+    {
+     "move": "d3",
+     "score": {
+      "cp": 26
+     },
+     "ep": 0.524,
+     "depth": 33
+    }
+   ],
+   "claim": [
+    "e1g1"
+   ],
+   "accepted": [
+    [
+     "e1g1"
+    ]
+   ]
+  },
+  {
+   "id": "u0-3cfkvv",
+   "t": "choose",
+   "fen": "r3k2r/ppp2ppp/b7/8/8/B7/PPP2PPP/R3K2R w KQkq - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "Yes: rule legal:e1g1 is false",
+    "No: rule illegal:e1g1 is true"
+   ]
+  },
+  {
+   "id": "u0-ek5qza",
+   "t": "rule",
+   "fen": "r3k2r/ppp2ppp/b7/8/8/B7/PPP2PPP/R3K2R w KQkq - 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal castle: O-O-O",
+    "O-O-O 0.737 (best O-O-O 0.748)"
+   ],
+   "lines": [
+    {
+     "move": "O-O-O",
+     "score": {
+      "cp": 296
+     },
+     "ep": 0.748,
+     "depth": 24
+    }
+   ],
+   "claim": [
+    "e1c1"
+   ],
+   "accepted": [
+    [
+     "e1c1"
+    ]
+   ]
+  },
+  {
+   "id": "u0-1bvv5d",
+   "t": "rule",
+   "fen": "4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1",
+   "verdict": "ok",
+   "notes": [
+    "goal ep: exd6",
+    "exd6: tablebase draw before, draw for the other side after"
+   ],
+   "claim": [
+    "e5d6"
+   ],
+   "accepted": [
+    [
+     "e5d6"
+    ]
+   ]
+  }
+ ]
+}

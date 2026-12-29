@@ -1,0 +1,153 @@
+{{Short description|Famous 1858 chess game played at an opera house in Paris}}
+{{Use mdy dates|date=August 2026}}
+
+[[File:Opera Game, 1858.gif|thumb|upright=1.3|Animation of the Opera Game]]
+The '''Opera Game''' was a [[chess]] game played in October or November 1858 at the [[Salle Ventadour]] in Paris. The American master [[Paul Morphy]] played against two amateurs: the German noble [[Charles II, Duke of Brunswick|Karl II, Duke of Brunswick]], and the French aristocrat Comte Isouard de Vauvenargues. It was played as a {{chessgloss|consultation game}}, with Duke Karl and Count Isouard jointly deciding each move for the black pieces, while Morphy controlled the white pieces by himself. The game was played in a [[Box (theatre)|box]] while an opera was performed on stage. Morphy quickly [[checkmate]]d his opponents following rapid {{chessgloss|development}} and [[Sacrifice (chess)|sacrifice]] of {{chessgloss|material}}, including a [[queen sacrifice]].
+
+It is among the most famous chess games.<ref>{{cite book |last1=Marshall |first1=Frank J. |title=Comparative Chess |date=1932 |publisher=David McKay company |location=Philadelphia |page=54 |url=https://babel.hathitrust.org/cgi/pt?id=osu.32435010467462&view=1up&seq=60 |access-date=27 November 2021}}</ref> It is often used by chess instructors to teach the importance of piece development, the value of sacrifices in mating [[Combination (chess)|combinations]], and other concepts. 
+{{AN chess|pos=toc}}
+
+==Circumstances==
+[[File:Salle Ventadour interior 1843 Janin 'Un hiver à Paris', 1843 – Gallica 2018 (adjusted).jpg|thumb|upright=1.5|A performance by the [[Théâtre-Italien (1801–1878)|Théâtre-Italien]] at the Salle Ventadour ({{Circa|1842}})]]
+
+Frederick Milnes Edge recounted seeing Morphy play a game with the Duke and the Count in the Duke's opera box as follows:
+
+<blockquote>H. R. H. the Duke of Brunswick is a thorough devotee to [[Caïssa]]; we never saw him but he was playing chess with some one or other. We were frequent visitors to his box at the Italian Opera; he had got a chess-board even there, and played throughout the performance. On our first visit “[[Norma (opera)|Norma]]” was performed. The Duke's box is right on the stage; so close, indeed, that you might kiss the ''prima donna'' without any trouble. Morphy sat with his back to the stage, and the Duke and Count Isouard facing him. Now it must not be supposed that he was comfortable. Decidedly otherwise; for I have already stated that he is passionately fond of music, and, under the circumstances, wished chess at [[underworld|Pluto]]. The game began and went on: his antagonists had heard ''Norma'' so often that they could, probably, sing it through without prompting; they did not even listen to most of it, but went on disputing with each other as to their next move. Then [[Rosina Penco|Madame Penco]], who represented the Druidical priestess, kept looking towards the box, wondering what was the cause of the excitement inside; little dreaming that Caïssa was the only ''Casta Diva'' the inmates cared about. And those tremendous fellows, the “supes,” who “did” the Druids, how they marched down the stage, chaunting fire and bloodshed against the Roman host, who, they appeared to think, were inside the Duke's box.<ref>{{cite book |author=An Englishman [Frederick Milnes Edge] |title=Paul Morphy the Chess Champion |location=London |publisher=William Lay |year=1859 |page=154 |url=https://books.google.com/books?id=hluxs1NiyqYC}}</ref></blockquote>
+
+The Duke of Brunswick's penchant for playing chess in his box is attested to by newspaper reports from November 1857, the year before he met Morphy, that he had caused a scandal at the Théâtre Italien by playing chess during a performance of ''[[La traviata]]'' and making so much noise that the director had to tell him to be quiet.<ref>{{cite news |title=Feuilleton: Frankreich |work=Bayreuther Zeitung |volume=110 |issue=319 |date=November 17, 1857 |page=[https://books.google.com/books?id=iAFEAAAAcAAJ&pg=RA1-PP21 2079]}}</ref><ref>{{cite news |title=Theater, Muzik und Conversation: Theater-Neuigzeiten |work=Wiener Theaterzeitung |volume=51 |issue=266 |date=November 19, 1857 |page=[https://books.google.com/books?id=drdH0vDmxt4C&pg=PA1091 1091]}}</ref><ref>{{cite news |title=Verschiedenes |work=Innsbrucker Nachrichten |volume=4 |issue=271 |date=November 26, 1857 |page=[https://books.google.com/books?id=uij2DDme-GgC&pg=PA2126 2126]}}</ref><ref>{{cite news |title=Théâtres |work=La presse |date=November 12, 1857 |at=[https://gallica.bnf.fr/ark:/12148/bpt6k4778510/f3.item p. 3, col. 6]}}</ref>
+
+[[Johann Löwenthal]], making no mention of this game's being played at an opera, places it among three games which "were played in the months of October and November, 1858, in Paris".<ref name="Loewenthal">{{cite book |last=Löwenthal |first=Johann |title=Morphy's Games of Chess |location=London |publisher=Henry G. Bohn |year=1860 |pages=[https://books.google.com/books?id=jvQIAAAAQAAJ&pg=PA232 232–4]}}</ref> [[Max Lange]] states that the Opera Game was played in October during a performance of ''[[The Barber of Seville]].''<ref>{{cite book |last=Lange |first=Max |translator-last=Falkbeer |title=Paul Morphy, a Sketch from the Chess World |location=London |publisher=J. H. Starie |year=1860 |page=[https://books.google.com/books?id=51ZeAAAAcAAJ&pg=PA226 226]}}</ref><ref>{{cite book |last=Lange |first=Max |title=Paul Morphy. Sein Leben und Schaffen. |edition=3rd |location=Leipzig |publisher=Von Veit & Comp. |year=1894 |page=[https://books.google.com/books?id=irGiHTG9ZJEC&pg=PA210 210]}}</ref> David Lawson says that this game was played during a performance of ''The Barber of Seville,'' and that Edge's anecdote refers to an earlier occasion when Morphy played the duo at a performance of ''Norma.''<ref name="Winter"/> Chess historian [[Edward Winter (chess historian)|Edward Winter]] cites other authors who assert with no apparent contemporary source that the opera was ''[[La Cenerentola]]'' or ''[[The Marriage of Figaro]].''<ref name="Winter">{{cite web |last=Winter |first=Edward |title= Morphy v the Duke and Count |url=https://www.chesshistory.com/winter/extra/morphy.html |website=chesshistory.com}}</ref>
+
+Contemporary opera announcements in ''[[La Presse (French newspaper)|La presse]]'' record that there were performances of ''Norma'' at the ''Italiens'' on October 21,<ref>{{cite news |title=Théâtres |work=La presse |date=October 20, 1858 |at=[https://gallica.bnf.fr/ark:/12148/bpt6k478128q/f3.item p. 3, col. 5]}}</ref> 23,<ref>{{cite news |title=Théâtres |work=La presse |date=October 22, 1858 |at=[https://gallica.bnf.fr/ark:/12148/bpt6k4781301/f3.item p. 3, col. 5]}}</ref> 26,<ref>{{cite news |title=Théâtres |work=La presse |date=October 25, 1858 |at=[https://gallica.bnf.fr/ark:/12148/bpt6k4781335/f3.item p. 3, col. 6]}}</ref> and 30,<ref>{{cite news |title=Théâtres |work=La presse |date=October 29, 1858 |at=[https://gallica.bnf.fr/ark:/12148/bpt6k478137p/f3.item p. 3, col. 5]}}</ref> and performances of ''The Barber of Seville'' on November 4,<ref>{{cite news |title=Théâtres |work=La presse |date=November 3, 1858 |at=[https://gallica.bnf.fr/ark:/12148/bpt6k478141r/f3.item p. 3, col. 4]}}</ref> 13,<ref>{{cite news |title=Théâtres |work=La presse |date=November 12, 1858 |at=[https://gallica.bnf.fr/ark:/12148/bpt6k478150q/f3.item p. 3, col. 5]}}</ref> and 14; Lange's statements that the game was played in October and at a performance of ''The Barber of Seville'' are therefore irreconcilable.<ref name="Winter"/>
+
+[[George Frederick Pardon]] states that a different game of Morphy's against another opponent, [[Wincenty Budzyński]], was played during a performance of ''The Barber of Seville.''<ref>{{cite book |author=Captain Crawley [George Frederick Pardon] |title=The Handy Book of Games for Gentlemen |location=London |publisher=Chas. H. Clarke |year=1860 |page=[https://books.google.com/books?id=BvpfAAAAcAAJ&pg=PA234 234]}}</ref>
+
+==The game==
+White: Paul Morphy {{pad|2}} Black: Duke of Brunswick and Count Isouard {{pad|2}} [[Chess opening|Opening]]: [[Philidor Defence]] (''[[Encyclopaedia of Chess Openings|ECO]]'' C41) <br />Paris, October/November 1858<ref name="Sergeant">{{cite book |last=Sergeant |first=Philip W. |title=Morphy's Games of Chess |year=1957 |isbn=0486203867 |publisher=Dover |pages=149–150}}</ref><ref name="Winter"/>
+
+'''1. e4 e5 2. Nf3 d6'''
+:This is [[Philidor's Defence]], named after [[François-André Danican Philidor]], the leading chess master of the second half of the 18th century and a pioneer of modern chess strategy. He was also a noted opera composer. It is a solid opening, but slightly passive, and it ignores the important d4-square. Most modern players prefer 2...Nc6 or 2...Nf6, [[Petrov Defence|Petrov's Defence]].
+
+'''3. d4 Bg4{{chesspunc|?}}'''
+:[[Philidor Defence#Black's third-move alternatives|3...Bg4]] has long been considered inferior.<ref>{{cite book |last=von Bilguer |first=Paul Rudolf |author-link=Paul Rudolf von Bilguer |url=https://books.google.com/books?id=tPxdAAAAcAAJ&q=Philidor&pg=PA46 |title=Handbuch des Schachspiels |year=1843 }}</ref><ref name="Steinitz">{{cite book |last=Steinitz |first=Wilhelm |title=The Modern Chess Instructor |volume=I |location=New York |publisher=G. P. Putnam's Sons |year=1889 |url=https://books.google.com/books?id=7pbH2vLCalAC |pages=158–9}}</ref> [[Bobby Fischer]], in his analysis of the game, called it a weak move. Today [[Philidor Defence#3.d4 exd4|3...exd4]] or [[Philidor Defence#Hanham Variation|3...Nf6]] are more commonly played. 3...Nd7, the Hanham Variation, intends to establish a solid position with a strongpoint on e5, although White can cause Black difficulties with 4.Bc4 c6 5.0-0 Be7 6.dxe5 dxe5 7.Ng5!. Philidor's original idea, [[Philidor Defence#Philidor Countergambit|3...f5]], is a risky alternative.
+
+'''4. dxe5 Bxf3'''
+:If 4...dxe5, then 5.Qxd8+ Kxd8 6.Nxe5 and White wins a [[Pawn (chess)|pawn]] and Black has lost the ability to [[castling|castle]], and White is threatening Nxf7+ winning the [[Rook (chess)|rook]]. If 4...Qe7, White remains a pawn up with 5.Qd5.  Black, however, did have the option of 4...Nd7 5.exd6 Bxd6. In this position, Black is down a pawn but has some [[Compensation (chess)|compensation]] in the form of better [[Chess opening#Common aims in opening play|development]].
+
+'''5. Qxf3'''
+:Steinitz's recommendation 5.gxf3 dxe5 6.Qxd8+ Kxd8 7.f4 is also good; [[Géza Maróczy|Maróczy]], however, gives White the upper hand in the [[Endgame (chess)|endgame]].<ref>{{cite book |editor-last=Matanović |editor-first=Aleksandar |editor-link=Aleksandar Matanović |title=[[Encyclopaedia of Chess Openings]] |publisher=[[Chess Informant]] |location=Yugoslavia |volume=C |edition=2nd |year=1981 |page=196, n. 7 |isbn= }}</ref> Morphy prefers to keep the [[Queen (chess)|queens]] on. After Black {{chessgloss|recaptures}} the pawn on e5, White has a significant lead in development. A recapture with the queen is the most natural as it keeps a healthy {{Chessgloss|kingside}} [[pawn structure]].
+
+'''5... dxe5 6. Bc4 Nf6?'''
+:Steinitz remarks that 3...Bg4 was not good, "and this is worse."<ref name="Steinitz"/> This seemingly sound developing move runs into a surprising {{chessgloss|refutation}}. After White's next move, both f7 and b7 will be under attack. Better would have been to directly protect the f7-pawn with 6...Qf6 or 6...Qd7{{chesspunc|!?}} (Maróczy), making White's next move less potent.
+
+{{chess diagram
+ |floatright
+ |
+ |rd|nd|  |  |kd|bd|  |rd
+ |pd|pd|pd|  |qd|pd|pd|pd
+ |  |  |  |  |  |nd|  |  
+ |  |  |  |  |pd|  |  |  
+ |  |  |bl|  |pl|  |  |  
+ |  |ql|  |  |  |  |  |  
+ |pl|pl|pl|  |  |pl|pl|pl
+ |rl|nl|bl|  |kl|  |  |rl
+ |Position after 7...Qe7
+}}
+'''7. Qb3 Qe7''' (diagram)
+:Black's only reasonable move. White was threatening mate in two, for example, 7...Nc6 8.Bxf7+ Ke7 (or Kd7) 9.Qe6{{chessAN|#}}. 7...Qd7 loses the rook to 8.Qxb7 followed by 9.Qxa8 (since 8...Qc6? would lose the queen to 9.Bb5).{{pb}}Although this move prevents immediate disaster, Black blocks the f8-[[bishop (chess)|bishop]], impeding development and kingside castling.
+
+'''8. Nc3'''
+:Morphy could have won a pawn by 8.Qxb7 Qb4+ 9.Qxb4 Bxb4+. White can also win more material with 8.Bxf7+ Qxf7 9.Qxb7, but Black has dangerous counterplay after 9...Bc5{{chesspunc|!}} and 10.Qxa8 0-0, or 10.Qc8+ Ke7 11.Qxh8 Bxf2+!. "But that would have been a butcher's method, not an artist's." ([[Emanuel Lasker|Lasker]]).<ref>{{cite journal |title=Games: No. 32 |journal=The Chess Player's Scrap Book |volume=I |issue=5 |date=May 1907 |page=[https://books.google.com/books?id=twlBAAAAYAAJ&pg=PA68 68]}}</ref><ref name="Sergeant" /> In keeping with his style, Morphy prefers rapid development and [[Initiative (chess)|initiative]] over material.
+
+'''8... c6'''
+:The best move, allowing Black to defend his pawn while strengthening the {{chessgloss|light squares}}, which have already been weakened by Black trading off his light-square bishop.
+
+'''9. Bg5 b5?'''
+:Black attempts to drive away the bishop and gain some {{chessgloss|time}}, but this move allows Morphy a strong [[sacrifice (chess)|sacrifice]] to keep the initiative. This move loses but it is difficult to find anything better; for example 9...Na6 10.Bxf6 gxf6 11.Bxa6 bxa6 12.Qa4 Qb7 and Black's position is very weak.
+
+'''10. Nxb5{{chesspunc|!}}'''
+:Morphy chooses not to retreat the bishop, which would allow Black to gain time for development. Steinitz called this "the first link in the chain of a most beautiful combination."<ref name="Steinitz"/> Löwenthal said that this move and those that follow "display a depth and accuracy to which too high praise cannot be awarded."<ref name="Loewenthal"/>
+
+'''10... cxb5'''
+:Black could have prolonged the game by playing 10...Qb4+, forcing the exchange of queens, but White wins comfortably after either 11.Nc3 or 11.Qxb4 Bxb4+ 12.c3!
+
+'''11. Bxb5+'''
+:Not 11.Bd5? Qb4+, unpinning the knight and allowing the rook to evade capture.
+
+'''11... Nbd7 '''
+:11...Kd8 holds out longer, but 12.0-0-0+ still gives White a winning attack.
+
+{{chess diagram
+ |floatright
+ |
+ |  |  |  |rd|kd|bd|  |rd
+ |pd|  |  |nd|qd|pd|pd|pd
+ |  |  |  |  |  |nd|  |  
+ |  |bl|  |  |pd|  |bl|  
+ |  |  |  |  |pl|  |  |  
+ |  |ql|  |  |  |  |  |  
+ |pl|pl|pl|  |  |pl|pl|pl
+ |  |  |kl|rl|  |  |  |rl
+ |Position after 12...Rd8
+}}
+'''12. 0-0-0 Rd8''' (diagram)
+:The combination of the [[pin (chess)|pins]] on the [[knight (chess)|knights]] and the [[open file]] for White's rook will lead to Black's defeat. If 12...0-0-0, 13.Ba6+ Kc7 14.Qb7#.<ref name="500games">{{cite book |last1=Tartakower |first1=S. |author-link1=Savielly Tartakower |last2=Du Mont |first2=J. |author-link2=Julius du Mont |title=500 Master Games of Chess |location=New York |publisher=Dover Publications |year=1975 |orig-year=1952 |isbn=978-0-486-23208-9 |page=202}}</ref>
+
+'''13. Rxd7 Rxd7'''
+:Removing another defender. Steinitz calls Morphy's move as "all powerful and exact."<ref name="Steinitz"/>
+
+'''14. Rd1'''
+:White's piece activity is in marked contrast to Black's passivity. Black's d7-rook cannot be saved, since it is pinned to the [[king (chess)|king]] by the bishop and attacked by the rook, and though the knight defends it, the knight is pinned to the queen.
+
+'''14... Qe6'''
+:Qe6 is a futile attempt to unpin the knight (allowing it to defend the rook) and offer a queen trade, to take some pressure out of the white attack. Even if Morphy did not play his next crushing move, he could have always traded his bishop for the knight, followed by winning the rook.
+
+'''15. Bxd7+ Nxd7'''
+:If 15...Qxd7, then 16.Qb8+ Ke7 17.Qxe5+ Kd8 18.Bxf6+ gxf6 19.Qxf6+ Kc8 20.Rxd7 Kxd7 21.Qxh8 and White is clearly winning. Moving the king leads to mate: 15...Ke7 16.Qb4+ Qd6 (16...Kd8 17.Qb8+ Ke7 18.Qe8#) 17.Qxd6+ Kd8 18.Qb8+ Ke7 19.Qe8# or 15...Kd8 16.Qb8+ Ke7 17.Qe8#.
+
+'''16. Qb8+!'''
+:Morphy finishes with a [[queen sacrifice]]. "A sparkling finish." ([[Savielly Tartakower|Tartakower]])<ref name="500games"/>
+
+'''16... Nxb8 17. Rd8{{chessAN|#}} {{chessAN|1–0}}'''
+
+Steinitz praises this "very fine finish to a most elegant game."<ref name="Steinitz"/> Sergeant remarks, "No doubt the opposition was weak; but Morphy's method of overcoming it was most beautifully logical—a [[Damascus steel|Damascus]] blade cutting a silk cushion."<ref name="Sergeant"/>
+
+{{chess diagram
+ |floatleft
+ |
+ |  |nd|  |rl|kd|bd|  |rd
+ |pd|  |  |  |  |pd|pd|pd
+ |  |  |  |  |qd|  |  |  
+ |  |  |  |  |pd|  |bl|  
+ |  |  |  |  |pl|  |  |  
+ |  |  |  |  |  |  |  |  
+ |pl|pl|pl|  |  |pl|pl|pl
+ |  |  |kl|  |  |  |  |  
+ |Final position after 17.Rd8#. White [[Checkmate|mates]] with his two remaining pieces.  
+}}
+{{clear left}}
+This [[checkmate patterns|mating pattern]] is sometimes called the "opera mate" in reference to this game.<ref>[[Jonathan Tisdall]], ''Improve Your Chess Now'', Everyman Chess, 1997, pp. 192, 194, 201–202, {{ISBN|1-85744-156-7}} </ref>  Other than the king, all of White's remaining [[Chess piece#Definitions|pieces]] play a role in the checkmate.  Therefore, the position satisfies the definition of an [[economical mate]]. ''Economical mate'' is one of a few terms used by [[chess problem composer]]s to describe the [[Chess aesthetics|aesthetic]] properties of a checkmate position; related concepts include [[pure mate]], [[model mate]], and [[ideal mate]].<ref name="Hooper">{{cite book |last1=Hooper |first1=David |author1-link=David Vincent Hooper |last2=Whyld |first2=Kenneth |author2-link=Kenneth Whyld |year=1996 |orig-year=first pub. 1992 |title=The Oxford Companion to Chess |edition=second |publisher=Oxford University Press |location=Oxford |isbn=9780198661641 |title-link=The Oxford Companion to Chess |pages=179, 262, 326-327 }}</ref><ref name="Horton">{{cite book |last=Horton |first=Byrne J. |year=1959 |title=Dictionary of Modern Chess |publisher=Philosophical Library |pages=56, 133-134, 164 }}</ref>  The final position nearly satisfies the criteria of a model mate, but fails on one condition: there are two reasons why the black king cannot be moved to the square f8.  It is occupied by a bishop of the same colour, and it is guarded by the white rook.
+{{clear}}
+
+{{ill|Tommaso Cambray-Digny|it}} celebrated this game in a poem titled "Scacchi e Musica."<ref>{{cite journal |last=de Cambray-Digny |first=Tommaso |title=Scacchi e Musica |journal=Nuova rivista degli scacchi |volume=X |issue=9 |date=October–November 1884 |pages=[https://books.google.com/books?id=xNtYAAAAYAAJ&pg=PA317 317–23]}}</ref>
+
+==References==
+{{reflist}}
+
+==Further reading==
+* ''The Exploits & Triumphs in Europe of Paul Morphy the Chess Champion'' by Frederick Milne Edge, with a new introduction by David Lawson. Dover 1973; 203 pages. {{ISBN|0-486-22882-7}}
+*{{Citation |last=Kasparov |first=Garry |authorlink=Garry Kasparov |year=2003 |title=[[My Great Predecessors]], part I |publisher = [[Everyman Chess]] |isbn= 1-85744-330-6 |pages=39–40 }}
+
+==External links==
+* [http://archives.problemiste.free.fr/MatOpera_Exercices/MatOpera.html Le mat de l'opéra] {{in lang|fr}}, variations of the game's conclusion in other chess problems and games, July 2, 2008 
+* [http://en.chessbase.com/post/rare-video-of-bobby-fischer-analyzing--2-161013 Commentary on the game] by [[Bobby Fischer]] for Yugoslav television
+* {{cite web |url=http://www.chessgames.com/perl/chessgame?gid=1233404 |title=Paul Morphy vs Duke Karl / Count Isouard, Paris 1858 |website=[[Chessgames.com]] }}
+
+[[Category:Chess games]]
+[[Category:Chess in France]]
+[[Category:Opera history]]
+[[Category:1858 in chess]]
+[[Category:1858 in France]]
+[[Category:October 1858]]
+[[Category:1850s in Paris]]
+[[Category:Nicknamed sporting events]]

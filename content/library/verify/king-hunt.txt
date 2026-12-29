@@ -1,0 +1,89 @@
+{{Short description|Chess terminology}}
+In [[chess]], a '''king hunt''' is a [[Chess tactic|tactical]] motif in which the opponent's [[King (chess)|king]] is exposed and subjected to a series of [[Check (chess)|checks]]. Sometimes the king is drawn across the board and is [[Checkmate|mated]] in enemy territory. It is critical in such situations that the entire sequence is {{chessgloss|forced move|forced}} and the opponent is not given an opportunity to organize a defense.<ref>{{cite book | author = George Huczek | title = A to Z Chess Tactics| publisher = Batsford | isbn = 978-1-8499-4446-5 | pages = 1–349 | year = 2017 }}</ref>
+{{AN chess|pos=toc}}
+
+== Examples ==
+One of the most famous king hunts occurred in [[Edward Lasker|Lasker]]–[[George Alan Thomas|Thomas]], 1912.<ref>{{cite web |url=https://www.chessgames.com/perl/chessgame?gid=1259009 |title=Edward Lasker vs. George Alan Thomas (1912), London, England |website=[[ChessGames.com]] |access-date= 23 December 2020 }}</ref> In the position in the diagram, Lasker played 1.Qxh7+; the entire sequence is {{chessgloss|forced mate|forced}} and the final move 8.Kd2 delivers mate. Lasker could also have mated by [[castling queenside]] (8.0-0-0#).
+{|align="left" border="0" cellpadding="1" cellspacing="0"
+|-valign="top"
+|
+{{Chess diagram 
+| floatleft
+|
+|rd|nd|  |  |  |rd|kd|
+|pd|bd|pd|pd|qd|  |pd|pd
+|  |pd|  |  |pd|bd|  |
+|  |  |  |  |nl|  |  |ql
+|  |  |  |pl|nl|  |  |
+|  |  |  |bl|  |  |  |
+|pl|pl|pl|  |  |pl|pl|pl
+|rl|  |  |  |kl|  |  |rl
+|1.Qxh7+ Kxh7 2.Nxf6+ Kh6 3.Neg4+ Kg5 4.h4+ Kf4 5.g3+ Kf3 6.Be2+ Kg2 7.Rh2+ Kg1 8.Kd2{{chessAN|#}}
+}}
+|
+{{Chess diagram 
+| floatleft
+| 
+|rd|nd|  |  |  |rd|  |
+|pd|bd|pd|pd|qd|  |pd|
+|  |pd|  |  |pd|nl|  |
+|  |  |  |  |  |  |  |
+|  |  |  |pl|  |  |nl|pl
+|  |  |  |  |  |  |pl|
+|pl|pl|pl|kl|bl|pl|  |rl
+|rl|  |  |  |  |  |kd| 
+|Final position after 8.Kd2#
+}}
+|}  
+{{clear}}
+
+When two unevenly matched players are paired against each other, it is possible for the stronger player to force the opponent's king to be checkmated on an arbitrary square of their choosing, using king hunting techniques. An instructional position is shown below, where the stronger player has the White pieces and checkmates the lone Black king on the second rank, with all of White's first rank pieces returned to their starting positions.
+{|align="left" border="0" cellpadding="1" cellspacing="0"
+|-valign="top"
+|
+{{Chess diagram
+| floatleft
+|
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |ql|
+|  |kd|  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|rl|nl|bl|  |kl|bl|nl|rl
+| Position after 1.Ra1. Black's only legal move is 1...Kc2.
+}}
+|
+{{Chess diagram
+| floatleft
+|
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |kd|  |  |  |  |
+|rl|nl|bl|ql|kl|bl|nl|rl
+| Final position after 2.Qd1#
+}}
+|}  
+{{clear}}
+
+== See also ==
+*[[Chess tactic]]
+*[[King walk]] &ndash; ''voluntary'' king advances or lateral journeys
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://www.chesshistory.com/winter/extra/walkabouts.html "Royal Walkabouts"] by [[Edward Winter (chess historian)|Edward Winter]]
+* [https://www.chesshistory.com/winter/extra/laskerthomas.html "Chaos in a Miniature"] by [[Edward Winter (chess historian)|Edward Winter]]
+
+{{DEFAULTSORT:King hunt}}
+ [[Category:Chess tactics]]
+
+
+{{Chess-stub}}
