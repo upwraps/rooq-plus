@@ -2,7 +2,7 @@
   import ThemeCells from './ThemeCells.svelte';
   import { THEME_GROUPS, THEMES, themeName } from './themes';
   import { progress } from './progress.svelte';
-  import { today } from '../loop/today.svelte';
+  import { today } from '../loop/today-state.svelte';
   import { pct } from './util';
   import { icons } from '../icons';
 

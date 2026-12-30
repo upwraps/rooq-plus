@@ -9,7 +9,7 @@
   import { route, linkClick } from '../route.svelte';
   import { analysis as an } from '../analysis.svelte';
   import { review } from '../review.svelte';
-  import { play } from '../play.svelte';
+  import { play } from '../play-state.svelte';
   import { history, type PlayedGame } from '../history.svelte';
   import { themeCounts } from '../puzzles/data';
   import { learnTitle } from '../learn/title.svelte';

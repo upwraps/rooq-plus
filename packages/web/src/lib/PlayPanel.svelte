@@ -2,7 +2,7 @@
   /** Play setup's one panel: who you play, every opponent, the CPU's options, your side, time and Play. */
   import { STANDARD_FEN } from '@rooq/rules';
   import { TEMPERAMENT_NAME, LADDER } from '@rooq/bots';
-  import { play, type Pick } from './play.svelte';
+  import { play, type Pick } from './play-state.svelte';
   import { brain } from './brain.svelte';
   import { isEngine, bandText, THINK, STYLES, strengthText } from './engines';
   import Avatar from './Avatar.svelte';

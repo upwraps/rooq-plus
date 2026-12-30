@@ -1,6 +1,6 @@
 <script lang="ts">
   /** The CPU's level as one menu button (like the time menu): Level 1 to 10 and Max, each with its rating. */
-  import { play } from './play.svelte';
+  import { play } from './play-state.svelte';
   import { LEVELS, strengthText } from './engines';
   import { icons } from './icons';
 

@@ -2,11 +2,11 @@
   import { untrack } from 'svelte';
   import { route } from '../route.svelte';
   import { icons } from '../icons';
-  import { play } from '../play.svelte';
+  import { play } from '../play-state.svelte';
   import PuzzleSolve from '../puzzles/PuzzleSolve.svelte';
   import LessonPlay from '../learn/LessonPlay.svelte';
   import { deckSource, themeRound } from './sources';
-  import { today, GAME_TC, type Part, type PartKey } from './today.svelte';
+  import { today, GAME_TC, type Part, type PartKey } from './today-state.svelte';
   import { loop } from './loop.svelte';
   import { weakest } from './weak';
   import { LEVELS } from './skills';

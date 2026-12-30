@@ -2,7 +2,7 @@
 import { Position } from '@rooq/rules';
 import { lineSan, playLine } from '@rooq/review';
 import { analysis } from '../analysis.svelte';
-import { play } from '../play.svelte';
+import { play } from '../play-state.svelte';
 import { route } from '../route.svelte';
 import type { Lesson, Step } from './types';
 

@@ -1,7 +1,7 @@
 <script lang="ts">
   import { route } from '../route.svelte';
   import { icons } from '../icons';
-  import { today, type PartKey } from './today.svelte';
+  import { today, type PartKey } from './today-state.svelte';
   import { loop } from './loop.svelte';
 
   /** Home's first row: today's parts and one button; once done, the streak and what the day came to */

@@ -2,7 +2,7 @@
   import { onMount } from 'svelte';
   import { analysis as an } from './analysis.svelte';
   import { route } from './route.svelte';
-  import { play } from './play.svelte';
+  import { play } from './play-state.svelte';
   import { brain } from './brain.svelte';
   import PlayBoard from './PlayBoard.svelte';
   import PlayerRow from './PlayerRow.svelte';

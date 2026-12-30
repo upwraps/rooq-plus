@@ -4,7 +4,7 @@
   import { icons } from '../icons';
   import { loop } from './loop.svelte';
   import { deck, ROUND } from './deck.svelte';
-  import { today } from './today.svelte';
+  import { today } from './today-state.svelte';
   import { weakest, type SkillState } from './weak';
   import { GROUPS, LEVELS } from './skills';
   import { XP, FREEZE_MAX, FREEZE_EVERY, addDays, dayOf, stillNeeded, type Act } from './core';

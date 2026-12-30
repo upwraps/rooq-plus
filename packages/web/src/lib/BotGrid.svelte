@@ -5,7 +5,7 @@
    * The chosen opponent's line is in the panel header, so the cells carry no descriptions to cut.
    */
   import { LADDER } from '@rooq/bots';
-  import { play } from './play.svelte';
+  import { play } from './play-state.svelte';
   import { strengthText } from './engines';
   import Avatar from './Avatar.svelte';
 

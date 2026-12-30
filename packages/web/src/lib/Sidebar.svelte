@@ -5,7 +5,7 @@
   import { ui } from './ui.svelte';
   import Logo from './Logo.svelte';
   import MiniBoard from './MiniBoard.svelte';
-  import { play } from './play.svelte';
+  import { play } from './play-state.svelte';
 
   let { onnav }: { onnav: (m: Mode) => void } = $props();
   const items: [Mode, string, keyof typeof icons][] = [

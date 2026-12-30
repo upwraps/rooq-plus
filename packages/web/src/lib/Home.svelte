@@ -1,6 +1,6 @@
 <script lang="ts">
   import { STANDARD_FEN, mainline, parsePgn } from '@rooq/rules';
-  import { play } from './play.svelte';
+  import { play } from './play-state.svelte';
   import { history } from './history.svelte';
   import { review, type Recent } from './review.svelte';
   import { isEngine, bandText, strengthText, youInBotGame, CPU_LINE } from './engines';
@@ -15,7 +15,7 @@
   import DailyCard from './puzzles/DailyCard.svelte';
   import LearnRow from './learn/LearnRow.svelte';
   import TodayCard from './loop/TodayCard.svelte';
-  import { today } from './loop/today.svelte';
+  import { today } from './loop/today-state.svelte';
   import RatingCard from './puzzles/RatingCard.svelte';
   import ModeGrid from './puzzles/ModeGrid.svelte';
   import { icons } from './icons';

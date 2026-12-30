@@ -1,7 +1,7 @@
 <script lang="ts">
   import { LADDER, TEMPERAMENT_NAME, type Persona } from '@rooq/bots';
   import { onMount } from 'svelte';
-  import { play } from './play.svelte';
+  import { play } from './play-state.svelte';
   import { GROUPS, groupOf } from './marks';
   import { LEVELS, CPU_LINE } from './engines';
   import { route } from './route.svelte';

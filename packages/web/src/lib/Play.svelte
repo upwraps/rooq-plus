@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { play } from './play.svelte';
+  import { play } from './play-state.svelte';
   import PlaySetup from './PlaySetup.svelte';
   import PlayGame from './PlayGame.svelte';
   import type { Color } from '@rooq/rules';

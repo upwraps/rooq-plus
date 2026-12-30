@@ -1,6 +1,6 @@
 <script lang="ts">
   /** One time control button; the choices open in one menu: a row per speed, three choices each, thin dividers. */
-  import { play, TIME_CONTROLS } from './play.svelte';
+  import { play, TIME_CONTROLS } from './play-state.svelte';
   import { icons } from './icons';
   /** down: the menu opens below the button (where it covers nothing you need while choosing) */
   /** value + onpick: a time of its own (online games), not the bot game's */

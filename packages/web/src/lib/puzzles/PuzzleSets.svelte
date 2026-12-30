@@ -1,6 +1,6 @@
 <script lang="ts">
   import Info from '../Info.svelte';
-  import { today } from '../loop/today.svelte';
+  import { today } from '../loop/today-state.svelte';
   import { buildSet, loadIndex, bandOf, type PackIndex } from './data';
   import { progress } from './progress.svelte';
   import { THEME_GROUPS, THEMES, themeName } from './themes';

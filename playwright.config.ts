@@ -10,7 +10,10 @@ export default defineConfig({
   webServer: process.env.BASE_URL
     ? undefined
     : {
-        command: 'cd packages/web && HARNESS=1 npx vite build --logLevel warn && npx vite preview --outDir dist-test --port 4173 --strictPort --host 127.0.0.1',
+        // env and cwd here rather than in the command, so it also runs from cmd.exe and PowerShell
+        command: 'npx vite build --logLevel warn && npx vite preview --outDir dist-test --port 4173 --strictPort --host 127.0.0.1',
+        cwd: 'packages/web',
+        env: { HARNESS: '1' },
         url: 'http://127.0.0.1:4173/',
         reuseExistingServer: false,
         timeout: 120_000,

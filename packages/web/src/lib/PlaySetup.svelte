@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { play, TIME_CONTROLS } from './play.svelte';
+  import { play, TIME_CONTROLS } from './play-state.svelte';
   import { isEngine, bandText, strengthText } from './engines';
   import { settings } from './settings.svelte';
   import PlayPanel from './PlayPanel.svelte';

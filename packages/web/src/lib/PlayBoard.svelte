@@ -3,7 +3,7 @@
   import { playSound } from './sound';
   import { createBoard, type RooqBoard } from '@rooq/board';
   import { Position, type Role } from '@rooq/rules';
-  import { play } from './play.svelte';
+  import { play } from './play-state.svelte';
   import { settings, BRUSHES } from './settings.svelte';
 
   let el: HTMLDivElement;

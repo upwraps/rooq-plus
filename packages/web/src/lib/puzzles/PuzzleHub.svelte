@@ -4,7 +4,7 @@
   import ModeGrid from './ModeGrid.svelte';
   import ThemeCells from './ThemeCells.svelte';
   import { progress } from './progress.svelte';
-  import { today } from '../loop/today.svelte';
+  import { today } from '../loop/today-state.svelte';
   import Info from '../Info.svelte';
   import { themeName } from './themes';
   import { attemptMotif } from './explain';

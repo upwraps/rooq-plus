@@ -2,6 +2,12 @@ import { expect, test, type Page } from '@playwright/test';
 
 test.setTimeout(120_000);
 
+// the puzzle packs are not in the repository (scripts/puzzles/build.py makes them): without them these tests cannot run
+test.beforeAll(async ({ request }) => {
+  const r = await request.get('/puzzles/v1/index.json');
+  test.skip(!r.ok() || !(r.headers()['content-type'] ?? '').includes('json'), 'no puzzle packs in packages/web/public/puzzles (see README)');
+});
+
 type S = { moves: string[]; ply: number; phase: string; fen: string; color: string; wrong?: string; id?: string; themes?: string[]; rating?: number };
 const state = (page: Page) => page.evaluate(() => {
   const s = (globalThis as unknown as { __rqSolver?: { puzzle: { moves: string[]; id: string; themes: string[]; rating: number } | null; ply: number; phase: string; fen: string; color: string; anyWrong(): string | undefined } }).__rqSolver;
