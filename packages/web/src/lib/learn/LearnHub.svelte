@@ -128,7 +128,7 @@
               {@const r = learn.doc.lessons[l.id]}
               {@const th = thumbOf(l)}
               <li class="node {st.cls}" class:next={nx?.lesson.id === l.id}>
-                <svelte:element this={st.cls === 'locked' ? 'span' : 'a'} class="tile" class:off={st.cls === 'locked'} href={st.cls === 'locked' ? undefined : '/learn/lesson/' + l.id} role={st.cls === 'locked' ? 'link' : undefined} aria-disabled={st.cls === 'locked' ? 'true' : undefined} onclick={(e: MouseEvent) => { if (st.cls !== 'locked') linkClick(e, () => go('lesson/' + l.id)); }} data-testid="learn-lesson" data-lesson={l.id} data-state={st.cls} aria-label="{l.check ? l.title : 'Lesson ' + (j + 1) + ': ' + l.title}, {st.t}">
+                <svelte:element this={st.cls === 'locked' ? 'span' : 'a'} class="tile" class:off={st.cls === 'locked'} href={st.cls === 'locked' ? undefined : '/learn/lesson/' + l.id} role={st.cls === 'locked' ? 'link' : undefined} aria-disabled={st.cls === 'locked' ? 'true' : undefined} onclick={(e: MouseEvent) => { if (st.cls !== 'locked') linkClick(e, () => go('lesson/' + l.id)); }} data-testid="learn-lesson" data-lesson={l.id} data-state={st.cls}>
                   <span class="thumb">
                     {#if l.check}<span class="flagt">{@html icons.flag}</span>
                     {:else if th.piece}<span class="pc" style="background-image: url('/pieces/{settings.pieces}/{th.piece}.svg')"></span>
@@ -139,6 +139,7 @@
                   <b>{l.title}</b>
                   {#if r}<span class="stars" aria-label="{starsOf(r.best)} of 3 stars">{#each [1, 2, 3] as s (s)}<i class:on={s <= starsOf(r.best)}>★</i>{/each}</span>
                   {:else if nx?.lesson.id === l.id}<span class="go">Up next</span>{/if}
+                  <span class="sr-only">, {st.t}</span>
                 </svelte:element>
               </li>
             {/each}

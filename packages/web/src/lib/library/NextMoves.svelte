@@ -22,11 +22,11 @@
     <div class="nh" aria-hidden="true"><span>Move</span><span class="r">Games</span><span class="three"><i>White</i><i>Draw</i><i>Black</i></span></div>
     {#each shown as m (m[0])}
       {@const g = m[1] + m[2] + m[3]}
-      <button class="nx" class:mk={m[0] === mark} onclick={() => onpick(m)} aria-label="{label(m[0])}: {g} games, White wins {pct(m[1], g)}%, draws {pct(m[2], g)}%, Black wins {pct(m[3], g)}%">
+      <button class="nx" class:mk={m[0] === mark} onclick={() => onpick(m)}>
         <b class="tabular">{label(m[0])}</b>
-        <span class="r tabular">{g.toLocaleString('en-GB')}</span>
+        <span class="r tabular">{g.toLocaleString('en-GB')}</span><span class="sr-only"> games,</span>
         <span class="three">
-          <span class="nums tabular"><i>{pct(m[1], g)}%</i><i>{pct(m[2], g)}%</i><i>{pct(m[3], g)}%</i></span>
+          <span class="nums tabular"><i><span class="sr-only">White wins </span>{pct(m[1], g)}%</i><i><span class="sr-only">, draws </span>{pct(m[2], g)}%</i><i><span class="sr-only">, Black wins </span>{pct(m[3], g)}%</i></span>
           <span class="wdb" aria-hidden="true"><span class="w" style="width: {(m[1] / g) * 100}%"></span><span class="d" style="width: {(m[2] / g) * 100}%"></span><span class="b" style="width: {(m[3] / g) * 100}%"></span></span>
         </span>
       </button>

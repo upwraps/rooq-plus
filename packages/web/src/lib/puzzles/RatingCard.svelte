@@ -51,7 +51,7 @@
     <div class="chart" bind:clientWidth={w} bind:clientHeight={ch} data-testid="rating-chart">
       {#if hist.length < 2}
         <!-- no line yet: an empty chart (a hairline where the line will run), not a box with words in it -->
-        <div class="nochart" aria-label="No rating line yet" data-testid="rating-chart-empty"></div>
+        <div class="nochart" role="img" aria-label="No rating line yet" data-testid="rating-chart-empty"></div>
       {:else if chart}
         <svg width={w} height={H} aria-label="Rating over the last {n} puzzles">
           {#each [chart.hi, chart.mid, chart.lo] as v (v)}
