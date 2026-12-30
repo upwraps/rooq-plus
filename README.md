@@ -4,7 +4,7 @@
 
 A free chess site: bots that play like people of each level, game reviews with no daily limit, puzzles, lessons, an opening library and online games. No ads and no paid tier.
 
-**Play: https://rooq.sayer.dev**
+**Play: **
 
 ## What's in here
 
