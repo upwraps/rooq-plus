@@ -21,7 +21,7 @@
   import { settings } from './lib/settings.svelte';
   import EvalBar from './lib/EvalBar.svelte';
   import { onlineTitle } from './lib/online/title.svelte';
-  import { play } from './lib/play.svelte';
+  import { play } from './lib/play-state.svelte';
   import { ui } from './lib/ui.svelte';
   import { opponentById } from './lib/engines';
   import { loadExplorer } from './lib/library/explorer';
@@ -37,6 +37,7 @@
   import { pathTo } from '@rooq/rules';
   import { themeName } from './lib/puzzles/themes';
   import { material } from './lib/material';
+  import { downloadText, pgnFileName } from './lib/pgnfile';
   import { pages, parts, ready } from './lib/pages.svelte';
   import type { OpeningBook } from '@rooq/review';
 
@@ -271,6 +272,12 @@
     route.go(play.phase === 'setup' ? 'play' : 'bots');
   }
 
+  function savePgn() {
+    const pgn = an.pgn();
+    downloadText(pgnFileName(pgn), pgn);
+    say('PGN saved');
+  }
+
   async function copyFen() {
     await copy(an.node.fen, 'FEN');
   }
@@ -292,6 +299,7 @@
         : { label: 'Review this game', action: () => { review.you = undefined; navigate('review'); } },
       { label: 'Paste PGN or FEN', action: () => openImport() },
       { label: 'Copy PGN', action: () => copy(an.pgn(), 'PGN') },
+      { label: 'Download PGN', action: () => savePgn() },
       { label: 'Copy FEN', action: () => copy(an.node.fen, 'FEN') },
       { label: 'Copy link', action: () => copy(link(), 'Link') },
       { label: 'Play this out vs a bot', action: () => playThisOut(), sep: true },

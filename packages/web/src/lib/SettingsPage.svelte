@@ -9,6 +9,7 @@
   import { icons } from './icons';
   import { history } from './history.svelte';
   import { playSound, previewTheme } from './sound';
+  import { downloadText, gamesToPgn } from './pgnfile';
 
   let confirmReset = $state(false);
   let keysOpen = $state(false);
@@ -69,6 +70,10 @@
     try { localStorage.removeItem('rooq.bots.v1'); } catch { /* ignore */ }
     history.clear();
     confirmReset = false;
+  }
+  function exportGames() {
+    const day = new Date().toISOString().slice(0, 10);
+    downloadText(`rooq-games-${day}.pgn`, gamesToPgn(history.games));
   }
   function pickSound(t: SoundTheme) {
     settings.sound = t;
@@ -145,7 +150,10 @@
         <span class="k">Your games</span>
         <div class="data">
           <span>Kept in this browser only.</span>
-          <button class="btn" class:armed={confirmReset} onclick={reset} data-testid="reset-games">{@html icons.close}{confirmReset ? 'Delete all games?' : 'Delete my games'}</button>
+          <div class="acts">
+            <button class="btn" onclick={exportGames} disabled={!history.games.length} title={history.games.length ? 'Save all ' + history.games.length + ' games as one PGN file' : 'No games yet'} data-testid="export-games">{@html icons.import}Download as PGN</button>
+            <button class="btn" class:armed={confirmReset} onclick={reset} data-testid="reset-games">{@html icons.close}{confirmReset ? 'Delete all games?' : 'Delete my games'}</button>
+          </div>
         </div>
       </div>
     </div>
@@ -210,6 +218,7 @@
   input { width: 320px; height: var(--ctl); border-radius: var(--rc); background: var(--c2); border: 1px solid var(--div); color: var(--t1); font: inherit; font-size: 14.5px; font-weight: 550; padding: 0 12px; outline: none; }
   input:focus { border-color: var(--accR); }
   .seg { flex: none; }
+  .acts { display: flex; gap: 8px; flex-wrap: wrap; }
   .btn.armed { background: var(--blunder); border-color: var(--blunder); color: #fff; }
   .themes { display: grid; grid-template-columns: repeat(5, 120px); gap: 1px; background: var(--div); border: 1px solid var(--div); border-radius: var(--rc); overflow: hidden; }
   .themes button { appearance: none; border: 0; background: var(--c2); padding: 10px 6px; display: grid; justify-items: center; gap: 8px; cursor: pointer; font-size: 13px; font-weight: 600; color: var(--t1); white-space: nowrap; }
