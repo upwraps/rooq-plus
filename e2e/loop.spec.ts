@@ -1,5 +1,12 @@
 import { expect, test, type Page } from '@playwright/test';
 
+/** data that is not in the repository: tests that need it skip without it (see README) */
+async function hasData(request: import('@playwright/test').APIRequestContext, url: string) {
+  const r = await request.get(url);
+  return r.ok() && !(r.headers()['content-type'] ?? '').includes('text/html');
+}
+
+
 test.setTimeout(150_000);
 
 const TRAP = `[Event "Casual"]
@@ -118,7 +125,8 @@ test('a move as good as the best counts after an engine check; a worse one does 
   expect((await stored(page, 'rooq.deck.v1')).cards[second].bad).toContain('f2f3');
 });
 
-test('Today: first on Home while something is left, cards then targeted puzzles, the session shrinks', async ({ page }) => {
+test('Today: first on Home while something is left, cards then targeted puzzles, the session shrinks', async ({ page, request }) => {
+  test.skip(!(await hasData(request, '/puzzles/v1/index.json')), 'needs the puzzle packs');
   await seed(page, { cards: [card('ga', START, 'e2e4', { themes: [] })], acts: { [day(-1)]: { step: 1 } }, themes: { pin: { n: 10, ok: 2, g: { r: 1500, rd: 350, vol: 0.06 } } } });
   // the Daily Session is the first thing on Home
   await expect(page.locator('.hm > :first-child')).toHaveAttribute('data-testid', 'home-today');
@@ -169,7 +177,8 @@ test('Progress: XP by day, the streak with an earned freeze, the mastery map, on
   await expect(page).toHaveURL(/\/puzzles\/theme\/fork$/);
 });
 
-test('a missed rated puzzle becomes a card; streak runs do not', async ({ page }) => {
+test('a missed rated puzzle becomes a card; streak runs do not', async ({ page, request }) => {
+  test.skip(!(await hasData(request, '/puzzles/v1/index.json')), 'needs the puzzle packs');
   await seed(page);
   await page.goto('/puzzles/rated');
   await yours(page);

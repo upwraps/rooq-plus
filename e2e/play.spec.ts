@@ -1,5 +1,12 @@
 import { expect, test, type Page } from '@playwright/test';
 
+/** data that is not in the repository: tests that need it skip without it (see README) */
+async function hasData(request: import('@playwright/test').APIRequestContext, url: string) {
+  const r = await request.get(url);
+  return r.ok() && !(r.headers()['content-type'] ?? '').includes('text/html');
+}
+
+
 test.setTimeout(180_000);
 
 async function sq(page: Page, k: string) {
@@ -62,7 +69,8 @@ test('bots page: groups, unique marks, the CPU, no model names', async ({ page }
   expect(go.y + go.height).toBeLessThanOrEqual(page.viewportSize()!.height);
 });
 
-test('play a bot as Black, resign, review the game, see it on Home', async ({ page }) => {
+test('play a bot as Black, resign, review the game, see it on Home', async ({ page, request }) => {
+  test.skip(!(await hasData(request, '/models/maia2-rapid-q8f16.part1.bin')), 'needs the bot models (scripts/bots/fetch-models.sh)');
   await page.getByTestId('bot-nell').click();
   await page.getByTestId('side-black').click();
   await page.getByTestId('tc').click();
@@ -130,8 +138,8 @@ test('CPU at 800: same game screen, engine answers, hint shows an arrow', async 
   // focus mode hides the shell; Esc brings it back
   await page.getByTestId('focus').click();
   await expect(page.locator('nav.side')).toBeHidden();
-  const big = (await page.locator('.rq-board').boundingBox())!;
-  expect(big.width).toBeGreaterThan(board.width);
+  // the board grows as the shell goes away, so wait for its size rather than measuring once
+  await expect.poll(async () => (await page.locator('.rq-board').boundingBox())!.width).toBeGreaterThan(board.width);
   await page.keyboard.press('Escape');
   await expect(page.locator('nav.side')).toBeVisible();
 });
@@ -149,7 +157,8 @@ test('abort a game: nothing is kept', async ({ page }) => {
   await expect(page.getByTestId('home-games')).toHaveCount(0);
 });
 
-test('Play this out from a position, with the fallback bot model', async ({ page }) => {
+test('Play this out from a position, with the fallback bot model', async ({ page, request }) => {
+  test.skip(!(await hasData(request, '/models/maia2-rapid-q8f16.part1.bin')), 'needs the bot models (scripts/bots/fetch-models.sh)');
   // Italian game middlegame, White to move; out of book, so the model has to answer
   const fen = 'r1bq1rk1/pppp1ppp/2n2n2/2b1p3/2B1P3/2NP1N2/PPP2PPP/R1BQ1RK1_w_-_-_6_6';
   await page.goto('/analysis?model=maia2&fen=' + fen);
