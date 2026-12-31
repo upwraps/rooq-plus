@@ -1,8 +1,9 @@
+import { B } from './base';
 /** The shared engine result cache (functions/api/evals.ts). Optional: when the API is missing or slow the review just searches. */
 import { Position } from '@rooq/rules';
 import { codeOf, type PosEval } from '@rooq/review';
 
-const API = '/api/evals';
+const API = B + 'api/evals';
 let off = false;
 const pending = new Map<string, PosEval>();
 let timer = 0;

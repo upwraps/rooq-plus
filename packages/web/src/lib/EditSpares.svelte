@@ -1,10 +1,11 @@
 <script lang="ts">
+  import { B } from './base';
   /** One side's spare pieces in edit mode, a slim strip flush with the board where its player bar sits: click one to
       place it with clicks, or drag it onto the board. */
   import { editor as ed, CODES } from './editor.svelte';
   import { settings } from './settings.svelte';
   let { color }: { color: 'w' | 'b' } = $props();
-  const img = (code: string) => '/pieces/' + settings.pieces + '/' + code + '.svg';
+  const img = (code: string) => B + 'pieces/' + settings.pieces + '/' + code + '.svg';
   // press and drag a spare onto a square to place one; a click arms it (or disarms it again), and then clicks and
   // drags on the board paint it, as on lichess
   function down(e: PointerEvent, code: string) {

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from '../base';
   /** One variant: its rules and setup, then the game, on the same board. */
   import { onMount, untrack } from 'svelte';
   import { route } from '../route.svelte';
@@ -50,7 +51,7 @@
     making = false;
     if (x.code) route.sandbox('play/' + x.code); else netError = x.error ?? '';
   }
-  const link = $derived(location.origin + '/sandbox/play/' + code);
+  const link = $derived(location.origin + B + 'sandbox/play/' + code);
   let copied = $state(false);
   async function copy() { try { await navigator.clipboard.writeText(link); copied = true; setTimeout(() => (copied = false), 2000); } catch { /* the field can be selected by hand */ } }
   const them = $derived((g.you ^ 1) as Side);

@@ -1,9 +1,10 @@
+import { B } from '../base';
 /**
  * The puzzle packs: lichess puzzles (CC0), built by scripts/puzzles/build.py into static shards under /puzzles/v1/.
  * mix/<band>-<k>.txt: puzzles of one 100-point band, 500 a file; t/<theme>/<band>.txt: up to 400 of one theme in one band;
  * daily.txt, wp-<level>.txt: fixed lists. One puzzle a line: id, FEN, moves (UCI), rating, deviation, theme numbers, plays.
  */
-export const PACK = '/puzzles/v1';
+export const PACK = B + 'puzzles/v1';
 
 export interface Puzzle {
   id: string;

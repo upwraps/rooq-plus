@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from './base';
   import { brain } from './brain.svelte';
   import { PIECE_SETS } from './settings.svelte';
   import { SOUND_SOURCES } from './sound';
@@ -15,15 +16,15 @@
     <div class="ph"><h2>Software and data</h2></div>
     <ul>
       <li><div><b>Engine</b> Stockfish 19 by the Stockfish developers, in Nathan Rugg's build for the web, under the GPL-3 licence. Rooq runs it unchanged for reviews, the analysis board and the CPU.
-        <span class="links"><a href="/engine/stockfish.js-19.0.1-source.tar.gz">Source</a><a href="/engine/COPYING.txt" target="_blank" rel="noopener">Licence</a><a href="/engine/README.txt" target="_blank" rel="noopener">Build notes</a></span></div>
+        <span class="links"><a href="{B}engine/stockfish.js-19.0.1-source.tar.gz">Source</a><a href="{B}engine/COPYING.txt" target="_blank" rel="noopener">Licence</a><a href="{B}engine/README.txt" target="_blank" rel="noopener">Build notes</a></span></div>
       </li>
       {#if m3}
         <li><div><b>How the bots choose their moves</b> Maia-3 by the CSSLab at the University of Toronto picks the moves a person of each level would play, and decides when a move is Brilliant. It runs with maia3-js and ONNX Runtime Web, both MIT.
-          <span class="links"><a href="https://openreview.net/forum?id=2ltBRzEHyd" target="_blank" rel="noopener">Paper</a><a href="/models/NOTICE-maia3.txt" target="_blank" rel="noopener">Licence</a></span></div>
+          <span class="links"><a href="https://openreview.net/forum?id=2ltBRzEHyd" target="_blank" rel="noopener">Paper</a><a href="{B}models/NOTICE-maia3.txt" target="_blank" rel="noopener">Licence</a></span></div>
         </li>
       {:else}
         <li><div><b>How the bots choose their moves</b> Maia-2 by the CSSLab at the University of Toronto (MIT) picks the moves a person of each level would play, and decides when a move is Brilliant. It runs with ONNX Runtime Web (MIT).
-          <span class="links"><a href="https://arxiv.org/abs/2409.20553" target="_blank" rel="noopener">Paper</a><a href="/models/NOTICE-maia2.txt" target="_blank" rel="noopener">Licence</a></span></div>
+          <span class="links"><a href="https://arxiv.org/abs/2409.20553" target="_blank" rel="noopener">Paper</a><a href="{B}models/NOTICE-maia2.txt" target="_blank" rel="noopener">Licence</a></span></div>
         </li>
       {/if}
       <li><div><b>Bot openings and think times</b> Lichess rated games, October 2026, CC0. <span class="links"><a href="https://database.lichess.org" target="_blank" rel="noopener">Source</a></span></div></li>
@@ -44,13 +45,13 @@
   </section>
   <section class="panel" data-testid="credits-pieces">
     <div class="ph"><h2>Piece sets</h2></div>
-    <p class="note">Each set keeps its author's licence. The CC BY-NC-SA sets are used because Rooq is free and non-commercial. Unless named, the files come from the Lichess source, where the sets are collected with their licences. <span class="links"><a href="https://github.com/lichess-org/lila/blob/master/COPYING.md" target="_blank" rel="noopener">Lichess licences</a><a href="/pieces/LICENSE.md" target="_blank" rel="noopener">Licence texts</a></span></p>
+    <p class="note">Each set keeps its author's licence. The CC BY-NC-SA sets are used because Rooq is free and non-commercial. Unless named, the files come from the Lichess source, where the sets are collected with their licences. <span class="links"><a href="https://github.com/lichess-org/lila/blob/master/COPYING.md" target="_blank" rel="noopener">Lichess licences</a><a href="{B}pieces/LICENSE.md" target="_blank" rel="noopener">Licence texts</a></span></p>
     <table class="sets">
       <thead><tr><th>Set</th><th>By</th><th>Licence</th></tr></thead>
       <tbody>
         {#each byAuthor as p, i (p.id)}
           <tr>
-            <td class="nm"><img src="/pieces/{p.id}/wN.svg" alt="" />{p.name}</td>
+            <td class="nm"><img src="{B}pieces/{p.id}/wN.svg" alt="" />{p.name}</td>
             {#if i === 0 || byAuthor[i - 1].author !== p.author}<td rowspan={byAuthor.filter((x) => x.author === p.author).length} class="by">{p.author}</td>{/if}
             <td>{p.licence}{#if !p.source.includes('lichess-org/lila')}{p.source.includes('wikimedia') ? ' · Wikimedia Commons' : ' · from the author'}{/if}</td>
           </tr>

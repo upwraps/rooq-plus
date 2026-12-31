@@ -1,4 +1,5 @@
 import { logEv } from './log';
+import { B, appPath } from './base';
 export type Mode = 'home' | 'play' | 'online' | 'bots' | 'puzzles' | 'sandbox' | 'learn' | 'today' | 'progress' | 'review' | 'analysis' | 'settings' | 'credits' | 'notfound';
 
 export const PATH: Record<Mode, string> = {
@@ -25,24 +26,24 @@ class Route {
   sub = $state('');
   constructor() {
     // old shared links (/?fen=...) open the analysis board
-    if (location.pathname === '/' && new URLSearchParams(location.search).has('fen')) {
-      history.replaceState(null, '', '/analysis' + location.search);
+    if (appPath() === '/' && new URLSearchParams(location.search).has('fen')) {
+      history.replaceState(null, '', B + 'analysis' + location.search);
     }
     // the obvious address of the Library (/library, /library/openings/...) is where it lives, under Learn
-    if (/^\/library(\/|$)/.test(location.pathname)) history.replaceState(null, '', '/learn' + location.pathname + location.search + location.hash);
+    if (/^\/library(\/|$)/.test(appPath())) history.replaceState(null, '', B + 'learn' + appPath() + location.search + location.hash);
     this.read();
     addEventListener('popstate', () => this.read());
   }
   private read() {
-    if (/^\/library(\/|$)/.test(location.pathname)) history.replaceState(null, '', '/learn' + location.pathname + location.search + location.hash);
-    const r = parse(location.pathname);
+    if (/^\/library(\/|$)/.test(appPath())) history.replaceState(null, '', B + 'learn' + appPath() + location.search + location.hash);
+    const r = parse(appPath());
     this.mode = r.mode;
     this.sub = r.sub;
     this.hash = location.hash.slice(1);
   }
   go(mode: Mode, hash = '', sub = '') {
     if (mode === this.mode && hash === this.hash && sub === this.sub) return;
-    history.pushState(null, '', PATH[mode] + (sub ? '/' + sub : '') + (hash ? '#' + hash : ''));
+    history.pushState(null, '', B + PATH[mode].slice(1) + (sub ? '/' + sub : '') + (hash ? '#' + hash : ''));
     logEv('route', { to: PATH[mode] + (sub ? '/' + sub : '') + (hash ? '#' + hash : '') });
     this.mode = mode;
     this.hash = hash;

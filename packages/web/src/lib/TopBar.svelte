@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from './base';
   import { icons } from './icons';
   import { loadPack } from './learn/progress.svelte';
   import { LADDER } from './learn/drills';
@@ -181,7 +182,7 @@
       </ul>
     {/if}
   </div>
-  <a class="me" href="/settings" onclick={(e) => { if (e.button === 0 && !e.metaKey && !e.ctrlKey) { e.preventDefault(); onnav('settings'); } }} data-testid="me" title="Profile and settings">
+  <a class="me" href="{B}settings" onclick={(e) => { if (e.button === 0 && !e.metaKey && !e.ctrlKey) { e.preventDefault(); onnav('settings'); } }} data-testid="me" title="Profile and settings">
     <Avatar name={settings.displayName} kind="me" size={32} />
     <span>{settings.displayName}</span>
   </a>

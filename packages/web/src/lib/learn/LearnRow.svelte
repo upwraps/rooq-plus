@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from '../base';
   import { icons } from '../icons';
   import { settings } from '../settings.svelte';
   import { thumbOf } from './thumb';
@@ -26,27 +27,27 @@
 </script>
 
 <section class="panel lr" aria-label="Learn" data-testid="home-learn">
-  <div class="ph"><h2>Learn</h2><a class="more" href="/learn" onclick={(e) => linkClick(e, () => route.learn(''))} data-testid="home-all-lessons">All lessons{@html icons.chev}</a></div>
+  <div class="ph"><h2>Learn</h2><a class="more" href="{B}learn" onclick={(e) => linkClick(e, () => route.learn(''))} data-testid="home-all-lessons">All lessons{@html icons.chev}</a></div>
   <div class="lb">
     <div class="nx">
       {#if nx}
         <div class="nh">
-          <span class="th">{#if nx.lesson.check}{@html icons.flag}{:else if th?.piece}<span class="pc" style="background-image: url('/pieces/{settings.pieces}/{th.piece}.svg')"></span>{:else}<span class="tx">{th?.text}</span>{/if}</span>
+          <span class="th">{#if nx.lesson.check}{@html icons.flag}{:else if th?.piece}<span class="pc" style="background-image: url('{B}pieces/{settings.pieces}/{th.piece}.svg')"></span>{:else}<span class="tx">{th?.text}</span>{/if}</span>
           <span class="nt"><span class="kick">Unit {nx.unit.n} · {nx.lesson.check ? 'Test' : 'Lesson ' + (nx.j + 1)}</span>
             <b class="tt wrap">{nx.lesson.title}</b>
             {#if c?.done}<small class="tabular">{c.done} of {c.lessons} lessons done</small>{/if}</span>
         </div>
-        <a class="btn primary" href="/learn/lesson/{nx.lesson.id}" onclick={(e) => linkClick(e, () => route.learn('lesson/' + nx.lesson.id))} data-testid="home-learn-start">{@html icons.play}{c?.done ? 'Continue' : 'Start'}</a>
+        <a class="btn primary" href="{B}learn/lesson/{nx.lesson.id}" onclick={(e) => linkClick(e, () => route.learn('lesson/' + nx.lesson.id))} data-testid="home-learn-start">{@html icons.play}{c?.done ? 'Continue' : 'Start'}</a>
       {:else if pack}
         <span class="kick">The path</span>
         <b class="tt">All {pack.units.length} units done</b>
         <small class="tabular">{c?.mastered ?? 0} lessons mastered</small>
-        <a class="btn primary" href="/learn" onclick={(e) => linkClick(e, () => route.learn(''))}>{@html icons.learn}Open Learn</a>
+        <a class="btn primary" href="{B}learn" onclick={(e) => linkClick(e, () => route.learn(''))}>{@html icons.learn}Open Learn</a>
       {/if}
     </div>
     <div class="mg">
       {#each cells as m (m.k)}
-        <a class="cell" href={'/learn' + (m.sub ? '/' + m.sub : '')} onclick={(e) => linkClick(e, () => route.learn(m.sub))} data-testid="home-learn-{m.k}">
+        <a class="cell" href={B + 'learn' + (m.sub ? '/' + m.sub : '')} onclick={(e) => linkClick(e, () => route.learn(m.sub))} data-testid="home-learn-{m.k}">
           <span class="ic">{@html m.icon}</span>
           <span class="tx"><b>{m.name}</b><small class="tabular">{m.line}</small></span>
           <span class="chev" aria-hidden="true">{@html icons.chev}</span>

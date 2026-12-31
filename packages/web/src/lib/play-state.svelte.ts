@@ -1,3 +1,4 @@
+import { B } from './base';
 /** A game against a bot: setup, clocks, the bot's turn, the result, and the hand-off to review. */
 import { Position, STANDARD_FEN, sanOf, type Color } from '@rooq/rules';
 import { positionProblem } from './legalpos';
@@ -194,7 +195,7 @@ class Play {
   }
 
   private loadBook() {
-    fetch('/bots/book-' + this.persona.band + '.json').then((r) => (r.ok ? r.json() : null)).then((d: BookData | null) => { if (d) this.book = new Book(d); }).catch(() => {});
+    fetch(B + 'bots/book-' + this.persona.band + '.json').then((r) => (r.ok ? r.json() : null)).then((d: BookData | null) => { if (d) this.book = new Book(d); }).catch(() => {});
   }
 
   private preloadCurrent() {

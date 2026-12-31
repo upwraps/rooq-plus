@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from '../base';
   /** One online game: invite while waiting, then the board, clocks, offers, quick messages, result and rematch. */
   import { onMount } from 'svelte';
   import type { Color } from '@rooq/rules';
@@ -37,8 +38,8 @@
   const top = $derived<Color>(room.orientation === 'white' ? 'black' : 'white');
   const bottom = $derived<Color>(room.orientation);
   const serverPly = $derived(s?.ucis.length ?? 0);
-  const link = $derived(location.origin + '/online/' + code);
-  const watchLink = $derived(location.origin + '/online/' + code + '/watch');
+  const link = $derived(location.origin + B + 'online/' + code);
+  const watchLink = $derived(location.origin + B + 'online/' + code + '/watch');
   const sans = $derived(room.line.sans);
   const fens = $derived(room.line.fens);
   const active = $derived(room.view ?? room.ply);

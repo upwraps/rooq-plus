@@ -1,3 +1,4 @@
+import { B } from '../base';
 /** The socket to an online Sandbox game: reconnects by itself, and hands every message to the game. */
 import type { Offer, SandboxView } from '@rooq/online/sandbox';
 import type { Rules } from './engine';
@@ -52,7 +53,7 @@ export class Net {
 /** make an online game: its code, or what went wrong */
 export async function createNet(variant: string, rules: Rules, color: string): Promise<{ code?: string; error?: string }> {
   try {
-    const res = await fetch('/api/online/sandbox/new', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ variant, color, key: guest.key, name: guest.name, ...(variant === 'mix' ? { rules } : {}) }) });
+    const res = await fetch(B + 'api/online/sandbox/new', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ variant, color, key: guest.key, name: guest.name, ...(variant === 'mix' ? { rules } : {}) }) });
     const j = (await res.json().catch(() => ({}))) as { code?: string; error?: string };
     return res.ok && j.code ? { code: j.code } : { error: j.error ?? 'Could not make a game. Try again.' };
   } catch { return { error: 'Could not reach the game server. Check the connection and try again.' }; }

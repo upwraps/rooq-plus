@@ -1,3 +1,4 @@
+import { B } from './base';
 /**
  * The app's flight recorder: the last 200 events (routes, moves, socket messages, failed requests, errors) in memory,
  * sent to /api/log when something breaks (at most one automatic report every 5 minutes) or when you press Report a
@@ -35,7 +36,7 @@ export function events(): Ev[] { return ring.slice(); }
 export async function sendLog(kind: 'error' | 'report', note = ''): Promise<string | null> {
   try {
     const body = JSON.stringify({ kind, note: note.slice(0, 2000), guest: GUEST, session: SESSION, page: location.pathname.slice(0, 80), build: (import.meta as unknown as { env?: { VITE_BUILD?: string } }).env?.VITE_BUILD ?? '', ua: navigator.userAgent.slice(0, 160), w: innerWidth, h: innerHeight, events: ring.slice(-MAX) });
-    const r = await origFetch('/api/log', { method: 'POST', headers: { 'content-type': 'application/json' }, body, keepalive: body.length < 60_000 });
+    const r = await origFetch(B + 'api/log', { method: 'POST', headers: { 'content-type': 'application/json' }, body, keepalive: body.length < 60_000 });
     if (!r.ok) return null;
     const j = (await r.json()) as { id?: string };
     return j.id ?? null;
@@ -74,7 +75,7 @@ export function installLog() {
   origFetch = f;
   window.fetch = async (input: RequestInfo | URL, init?: RequestInit) => {
     const u = typeof input === 'string' ? input : input instanceof URL ? input.href : input.url;
-    if (u.includes('/api/log')) return f(input, init);
+    if (u.includes(B + 'api/log')) return f(input, init);
     try {
       const r = await f(input, init);
       if (!r.ok && r.status !== 404) logEv('http', { to: where(u), status: r.status, method: init?.method ?? 'GET' });

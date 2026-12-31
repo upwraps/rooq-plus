@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from './base';
   import { icons } from './icons';
   import { route, PATH, type Mode } from './route.svelte';
   import { analysis } from './analysis.svelte';
@@ -32,16 +33,16 @@
 </script>
 
 <nav class="side" class:rail={ui.rail} aria-label="Main">
-  <a class="logo" href="/" onclick={(e) => click(e, 'home')} aria-label="Rooq home"><Logo /><span>Rooq</span></a>
+  <a class="logo" href="{B}" onclick={(e) => click(e, 'home')} aria-label="Rooq home"><Logo /><span>Rooq</span></a>
   {#each items as [m, label, ic] (m)}
-    <a class="item" class:on={on(m)} href={PATH[m]} title={ui.rail ? label : undefined} aria-current={on(m) ? 'page' : undefined} onclick={(e) => click(e, m)} data-testid="nav-{m}">{@html icons[ic]}<span>{label}</span></a>
+    <a class="item" class:on={on(m)} href={B + PATH[m].slice(1)} title={ui.rail ? label : undefined} aria-current={on(m) ? 'page' : undefined} onclick={(e) => click(e, m)} data-testid="nav-{m}">{@html icons[ic]}<span>{label}</span></a>
   {/each}
   <span class="sep"></span>
-  <a class="item" class:on={on('settings')} href="/settings" title={ui.rail ? 'Settings' : undefined} aria-current={on('settings') ? 'page' : undefined} onclick={(e) => click(e, 'settings')} data-testid="nav-settings">{@html icons.settings}<span>Settings</span></a>
+  <a class="item" class:on={on('settings')} href="{B}settings" title={ui.rail ? 'Settings' : undefined} aria-current={on('settings') ? 'page' : undefined} onclick={(e) => click(e, 'settings')} data-testid="nav-settings">{@html icons.settings}<span>Settings</span></a>
   <span class="grow"></span>
   {#if !ui.rail && live && route.mode !== 'play' && route.mode !== 'home'}
     <!-- the game you are in: one tap back to it (Home and the game screen show it already) -->
-    <a class="now" href="/play" onclick={(e) => click(e, 'play')} data-testid="side-now">
+    <a class="now" href="{B}play" onclick={(e) => click(e, 'play')} data-testid="side-now">
       <MiniBoard fen={play.fen} flip={play.you === 'black'} size={44} />
       <span class="nt"><b>You vs {play.persona.name}</b><small>{play.turn === play.you ? 'Your move' : play.persona.name + ' to move'}</small></span>
     </a>

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from '../base';
   import Info from '../Info.svelte';
   import LearnBoard from './LearnBoard.svelte';
   import { icons } from '../icons';
@@ -62,7 +63,7 @@
           <p class="bio">{nx.lesson.about}</p>
           <p class="meta tabular">{steps(nx.lesson)} steps{nx.lesson.check ? ' · ' + Math.round(PASS * 100) + '% to pass' : ''}</p>
           <span class="grow"></span>
-          <a class="btn primary go-btn" href="/learn/lesson/{nx.lesson.id}" onclick={(e) => linkClick(e, () => go('lesson/' + nx.lesson.id))} data-testid="learn-start">{@html icons.play}{started ? 'Continue' : 'Start'}</a>
+          <a class="btn primary go-btn" href="{B}learn/lesson/{nx.lesson.id}" onclick={(e) => linkClick(e, () => go('lesson/' + nx.lesson.id))} data-testid="learn-start">{@html icons.play}{started ? 'Continue' : 'Start'}</a>
         </div>
       {:else}
         <div class="hp">
@@ -93,12 +94,12 @@
   </div>
 
   <section class="panel libp" aria-label="Library" data-testid="learn-library">
-    <div class="ph"><h2>Library</h2><a class="more" href="/learn/library" onclick={(e) => linkClick(e, () => go('library'))} data-testid="learn-library-open">All sections{@html icons.chev}</a></div>
+    <div class="ph"><h2>Library</h2><a class="more" href="{B}learn/library" onclick={(e) => linkClick(e, () => go('library'))} data-testid="learn-library-open">All sections{@html icons.chev}</a></div>
     <!-- one entry from each section to start with, not the sections again (they are the Library's tabs) -->
     <div class="libs">
       {#each LIB_PICKS as p (p.path)}
         {@const k = p.path.split('/')[0]}
-        <a href="/learn/library/{p.path}" onclick={(e) => linkClick(e, () => go('library/' + p.path))} data-testid="learn-library-{k}"><span class="li">{@html PICK_ICON[k]}</span><b>{p.name}</b><small>{p.what}</small></a>
+        <a href="{B}learn/library/{p.path}" onclick={(e) => linkClick(e, () => go('library/' + p.path))} data-testid="learn-library-{k}"><span class="li">{@html PICK_ICON[k]}</span><b>{p.name}</b><small>{p.what}</small></a>
       {/each}
     </div>
   </section>
@@ -117,7 +118,7 @@
           <span class="ut"><b>{u.title}</b><small>{u.about}</small></span>
           {#if complete}<span class="us ok">{@html icons.check}Done</span><button class="btn small" onclick={() => (unfold = { ...unfold, [u.id]: !unfold[u.id] })} data-testid="learn-unfold">{folded ? 'Show lessons' : 'Hide lessons'}</button>
           {:else if open}<span class="us tabular">{done} of {u.lessons.length} done</span>
-          {:else if check}<a class="btn small" href="/learn/lesson/{check.id}" onclick={(e) => linkClick(e, () => go('lesson/' + check.id))} data-testid="learn-testout">{@html lock}Skip with the test</a>
+          {:else if check}<a class="btn small" href="{B}learn/lesson/{check.id}" onclick={(e) => linkClick(e, () => go('lesson/' + check.id))} data-testid="learn-testout">{@html lock}Skip with the test</a>
           {/if}
         </div>
         {#if !folded}
@@ -128,10 +129,10 @@
               {@const r = learn.doc.lessons[l.id]}
               {@const th = thumbOf(l)}
               <li class="node {st.cls}" class:next={nx?.lesson.id === l.id}>
-                <svelte:element this={st.cls === 'locked' ? 'span' : 'a'} class="tile" class:off={st.cls === 'locked'} href={st.cls === 'locked' ? undefined : '/learn/lesson/' + l.id} role={st.cls === 'locked' ? 'link' : undefined} aria-disabled={st.cls === 'locked' ? 'true' : undefined} onclick={(e: MouseEvent) => { if (st.cls !== 'locked') linkClick(e, () => go('lesson/' + l.id)); }} data-testid="learn-lesson" data-lesson={l.id} data-state={st.cls}>
+                <svelte:element this={st.cls === 'locked' ? 'span' : 'a'} class="tile" class:off={st.cls === 'locked'} href={st.cls === 'locked' ? undefined : B + 'learn/lesson/' + l.id} role={st.cls === 'locked' ? 'link' : undefined} aria-disabled={st.cls === 'locked' ? 'true' : undefined} onclick={(e: MouseEvent) => { if (st.cls !== 'locked') linkClick(e, () => go('lesson/' + l.id)); }} data-testid="learn-lesson" data-lesson={l.id} data-state={st.cls}>
                   <span class="thumb">
                     {#if l.check}<span class="flagt">{@html icons.flag}</span>
-                    {:else if th.piece}<span class="pc" style="background-image: url('/pieces/{settings.pieces}/{th.piece}.svg')"></span>
+                    {:else if th.piece}<span class="pc" style="background-image: url('{B}pieces/{settings.pieces}/{th.piece}.svg')"></span>
                     {:else}<span class="tx">{th.text}</span>{/if}
                     {#if st.cls === 'ok' || st.cls === 'done'}<span class="badge {st.cls}">{@html icons.check}</span>{/if}
                   </span>
@@ -156,9 +157,9 @@
       <div class="rows">
         {#each pack.endgames as e, i (e.id)}
           {@const th = thumbOf(e)}
-          <a class="row" href="/learn/lesson/{e.id}" onclick={(ev) => linkClick(ev, () => go('lesson/' + e.id))} data-testid="learn-endgame" data-lesson={e.id}>
+          <a class="row" href="{B}learn/lesson/{e.id}" onclick={(ev) => linkClick(ev, () => go('lesson/' + e.id))} data-testid="learn-endgame" data-lesson={e.id}>
             <span class="lv tabular">{i + 1}</span>
-            <span class="ico">{#if th.piece}<span class="pc" style="background-image: url('/pieces/{settings.pieces}/w{th.piece.slice(1)}.svg')"></span>{:else}{th.text}{/if}</span>
+            <span class="ico">{#if th.piece}<span class="pc" style="background-image: url('{B}pieces/{settings.pieces}/w{th.piece.slice(1)}.svg')"></span>{:else}{th.text}{/if}</span>
             <span class="rt"><b>{e.title}</b><small>{e.about}</small></span>
             <span class="rs">{#if learn.done(e.id)}{@html icons.check}Done{:else if nextEnd === e.id}Up next{/if}</span>
             {@html icons.chev}
@@ -172,7 +173,7 @@
         {#each LADDER as d, i (d.id)}
           {@const open = ladderOpen(i)}
           {@const b = learn.doc.drills[d.id]?.best}
-          <svelte:element this={open ? 'a' : 'span'} class="row" class:off={!open} href={open ? '/learn/drill/' + d.id : undefined} role={open ? undefined : 'link'} aria-disabled={open ? undefined : 'true'} onclick={(e: MouseEvent) => { if (open) linkClick(e, () => go('drill/' + d.id)); }} data-testid="learn-drill" data-drill={d.id} data-open={open ? '1' : '0'}>
+          <svelte:element this={open ? 'a' : 'span'} class="row" class:off={!open} href={open ? B + 'learn/drill/' + d.id : undefined} role={open ? undefined : 'link'} aria-disabled={open ? undefined : 'true'} onclick={(e: MouseEvent) => { if (open) linkClick(e, () => go('drill/' + d.id)); }} data-testid="learn-drill" data-drill={d.id} data-open={open ? '1' : '0'}>
             <span class="lv tabular">{i + 1}</span>
             <span class="ico">{@html open ? icons.eye : lock}</span>
             <span class="rt"><b>{d.name}</b><small>{open ? d.about : LADDER[i - 1].target + ' in ' + LADDER[i - 1].name + ' opens this'}</small></span>
@@ -180,7 +181,7 @@
             {@html icons.chev}
           </svelte:element>
         {/each}
-        <svelte:element this={blindOpen ? 'a' : 'span'} class="row" class:off={!blindOpen} href={blindOpen ? '/puzzles/blind' : undefined} role={blindOpen ? undefined : 'link'} aria-disabled={blindOpen ? undefined : 'true'} onclick={(e: MouseEvent) => { if (blindOpen) linkClick(e, () => route.puzzles('blind')); }} data-testid="learn-drill" data-drill="blind" data-open={blindOpen ? '1' : '0'}>
+        <svelte:element this={blindOpen ? 'a' : 'span'} class="row" class:off={!blindOpen} href={blindOpen ? B + 'puzzles/blind' : undefined} role={blindOpen ? undefined : 'link'} aria-disabled={blindOpen ? undefined : 'true'} onclick={(e: MouseEvent) => { if (blindOpen) linkClick(e, () => route.puzzles('blind')); }} data-testid="learn-drill" data-drill="blind" data-open={blindOpen ? '1' : '0'}>
           <span class="lv tabular">{LADDER.length + 1}</span>
           <span class="ico">{@html blindOpen ? icons.puzzle : lock}</span>
           <span class="rt"><b>Blind tactics</b><small>{blindOpen ? 'The board stops a few moves early: play the puzzle in your head.' : LADDER.at(-1)!.target + ' in ' + LADDER.at(-1)!.name + ' opens this'}</small></span>

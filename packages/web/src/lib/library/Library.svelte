@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from '../base';
   import { newGame, Position, sanOf } from '@rooq/rules';
   import { tick, untrack } from 'svelte';
   import Info from '../Info.svelte';
@@ -43,7 +44,7 @@
   });
   const go = (s: Sec | '', x = '') => route.learn(s ? libPath(s, x) : 'library');
   /** the address of a Library page, for links (Ctrl or middle click opens it in a new tab) */
-  const libHref = (s: Sec | '', x = '') => '/learn/' + (s ? libPath(s, x) : 'library');
+  const libHref = (s: Sec | '', x = '') => B + 'learn/' + (s ? libPath(s, x) : 'library');
   const fmt = (n: number) => n.toLocaleString('en-GB');
   /** a short count for lists: 1.1m, 52k, 830 */
   const short = (n: number) => (n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + 'm' : n >= 1e4 ? Math.round(n / 1e3) + 'k' : n >= 1e3 ? (n / 1e3).toFixed(1) + 'k' : String(n));

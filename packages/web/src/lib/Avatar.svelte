@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from './base';
   /**
    * Avatars: one round mark everywhere. Bots and people show their initial; a bot's circle takes the colour of its
    * strength group (cream for beginners through to wine for masters, gold for the engine). A bare side with no
@@ -49,7 +50,7 @@
   style="width: {size}px; height: {size}px; background: {colours[0]}; color: {colours[1]}; font-size: {Math.round(size * 0.46)}px;"
   aria-hidden="true"
   data-mark={key}
->{#if src && broken !== src}<img class="pic" {src} alt="" referrerpolicy="no-referrer" onerror={() => (broken = src ?? '')} />{:else if flair && broken !== flair}<img class="fl" src={flair} alt="" referrerpolicy="no-referrer" onerror={() => (broken = flair ?? '')} />{:else if kind === 'side'}<img src="/pieces/{settings.pieces}/{side === 'black' ? 'b' : 'w'}K.svg" alt="" />{:else if kind === 'me' && (!name.trim() || name.trim().toLowerCase() === 'you')}<span class="me">{@html icons.user}</span>{:else}{letter}{/if}</span>
+>{#if src && broken !== src}<img class="pic" {src} alt="" referrerpolicy="no-referrer" onerror={() => (broken = src ?? '')} />{:else if flair && broken !== flair}<img class="fl" src={flair} alt="" referrerpolicy="no-referrer" onerror={() => (broken = flair ?? '')} />{:else if kind === 'side'}<img src="{B}pieces/{settings.pieces}/{side === 'black' ? 'b' : 'w'}K.svg" alt="" />{:else if kind === 'me' && (!name.trim() || name.trim().toLowerCase() === 'you')}<span class="me">{@html icons.user}</span>{:else}{letter}{/if}</span>
 
 <style>
   .av { display: inline-grid; place-items: center; flex: none; border-radius: 50%; font-weight: 700; line-height: 1; letter-spacing: -0.02em; user-select: none; }

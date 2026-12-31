@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from '../base';
   /** The piece maker: click the squares a piece can go to. Every change is kept as you make it. */
   import { route } from '../route.svelte';
   import { icons } from '../icons';
@@ -30,7 +31,7 @@
 
   function change(p: Partial<Fairy>) {
     d = { ...d, ...p };
-    if (d.steps.length) { mine.put({ ...d, name: d.name.trim() || 'My piece' }); if (route.sub !== 'pieces/' + d.id) history.replaceState(null, '', '/sandbox/pieces/' + d.id); }
+    if (d.steps.length) { mine.put({ ...d, name: d.name.trim() || 'My piece' }); if (route.sub !== 'pieces/' + d.id) history.replaceState(null, '', B + 'sandbox/pieces/' + d.id); }
   }
   const gcd = (a: number, b: number): number => (b ? gcd(b, a % b) : Math.abs(a));
   function spread(x: number, y: number): [number, number][] {

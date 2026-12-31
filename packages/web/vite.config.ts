@@ -18,6 +18,8 @@ const LAZY: Record<string, string> = {
   editSpares: 'src/lib/EditSpares.svelte', editPanel: 'src/lib/EditPanel.svelte',
 };
 // the mono face only shows on the analysis board and in sheets, so only the text face is preloaded
+// BASE=/rooq-plus/ builds the site to run under that folder; every URL in the app goes through src/lib/base.ts
+const BASE = (process.env.BASE ?? '/').replace(/\/?$/, '/').replace(/^\/?/, '/');
 const FONTS = [/instrument-sans-latin-wght-normal-[\w-]+\.woff2$/];
 
 let shell: Set<string> | null = null;
@@ -92,8 +94,8 @@ function routePreload(): Plugin {
         const byRoute: Record<string, string[]> = {};
         for (const [r, keys] of Object.entries(routes)) byRoute[r] = [...new Set(keys.flatMap((k) => files[k] ?? []))];
         const fonts = Object.keys(bundle).filter((f) => FONTS.some((re) => re.test(f)));
-        const script = `<script>(function(){var m=${JSON.stringify(byRoute)},p=location.pathname.split('/'),k=p[1]==='learn'&&p[2]==='library'?'library':p[1],l=m[k]||[];for(var i=0;i<l.length;i++){var c=/\\.css$/.test(l[i]),e=document.createElement(c?'link':'script');if(c){e.rel='stylesheet';e.href='/'+l[i];}else{e.type='module';e.async=false;e.crossOrigin='';e.src='/'+l[i];}document.head.appendChild(e);}})();</script>`;
-        const pre = fonts.map((f) => `<link rel="preload" href="/${f}" as="font" type="font/woff2" crossorigin>`).join('');
+        const script = `<script>(function(){var m=${JSON.stringify(byRoute)},b=${JSON.stringify(BASE)},q=location.pathname,p=(q.indexOf(b)===0?'/'+q.slice(b.length):q).split('/'),k=p[1]==='learn'&&p[2]==='library'?'library':p[1],l=m[k]||[];for(var i=0;i<l.length;i++){var c=/\\.css$/.test(l[i]),e=document.createElement(c?'link':'script');if(c){e.rel='stylesheet';e.href=b+l[i];}else{e.type='module';e.async=false;e.crossOrigin='';e.src=b+l[i];}document.head.appendChild(e);}})();</script>`;
+        const pre = fonts.map((f) => `<link rel="preload" href="${BASE}${f}" as="font" type="font/woff2" crossorigin>`).join('');
         return html.replace('<script type="module"', pre + script + '<script type="module"');
       },
     },
@@ -101,6 +103,7 @@ function routePreload(): Plugin {
 }
 
 export default defineConfig({
+  base: BASE,
   plugins: [svelte(), routePreload()],
   // only the WebAssembly backend of ONNX Runtime (no WebGPU/WebGL code or 25+ MB wasm variants)
   resolve: { alias: [{ find: /^onnxruntime-web$/, replacement: 'onnxruntime-web/wasm' }] },

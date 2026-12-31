@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from './base';
   import { STANDARD_FEN, mainline, parsePgn } from '@rooq/rules';
   import { play } from './play-state.svelte';
   import { history } from './history.svelte';
@@ -87,7 +88,7 @@
     const tcH = r.pgn.match(/\[TimeControl "(\d+)\+?(\d*)"\]/);
     const tcText = tcH ? Math.round(+tcH[1] / 60) + ' + ' + (tcH[2] || '0') : '';
     const meta = [you ? (you === 'white' ? 'White' : 'Black') : '', movesText(Math.ceil(plies / 2)), tcText, acc !== undefined && plies >= SHORT * 2 ? acc.toFixed(1) + '% accuracy' : 'Reviewed', when].filter(Boolean).join(' · ');
-    return { key: 'r' + r.id, at: r.at, title, meta, fen, flip: you === 'black', pill, href: '/review?recent=' + encodeURIComponent(r.id), open: () => onopen(r.pgn, you) };
+    return { key: 'r' + r.id, at: r.at, title, meta, fen, flip: you === 'black', pill, href: B + 'review?recent=' + encodeURIComponent(r.id), open: () => onopen(r.pgn, you) };
   }
   /** your games here and the games you reviewed, as one list, newest first; a game you played and reviewed shows once */
   const items = $derived.by((): Item[] => {
@@ -99,7 +100,7 @@
       const acc = r ? (g.you === 'white' ? r.accW : r.accB) : undefined;
       const opp = g.oppName + (g.engine ? ' ' + (g.oppRating >= 3300 ? 'Max' : g.oppRating) : '');
       const meta = [g.you === 'white' ? 'White' : 'Black', movesText(g.moves), g.tc ?? '', acc !== undefined && g.moves >= SHORT ? acc.toFixed(1) + '% accuracy' : r ? 'Reviewed' : '', fmtDate(g.at)].filter(Boolean).join(' · ');
-      return { key: 'g' + g.id, at: g.at, title: 'You vs ' + opp, meta, fen: g.fen ?? STANDARD_FEN, flip: g.you === 'black', pill: outcomeText(g.outcome), href: '/review?game=' + encodeURIComponent(g.id), open: () => onopen(g.pgn, g.you), remove: () => history.remove(g.id) };
+      return { key: 'g' + g.id, at: g.at, title: 'You vs ' + opp, meta, fen: g.fen ?? STANDARD_FEN, flip: g.you === 'black', pill: outcomeText(g.outcome), href: B + 'review?game=' + encodeURIComponent(g.id), open: () => onopen(g.pgn, g.you), remove: () => history.remove(g.id) };
     });
     for (const r of reviews) if (!used.has(r.id)) out.push(reviewItem(r));
     return out.sort((a, b) => b.at - a.at).slice(0, 8);
@@ -255,7 +256,7 @@
   </div>
 
   <section class="panel pz" aria-label="Puzzles" data-testid="home-puzzles">
-    <div class="ph"><h2>Puzzles</h2><a class="more" href="/puzzles" onclick={(e) => linkClick(e, () => route.puzzles(''))} data-testid="home-all-puzzles">All puzzles{@html icons.chev}</a></div>
+    <div class="ph"><h2>Puzzles</h2><a class="more" href="{B}puzzles" onclick={(e) => linkClick(e, () => route.puzzles(''))} data-testid="home-all-puzzles">All puzzles{@html icons.chev}</a></div>
     <div class="pzb">
       <div class="pzr"><RatingCard compact onsolve={() => route.puzzles('rated')} /></div>
       <ModeGrid onopen={(k) => route.puzzles(k)} only={['storm', 'survival', 'streak', 'mine']} cols={2} />

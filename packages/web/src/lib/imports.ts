@@ -1,3 +1,4 @@
+import { B } from './base';
 /** Import games by username: chess.com PubAPI and the lichess game export API, both public and CORS-open. */
 
 export interface GameItem {
@@ -151,7 +152,7 @@ export async function lichessGames(user: string, max = 40): Promise<GameItem[]> 
     const exists = await lichessUser(u);
     if (exists === false) throw new ImportError(`No lichess player called ${u}.`);
     if (exists === 'closed') throw new ImportError(`The lichess account ${u} is closed.`);
-    r = await get(`/api/lichess/games?user=${encodeURIComponent(u)}&max=${max}`);
+    r = await get(`${B}api/lichess/games?user=${encodeURIComponent(u)}&max=${max}`);
     if (r.status === 404 && exists === undefined) throw new ImportError(`No lichess player called ${u}.`);
   }
   if (r.status === 429) throw new ImportError('lichess is limiting requests. Try again in a minute.');

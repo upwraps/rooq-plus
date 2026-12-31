@@ -1,3 +1,4 @@
+import { B } from '../base';
 /** You as a guest online: a stable local id, a secret key that holds your seat, and a name others see. Local only. */
 import { cleanName } from '@rooq/online/protocol';
 
@@ -29,5 +30,5 @@ export const guest = new Guest();
 
 /** the server's address for a path under /api/online */
 export function wsUrl(path: string): string {
-  return (location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host + '/api/online/' + path;
+  return (location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host + B + 'api/online/' + path;
 }

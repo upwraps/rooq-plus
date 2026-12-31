@@ -1,3 +1,4 @@
+import { B } from '../base';
 /** The quick pair lobby: who is here, who is waiting at which clock, and pairing. Open only while its page is. */
 import type { ServerMsg } from '@rooq/online/protocol';
 import { logEv } from '../log';
@@ -78,7 +79,7 @@ export const lobby = new LobbyClient();
 /** Make a friend game: the code, or what went wrong. */
 export async function createGame(tc: string, color: string): Promise<{ code?: string; error?: string }> {
   try {
-    const res = await fetch('/api/online/new', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ tc, color, key: guest.key, name: guest.name }) });
+    const res = await fetch(B + 'api/online/new', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ tc, color, key: guest.key, name: guest.name }) });
     const j = (await res.json().catch(() => ({}))) as { code?: string; error?: string };
     if (res.ok && j.code) return { code: j.code };
     return { error: j.error ?? 'Could not make a game. Try again.' };
@@ -90,7 +91,7 @@ export async function createGame(tc: string, color: string): Promise<{ code?: st
 /** Is there a game with this code? */
 export async function peek(code: string): Promise<{ status: string } | null> {
   try {
-    const res = await fetch('/api/online/peek/' + code);
+    const res = await fetch(B + 'api/online/peek/' + code);
     return res.ok ? await res.json() : null;
   } catch { return null; }
 }

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from './base';
   import { settings } from './settings.svelte';
   /** area: show only an n x n window of the board, its top-left square at file f (0 = a) and rank r (7 = the 8th) */
   let { fen, size = 42, flip = false, area }: { fen: string; size?: number; flip?: boolean; area?: { f: number; r: number; n: number } } = $props();
@@ -21,7 +22,7 @@
 </script>
 
 <span class="mb" style="width: {size}px; height: {size}px; --l: {settings.theme.light}; --d: {settings.theme.dark}; --n: {cols};" aria-hidden="true">
-  {#each cells as c, i (i)}<i class:dark={c.dark} style={c.p ? `background-image: url('/pieces/${settings.pieces}/${c.p}.svg')` : ''}></i>{/each}
+  {#each cells as c, i (i)}<i class:dark={c.dark} style={c.p ? `background-image: url('${B}pieces/${settings.pieces}/${c.p}.svg')` : ''}></i>{/each}
 </span>
 
 <style>

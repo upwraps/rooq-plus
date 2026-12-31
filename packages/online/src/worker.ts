@@ -21,6 +21,18 @@ export interface Env {
   SANDBOX: DurableObjectNamespace<SandboxRoom>;
   /** wrangler secret: the header x-trace-token must match it to read a game's trace */
   TRACE_TOKEN?: string;
+  /**
+   * wrangler secret, for a site that reaches this Worker through a proxy rather than a service binding: when the header
+   * x-proxy-key matches it, x-client-ip is the player's address (the proxy's own address would put everyone in one
+   * rate limit). Without it, cf-connecting-ip is used, as before.
+   */
+  PROXY_KEY?: string;
+}
+
+function clientIp(req: Request, env: Env): string {
+  const fwd = req.headers.get('x-client-ip');
+  if (env.PROXY_KEY && fwd && req.headers.get('x-proxy-key') === env.PROXY_KEY) return fwd;
+  return req.headers.get('cf-connecting-ip') ?? 'unknown';
 }
 
 /** most trace rows a room keeps (a long game with many reconnects stays well under it) */
@@ -422,7 +434,7 @@ async function route(req: Request, env: Env): Promise<Response> {
     if (parts[0] === 'new' && req.method === 'POST') {
       const body = await req.text();
       if (body.length > 2048) return json({ error: 'Too big.' }, 413);
-      return lobby().fetch('https://lobby/new', { method: 'POST', body, headers: { 'x-ip': req.headers.get('cf-connecting-ip') ?? 'unknown' } });
+      return lobby().fetch('https://lobby/new', { method: 'POST', body, headers: { 'x-ip': clientIp(req, env) } });
     }
     if (parts[0] === 'sandbox') return sandbox(req, env, parts.slice(1), lobby());
     if (parts[0] === 'lobby') return lobby().fetch(new Request('https://lobby/ws', req));
@@ -449,7 +461,7 @@ async function sandbox(req: Request, env: Env, parts: string[], lobby: DurableOb
     let b: Record<string, unknown>;
     try { b = JSON.parse(body); } catch { return json({ error: 'Bad request.' }, 400); }
     if (!b || typeof b.key !== 'string' || !KEY_RE.test(b.key) || typeof b.variant !== 'string') return json({ error: 'Bad request.' }, 400);
-    const lim = (await (await lobby.fetch('https://lobby/limit', { headers: { 'x-ip': req.headers.get('cf-connecting-ip') ?? 'unknown' } })).json()) as { ok: boolean };
+    const lim = (await (await lobby.fetch('https://lobby/limit', { headers: { 'x-ip': clientIp(req, env) } })).json()) as { ok: boolean };
     if (!lim.ok) return json({ error: 'Too many new games from here. Wait a minute and try again.' }, 429);
     for (let i = 0; i < 4; i++) {
       const code = newCode();

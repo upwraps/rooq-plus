@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from '../base';
   /** /online: play a friend (an invite link) or quick pair (the public lobby). Guests only, no accounts yet. */
   import { onMount } from 'svelte';
   import { STANDARD_FEN } from '@rooq/rules';
@@ -42,7 +43,7 @@
 
   function setTab(t: 'friend' | 'quick') {
     tab = t;
-    history.replaceState(null, '', '/online' + (t === 'quick' ? '#quick' : ''));
+    history.replaceState(null, '', B + 'online' + (t === 'quick' ? '#quick' : ''));
   }
   function saveName() {
     guest.setName(name);

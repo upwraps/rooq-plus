@@ -15,12 +15,15 @@ export interface ModelInfo {
   bytes: number;
 }
 
+/** the site's folder when built by Vite under a sub-path ('/' otherwise, and in Node) */
+const B: string = (import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? '/';
+
 export const MODELS: Record<ModelId, ModelInfo> = {
-  maia3: { id: 'maia3', name: 'Maia-3', parts: ['/models/maia3-5m.onnx'], bytes: 22550022 },
+  maia3: { id: 'maia3', name: 'Maia-3', parts: [B + 'models/maia3-5m.onnx'], bytes: 22550022 },
   maia2: {
     id: 'maia2',
     name: 'Maia-2',
-    parts: ['/models/maia2-rapid-q8f16.part1.bin', '/models/maia2-rapid-q8f16.part2.bin'],
+    parts: [B + 'models/maia2-rapid-q8f16.part1.bin', B + 'models/maia2-rapid-q8f16.part2.bin'],
     bytes: 27467065,
   },
 };

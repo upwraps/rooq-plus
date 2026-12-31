@@ -1,3 +1,4 @@
+import { B } from '../base';
 /**
  * Learn progress, kept on this device in one versioned document (rooq.learn.v1) that the account sync in M4 can lift
  * as it is: every record has its time, the device id says where it came from, and step ids stay stable across
@@ -176,7 +177,7 @@ loop.extraDays = () => learn.doc.days ?? [];
 
 let packP: Promise<Pack> | null = null;
 export function loadPack(): Promise<Pack> {
-  packP ??= fetch('/learn/v1/pack.json').then((r) => { if (!r.ok) throw new Error('pack ' + r.status); return r.json() as Promise<Pack>; });
+  packP ??= fetch(B + 'learn/v1/pack.json').then((r) => { if (!r.ok) throw new Error('pack ' + r.status); return r.json() as Promise<Pack>; });
   packP.catch(() => (packP = null));
   return packP;
 }

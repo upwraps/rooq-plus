@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from './lib/base';
   import type { Node } from '@rooq/rules';
   import { fade } from 'svelte/transition';
   import BoardView from './lib/BoardView.svelte';
@@ -213,7 +214,7 @@
     if (route.mode === 'review' && (gid || rid)) {
       const g = gid ? played.games.find((x) => x.id === gid) : undefined;
       const r = rid ? review.recent().find((x) => x.id === rid) : undefined;
-      window.history.replaceState(null, '', '/review');
+      window.history.replaceState(null, '', B + 'review');
       if (g) openReview(g.pgn, g.you); else if (r) openReview(r.pgn, r.you);
     }
   });
@@ -247,7 +248,7 @@
   }
 
   function link() {
-    const u = new URL(location.origin + '/analysis');
+    const u = new URL(location.origin + B + 'analysis');
     u.searchParams.set('fen', an.node.fen.replace(/ /g, '_'));
     if (an.orientation === 'black') u.searchParams.set('side', 'black');
     return u.toString();

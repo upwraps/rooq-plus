@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from './base';
   import Brand from './Brand.svelte';
   import { onDestroy, onMount } from 'svelte';
   import Sheet from './Sheet.svelte';
@@ -193,7 +194,7 @@
     <ul class="list recent" data-testid="recent">
       {#each recent.slice(0, 8) as g (g.id)}
         <li>
-          <a class="game" href="/review?recent={encodeURIComponent(g.id)}" onclick={(e) => linkClick(e, () => open(g.pgn, g.you))}>
+          <a class="game" href="{B}review?recent={encodeURIComponent(g.id)}" onclick={(e) => linkClick(e, () => open(g.pgn, g.you))}>
             <span class="names"><span>{recentTitle(g)}</span></span>
             <span class="meta">
               {#if recentResult(g)}<span class="res tabular {recentResult(g) === 'Won' ? 'win' : recentResult(g) === 'Lost' ? 'loss' : ''}">{recentResult(g)}</span>{/if}

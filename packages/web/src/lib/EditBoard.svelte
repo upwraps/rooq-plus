@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from './base';
   /**
    * The analysis board in edit mode, in the board's own place and size: drag a piece to move it, drag it off the board
    * to take it off, right-click to take one off, click a square to place the piece chosen in the spare pieces.
@@ -9,7 +10,7 @@
   const order = $derived(ed.orient === 'white'
     ? Array.from({ length: 64 }, (_, i) => (7 - Math.floor(i / 8)) * 8 + (i % 8))
     : Array.from({ length: 64 }, (_, i) => Math.floor(i / 8) * 8 + (7 - (i % 8))));
-  const img = (code: string) => '/pieces/' + settings.pieces + '/' + code + '.svg';
+  const img = (code: string) => B + 'pieces/' + settings.pieces + '/' + code + '.svg';
   const fileOf = (sq: number) => 'abcdefgh'[sq % 8];
   const rankOf = (sq: number) => String(Math.floor(sq / 8) + 1);
   let x0 = 0, y0 = 0;

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { B } from './base';
   import { BOARD_THEMES, PIECE_SETS, SPEEDS, settings, type Coords } from './settings.svelte';
   import StaticBoard from './StaticBoard.svelte';
   /** wide: the preview board sits left of the options (Settings page); otherwise it sits on top (the sheet) */
@@ -34,7 +35,7 @@
       <div class="sets" role="radiogroup" tabindex="-1" aria-label="Pieces" onpointerleave={() => (hover = null)}>
         {#each PIECE_SETS as p (p.id)}
           <button class="set" role="radio" class:on={settings.pieces === p.id} aria-checked={settings.pieces === p.id} onclick={() => (settings.pieces = p.id)} onpointerenter={() => (hover = p.id)} onfocus={() => (hover = p.id)} onblur={() => (hover = null)} data-testid="pieces-{p.id}">
-            <span class="pair"><img src="/pieces/{p.id}/wN.svg" alt="" /><img src="/pieces/{p.id}/bQ.svg" alt="" /></span>
+            <span class="pair"><img src="{B}pieces/{p.id}/wN.svg" alt="" /><img src="{B}pieces/{p.id}/bQ.svg" alt="" /></span>
             <span class="name">{p.name}</span>
           </button>
         {/each}

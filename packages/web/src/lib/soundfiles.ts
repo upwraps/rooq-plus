@@ -1,3 +1,4 @@
+import { B } from './base';
 /** The files behind each sound (src/lib/sound.ts plays them), and where the recordings come from. No imports, so tests can read it. */
 export type Sound =
   | 'move' | 'capture' | 'castle' | 'check' | 'promote' | 'premove' | 'illegal'
@@ -18,7 +19,7 @@ export const SOUND_SOURCES: { id: number; title: string; author: string; url: st
   { id: 255762, title: "bell-bowl G-ish.wav", author: 'Squidocto', url: 'https://freesound.org/people/Squidocto/sounds/255762/' },
 ];
 
-export const BASE = '/sounds/v1/';
+export const BASE = B + 'sounds/v1/';
 /** board sounds: in each set's own folder */
 const BOARD: Partial<Record<Sound, string[]>> = {
   move: ['move-1', 'move-2', 'move-3'],
